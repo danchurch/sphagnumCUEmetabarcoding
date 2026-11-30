@@ -676,3 +676,42 @@ subset_taxa(physeq=_, Family == "Rice Cluster II")
 sum(otu_table(subset_samples(ps007_cleaned_sqrt_prop, cluster==1)))
 
 otu_table(subset_taxa(ps007_cleaned_sqrt_prop, Genus =="Mycobacterium"))
+
+#### iron cyclers ####
+
+## I guess we need to talk about iron.
+## it looks like the iron data will not be forthcoming
+## and even when it finally comes, I doubt there will
+## be much information about the oxidation state. 
+
+## the obvious path forward would be take the indicator-species
+## approach as I have been. 
+
+## candidates would be
+## Geobacter and Shewanella for Fe3+ reduction
+## and for Fe++ oxidation?
+
+## start with FE3+ reduction
+
+## Shewanella oneidensis MR-1 is well known for heterotrophic reduction of metals
+
+cd /home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes
+
+wget https://lpsn.dsmz.de/fasta/45025.fasta -O shewanella_oneidensis_MR-1.fa
+
+## Geobacter metallireducens
+
+wget https://lpsn.dsmz.de/fasta/44337.fasta -O  geobacter_metallireducens_GS15.fa
+
+## Geothrix seems like a good candidate here.
+## The genus has grown to 14 spp, so maybe 
+## take the original Geothrix and maybe use a wider percent similarity to represent
+## the whole genus:
+
+wget https://lpsn.dsmz.de/fasta/34079.fasta -O geothrix_fermentans_H5.fa
+
+## any others?
+
+## Albidiferax (Rhodoferax) ferrireducens also seems important:
+
+wget https://lpsn.dsmz.de/fasta/43461.fasta -O albidiferax_ferrireducens_T118.fa
