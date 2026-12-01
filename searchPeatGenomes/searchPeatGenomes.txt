@@ -883,5 +883,40 @@ plotASVs( maybeFeRBasvs, taxRank="Family", graphYmax=0.02, tit="")
 ## the naive bayes classifier / SILVA is more reliable.
 
 ## more manual investigation needed.  
+## = manually blast each ASV ref seq:
+
+## to remind myself:
+https://biopython.org/docs/dev/Tutorial/chapter_blast.html
+
+
+refseq(maybeFeRB)
+
+writeXStringSet(refseq(maybeFeRB), "refSeqs_maybeFeRB.fa")
+
+## blast this:
+
+python3
+from Bio import Blast
+from Bio.Blast import NCBIWWW
+
+Blast.email = "daniel.thomas@uni-bayreuth.de"
+
+fasta_string = open("refSeqs_maybeFeRB.fa").read()
+
+#result_stream = Blast.qblast("blastn", "nt", fasta_string)
+## not working...
+## they reorganized the modules...
+
+result_handle = NCBIWWW.qblast("blastn", "nt", fasta_string)
+
+## takes a long time...let that sit for a while. 
+
+## in the meantime doing it the old-fashioned way, via the blast.ncbi gui.
+
+## notes on results:
+
+## ASV2832 is 99.3% match to Mesoterricola (Holophagales, Acidobacterota)
+## https://www.microbiologyresearch.org/content/journal/ijsem/10.1099/ijsem.0.006073
+## Itoh et al 2023, Mesoterricola...
 
 
