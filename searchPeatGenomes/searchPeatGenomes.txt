@@ -413,7 +413,11 @@ R
 
 library(phyloseq)
 library(Biostrings)
-load("ps007_cleaned_sqrt_prop.rda")
+library(ggplot2)
+library(patchwork)
+
+load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+#load("../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
 
 writeXStringSet(refseq(ps007_cleaned_sqrt_prop), "refSeqs_ps007_cleaned_sqrt_prop.fa")
 
@@ -715,3 +719,169 @@ wget https://lpsn.dsmz.de/fasta/34079.fasta -O geothrix_fermentans_H5.fa
 ## Albidiferax (Rhodoferax) ferrireducens also seems important:
 
 wget https://lpsn.dsmz.de/fasta/43461.fasta -O albidiferax_ferrireducens_T118.fa
+
+## okay, that might be a good first net to catch some ferrous iron reducers...
+
+
+## first check would simply to search the taxonomy table for any of these names.
+## back to R
+
+cd /home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes
+
+ps007_cleaned_sqrt_prop
+
+c("Shewanella", "Geobacter", "Geothrix", "Albidiferax", "Rhodoferax") %in% tax_table(ps007_cleaned_sqrt_prop)[,"Genus"]
+
+## only Rhodoferax picked up. Where is it?
+
+gen="Rhodoferax"
+subset_taxa(ps007_cleaned_sqrt_prop, Genus == gen)
+
+plotGenus <- function( gen, taxRank="Genus", graphYmax=1.0){
+                  PS_gen <- subset_taxa(ps007_cleaned_sqrt_prop, Genus == gen)
+                  ps.justPalsa <- subset_samples(PS_gen, Subsite=="Palsa")
+                  ps.justThermokarst <- subset_samples(PS_gen, Subsite=="Thermokarst")
+                  genPlot.Pal <- plot_bar(ps.justPalsa, x="DepthSection", fill = taxRank, facet_grid=~Core ) +
+                     geom_bar(aes(color=get(taxRank), fill=get(taxRank)), stat="identity", position="stack") +
+                     theme(axis.text=element_text(size=12)) +
+                     theme(
+                     #       axis.text.y=element_blank(),
+                     #       axis.ticks.y=element_blank(),
+                            legend.position="none",
+                            ) +
+                     labs(title='Palsa') + theme(plot.title = element_text(hjust = 0.5))
+                  genPlot.tk  <- plot_bar(ps.justThermokarst, x="DepthSection", fill = taxRank, facet_grid=~Core ) +
+                     geom_bar(aes(color=get(taxRank), fill=get(taxRank)), stat="identity", position="stack") +
+                     theme(axis.text=element_text(size=12)) +
+                     theme(
+                            axis.text.y=element_blank(),
+                            axis.ticks.y=element_blank(),
+                            legend.text=element_text(size=20)
+                           ) +
+                           guides(color="none") +
+                     ylab(NULL) +
+                     labs(title='Thermokarst') + theme(plot.title = element_text(hjust = 0.5))
+                  genPlot <- genPlot.Pal + genPlot.tk +
+                                   plot_annotation(title=gen,
+                                          theme = theme(plot.title = element_text(size = 18, hjust=0.5)))
+                  genPlot & ylim(min(0), max(graphYmax))
+                  }
+
+
+plotGenus( gen="Rhodoferax", graphYmax=0.01)
+
+## very low abundance, but general trend is in palsas, deep
+
+## try a blast approach, try to catch anything close to the above sequences
+
+cd ../searchPeatGenomes/findIronCyclers
+ 
+cat albidiferax_ferrireducens_T118.fa \
+    geobacter_metallireducens_GS15.fa \
+            geothrix_fermentans_H5.fa \
+        shewanella_oneidensis_MR-1.fa > iron3reducers.fa
+
+makeblastdb -in iron3reducers.fa -parse_seqids -dbtype nucl
+
+
+ourOTUs="../../sequenceAnalysis/refSeqs_ps007_cleaned_sqrt_prop.fa"
+refDB=iron3reducers.fa
+
+## as usual, do a single match and a verbose format
+blastn -db $refDB \
+  -query $ourOTUs \
+  -num_threads 4 \
+  -num_alignments 1 \
+  -out areMyOTUsIronReducers.csv \
+  -outfmt 10 
+
+sed -i '1i qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore' areMyOTUsIronReducers.csv 
+
+blastn -db $refDB \
+  -query $ourOTUs \
+  -num_threads 4 \
+  -num_alignments 10 \
+  -out areMyOTUsIronReducers_Verbose.txt 
+
+python3
+
+import pandas as pd
+import matplotlib.pyplot as plt; plt.ion()
+
+areOTUsFeRB = pd.read_csv("areMyOTUsIronReducers.csv")
+
+areOTUsFeRB.head()
+
+(areOTUsFeRB["pident"] > 94).any()
+(areOTUsFeRB["pident"] > 94).any()
+
+
+areOTUsFeRB.query( "pident > 95") ## maybe some matches to Geothrix, 
+
+## back up, do this in R....
+
+areOTUsFeRB <- read.csv("areMyOTUsIronReducers.csv")
+
+head(areOTUsFeRB)
+
+dim(areOTUsFeRB)
+
+## get the ASVs that may be iron 3+ reducers
+
+maybeFeRBasvs <- areOTUsFeRB[areOTUsFeRB$pident > 95,"qseqid"]
+maybeFeRB <- prune_taxa(maybeFeRBasvs, ps007_cleaned_sqrt_prop)
+
+tax_table(maybeFeRB)
+
+## for clarificationa and confusion, let's add our blast results in the one empty tax slot:
+
+aa <- areOTUsFeRB[areOTUsFeRB$pident > 95,c("qseqid","sseqid")]
+rownames(aa) <- aa$qseqid; aa$qseqid <- NULL
+bb <- data.frame(tax_table(maybeFeRB))
+#cc <- merge(aa,bb[,c("Order","Family","Genus")], by="row.names")
+cc <- merge(aa,bb[,c("Family","Genus")], by="row.names")
+
+
+
+## how to plot these...
+
+plotASVs <- function( asvs, taxRank="Genus", graphYmax=1.0, tit="", psObj=ps007_cleaned_sqrt_prop){
+                  PS_asvs <- prune_taxa(maybeFeRBasvs, psObj)
+                  ps.justPalsa <- subset_samples(PS_asvs, Subsite=="Palsa")
+                  ps.justThermokarst <- subset_samples(PS_asvs, Subsite=="Thermokarst")
+                  asvsPlot.Pal <- plot_bar(ps.justPalsa, x="DepthSection", fill = taxRank, facet_grid=~Core ) +
+                     geom_bar(aes(color=get(taxRank), fill=get(taxRank)), stat="identity", position="stack") +
+                     theme(axis.text=element_text(size=12)) +
+                     theme(
+                     #       axis.text.y=element_blank(),
+                     #       axis.ticks.y=element_blank(),
+                            legend.position="none",
+                            ) +
+                     labs(title='Palsa') + theme(plot.title = element_text(hjust = 0.5))
+                  asvsPlot.tk  <- plot_bar(ps.justThermokarst, x="DepthSection", fill = taxRank, facet_grid=~Core ) +
+                     geom_bar(aes(color=get(taxRank), fill=get(taxRank)), stat="identity", position="stack") +
+                     theme(axis.text=element_text(size=12)) +
+                     theme(
+                            axis.text.y=element_blank(),
+                            axis.ticks.y=element_blank(),
+                            legend.text=element_text(size=20)
+                           ) +
+                           guides(color="none") +
+                     ylab(NULL) +
+                     labs(title='Thermokarst') + theme(plot.title = element_text(hjust = 0.5))
+                  asvsPlot <- asvsPlot.Pal + asvsPlot.tk +
+                                   plot_annotation(title=tit,
+                                          theme = theme(plot.title = element_text(size = 18, hjust=0.5)))
+                  asvsPlot & ylim(min(0), max(graphYmax))
+                  }
+
+plotASVs( maybeFeRBasvs, taxRank="Genus", graphYmax=0.02, tit="")
+dev.new()
+plotASVs( maybeFeRBasvs, taxRank="Family", graphYmax=0.02, tit="")
+
+## well, that sort of makes sense. No idea if I can trust these, or if 
+## the naive bayes classifier / SILVA is more reliable.
+
+## more manual investigation needed.  
+
+
