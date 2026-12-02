@@ -1048,3 +1048,32 @@ rownames(asvMAG) %in% notActuallyMyxos
 
 asvMAG <- asvMAG[!(rownames(asvMAG) %in% notActuallyMyxos),]
 
+## last commit with old matrix of functions:
+## commit c02e14a8307e19ae6b2b9073a423ac6da359316a 
+
+write.csv(asvMAG, file="../asvMAG.csv")
+
+## check it:
+aa <- read.csv("../asvMAG.csv", row.names=1)
+
+## also update our phyloseq object that was subsetted to 
+## these mags:
+
+PS_mag <- prune_taxa(rownames(asvMAG), ps007_cleaned_sqrt_prop)
+aa <- data.frame(tax_table(PS_mag))
+aa$Species <- asvMAG[rownames(aa),"MAG_ID"]
+
+tax_table(PS_mag) <- as.matrix(aa)
+bb = tax_glom(PS_mag, "Species")
+## we have some mis-assigned matches due to erroneous 16S in MAGs, see text:
+cc <- prune_taxa((!taxa_names(bb) %in% c("ASV541", "ASV2650")), bb)
+ntaxa(cc)
+PS_mag <- cc
+rm(aa,bb,cc)
+## saved out via notebook...
+
+
+## seems fine. 
+## now rerun the pipeline on the notebook...
+
+/home/daniel/Documents/projects/sphagnumCUEmetabarcoding/sequenceAnalysis
