@@ -416,8 +416,8 @@ library(Biostrings)
 library(ggplot2)
 library(patchwork)
 
-load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
-#load("../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+#load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+load("../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
 
 writeXStringSet(refseq(ps007_cleaned_sqrt_prop), "refSeqs_ps007_cleaned_sqrt_prop.fa")
 
@@ -844,9 +844,8 @@ cc <- merge(aa,bb[,c("Family","Genus")], by="row.names")
 
 
 ## how to plot these...
-
 plotASVs <- function( asvs, taxRank="Genus", graphYmax=1.0, tit="", psObj=ps007_cleaned_sqrt_prop){
-                  PS_asvs <- prune_taxa(maybeFeRBasvs, psObj)
+                  PS_asvs <- prune_taxa(asvs, psObj)
                   ps.justPalsa <- subset_samples(PS_asvs, Subsite=="Palsa")
                   ps.justThermokarst <- subset_samples(PS_asvs, Subsite=="Thermokarst")
                   asvsPlot.Pal <- plot_bar(ps.justPalsa, x="DepthSection", fill = taxRank, facet_grid=~Core ) +
@@ -915,8 +914,137 @@ result_handle = NCBIWWW.qblast("blastn", "nt", fasta_string)
 
 ## notes on results:
 
-## ASV2832 is 99.3% match to Mesoterricola (Holophagales, Acidobacterota)
+## ASV4399 matches to a bunch of other uncultures, but definitely Holophagaceae
+## can't assume it has anything to do with iron cycling.
+
+## ASV2832 is 99.3% match to a Mesoterricola (Holophagales, Acidobacterota) MAG
 ## https://www.microbiologyresearch.org/content/journal/ijsem/10.1099/ijsem.0.006073
 ## Itoh et al 2023, Mesoterricola...
+## indicates that this is very likely an Fe3+ reducer.
+## MFD15131.bin.c.64, not sure which system this number belongs to.
+## looks like this is some sort of inhouse number for an unpublish Aalborg study
+## the Mads Albertson / Sereika crew. 
 
+## ASV1080 also to Mesoterricola MFD15131.bin.c.64, 98% 
+
+## ASV2650 first matches are not to Mesoterricola, but still high match to same:
+## MAG: Mesoterricola sp. isolate MFD15131.bin.c.64
+
+## ASV2650 also to Mesoterricola sp. isolate MFD15131.bin.c.64
+
+## ASV3977 blasts 98.9 to Geomonas sp. (another Itoh paper: 
+## https://www.microbiologyresearch.org/content/journal/ijsem/10.1099/ijsem.0.004607 )
+## organoheterotrophic iron oxidizers
+
+## ASV1589 doesn't appear to be related to any iron-cyclers, as far as I can see.
+## ASV1705 doesn't appear to be related to any iron-cyclers, as far as I can see.
+
+## ASV1300 blasts at 99% of 98% coverage to MAG: Rhodoferax sp. isolate MFD15115.bin.s.110
+## seems likely to be an iron cycler, organoheterotroph Fe3+ reducer, 
+## oxidizes acetate and small organic acids
+
+## ASV2347 seems to be variovorax, not iron cycler.
+## ASV3559 seems to be the same, variovorax
+## ASV1992 seems to be the same, variovorax
+## ASV4268 seems to be the same, variovorax
+## ASV2061 seems to be the same, variovorax
+
+## ASV3257 hard to say. Lots of matches to ideonella and rubrivivax, which is not of interest,
+## but a few to leptothrix, which would be an Fe2+ oxidizer. Funny,
+## not what I was looking for but maybe of interest.
+
+## so what is left standing here for Fe3+ reducers?:
+ 
+## let's say possible FeRBies are:
+
+#ferbies <- c("ASV2832", "ASV1080", "ASV2650", "ASV3977", "ASV1300")
+## commenting out, see below
+
+tax_table(ps007_cleaned_sqrt_prop)[ferbies,]
+
+plotASVs( ferbies, taxRank="Genus", graphYmax=0.02, tit="")
+
+## the unidentified orgs are the Mesoterricola OTUs, which 
+## seem to be organoheterotrophic  
+
+
+dev.new()
+plotASVs( ferbies, taxRank="Family", graphYmax=0.02, tit="")
+
+## just curious, are any of these also associated with MAGs from
+## the duchesne study?:
+
+asvMAG <- read.csv("../asvMAG.csv", row.names=1)
+
+
+ferbies %in% rownames(asvMAG) ## first three are:
+
+ferbies[ferbies %in% rownames(asvMAG)]
+
+asvMAG[ferbies,]
+## oh, wtf. The taxonomy on this MAG is myxococcota
+## but my blast results generally align with the Silva/NB-classifier 
+
+tax_table(ps007_cleaned_sqrt_prop)[ferbies,]
+
+## this must be another erroneous 16S in the MAG that I didn't 
+## catch before?
+
+## are there others? 
+## other "myxococcota" ASVs/MAGs are:
+
+otherMyxos <- c("ASV562", "ASV3028", "ASV3435", "ASV3437", "ASV4559", "ASV3236")
+
+tax_table(ps007_cleaned_sqrt_prop)[otherMyxos,]
+
+## looks like we have some actual myxos, but also three more
+## Holophagales that got sucked in:
+notActuallyMyxos <- c( "ASV3028", "ASV3435", "ASV3437")
+
+## are these also potential Fe3+ reducers?:
+
+moreMaybeFeRB <- prune_taxa(notActuallyMyxos, ps007_cleaned_sqrt_prop)
+
+writeXStringSet(refseq(moreMaybeFeRB), "refSeqs_moreMaybeFeRB.fa")
+
+## indeed, they are. 
+
+## ASV3437 is another strong match (98.5% sim on 100% seq) to  Mesoterricola sp. isolate MFD15131.bin.c.64
+## ASV3435 also strong match to Mesoterricola
+## ASV3028 suspect, definitely Holophagales and  98.1% match to Mesoterricola MAG, though not the highest match.
+## but there is a higher match to an unpublished mag, with 
+## can't say, because there are some other kinds of metabolisms in Holophagaceae,
+## Holophaga anaerobically degrades aromatic compounds, which would also
+## anyway, it is over my 98% sim on 100% length threshold, so to be consistent
+## add them all to our list of very-possible Fe3+ reducers.
+
+ferbies <- c("ASV2832", "ASV1080", "ASV2650", "ASV3977", "ASV1300","ASV3028", "ASV3435", "ASV3437")
+
+
+plotASVs( ferbies, taxRank="Family", graphYmax=0.02, tit="")
+
+tax_table(ps007_cleaned_sqrt_prop)[ferbies,]
+
+## and correcting this error? 
+## did this affect my functional pipeline?
+## is this an easy fix? not really. 
+
+## need to exclude these ASVs from our original functional matrix,
+## rerun that pipeline on the notebook,
+## and add them on separately as Fe3+ reducers. 
+
+## first step, remove them from our asvMAG csv:
+
+asvMAG
+
+
+asvMAG[ferbies,]
+
+notActuallyMyxos <- c( "ASV2832", "ASV1080", "ASV2650", "ASV3028", "ASV3435", "ASV3437")
+
+asvMAG[!notActuallyMyxos,]
+
+rownames(asvMAG) %in% notActuallyMyxos
+
+asvMAG <- asvMAG[!(rownames(asvMAG) %in% notActuallyMyxos),]
 
