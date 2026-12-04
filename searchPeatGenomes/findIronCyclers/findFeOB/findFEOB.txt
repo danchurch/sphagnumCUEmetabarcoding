@@ -1,0 +1,57 @@
+## office computer is inaccessible, need to keep rolling with finding the 
+## the iron cyclers.
+
+
+## we need to find the Fe(II) oxidizers.
+
+## seems like there are two possibilities here, the microaerophiles and
+## photoferrotrophs. 
+
+## the microaerophiles are probably the more important group, 
+## and the more easily detected one
+
+cd /home/daniel/Documents/projects/sphagnumCUEmetabarcoding/searchPeatGenomes/findIronCyclers/findFeOB
+
+R
+
+library(phyloseq)
+library(Biostrings)
+library(ggplot2)
+library(patchwork)
+
+## common genera are:
+
+load("../../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
+famousMicroAerophiles <- c("Gallionella","Leptothrix","Mariprofundus","Sideroxydans")
+
+rank_names(ps007_cleaned_sqrt_prop)
+
+any(tax_table(ps007_cleaned_sqrt_prop)[,"Genus"] %in% famousMicroAerophiles)
+
+sum(tax_table(ps007_cleaned_sqrt_prop)[,"Genus"] %in% famousMicroAerophiles)
+
+aeroFerroFilter <- tax_table(ps007_cleaned_sqrt_prop)[,"Genus"] %in% famousMicroAerophiles
+
+aa <-
+  tax_table(ps007_cleaned_sqrt_prop)[,"Genus"] %in% famousMicroAerophiles |> 
+  prune_taxa(taxa=_, ps007_cleaned_sqrt_prop)
+
+tax_table(aa)
+
+## three ASVs ID'd as Sideroxydans
+
+## if we broaden to family, which is generally considered a 
+## family of iron oxidizers 
+  
+sum(tax_table(ps007_cleaned_sqrt_prop)[,"Family"] == "Gallionellaceae", na.rm=TRUE)
+tax_table(ps007_cleaned_sqrt_prop)[,"Family"] == "Gallionellaceae"
+
+filt <- tax_table(ps007_cleaned_sqrt_prop)[,"Family"] == "Gallionellaceae" 
+filt <- as.vector(filt)
+filt[is.na(filt)] <- FALSE
+bb <- prune_taxa(taxa=filt, ps007_cleaned_sqrt_prop)
+
+## but this gives us Nitrotoga, not an iron oxidizer. 
+## 
+
