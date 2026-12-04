@@ -415,7 +415,6 @@ library(phyloseq)
 library(Biostrings)
 library(ggplot2)
 library(patchwork)
-
 #load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
 load("../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
 
@@ -1109,10 +1108,13 @@ funcAbundances$FeRBies <- rowSums(otu_table(ps.justFeRBies))
 
 ## Kappler et al. (2021) point to the following FeII oxidizers:
 
-feOBgenera <- c("Gallionella","Leptothrix","Mariprofundus","Sideroxydans")
+feOBgenera <- c("Gallionella","Leptothrix","Mariprofundus","Sideroxydans","Ferriphaselus", "Ferritrophicum")
 
+Gallionella, Leptothrix, Mariprofundus, Sideroxydans, Ferriphaselus
 
 aa <- data.frame(tax_table(ps007_cleaned_sqrt_prop)[,"Genus"])
+
+tax_table(ps007_cleaned_sqrt_prop)[aa$Genus %in% feOBgenera]
 
 feOBgenera %in% aa$Genus
 
@@ -1122,11 +1124,145 @@ aa <- subset_taxa(ps007_cleaned_sqrt_prop, Genus=="Sideroxydans") ## three ASVs
 
 bb <- subset_taxa(ps007_cleaned_sqrt_prop, Family=="Gallionellaceae") ## 6 asvs, but one is Nitrotoga, two unidentified. 
 
+tax_table(bb)
+
+
 writeXStringSet(refseq(ps007_cleaned_sqrt_prop), "refSeqs_ps007_cleaned_sqrt_prop.fa")
 
 ## check these with a quick blast on NCBI
 
 writeXStringSet( refseq(bb), "Gallionellaceae.fa")
 
+## interesting, blast disagrees with our silva/NB identifications,
+## sort of inverts them.
+## ASV2522 blasts most closely to some Nitrotoga spp. and ASV4057
+## ASV4057 also blasts to Nitrotoga. Weird.
+## so really hard to tell there. 
+## ASV576 is consistent, blast and Silva/NB say Sideroxydans
+## ASV1950 was the ASV identified to Nitrotoga, but it blasts mostly to 
+##      iron oxidizers, Gallionella and Sideroxyarcus (another Itoh iron cycler)
+## ASV2021 seems to be Sideroxydans or Gallionella according the blast 
+## ASV1323 seems to be Sideroxydans or Gallionella according the blast 
 
+## where are these Gallionellaceae ASVs located in our cores?:
+
+## iron reducers were
+plotASVs( ferbies, taxRank="Genus", graphYmax=0.02, tit="FeRB")
+
+dev.new()
+plotASVs( ferbies, taxRank="Family", graphYmax=0.02, tit="")
+
+## possible Fe(II) oxidizers:
+#feOBies <- c("ASV2522", "ASV4075", "ASV1950", "ASV2021", "ASV1323", "ASV576")
+## revised below
+
+
+
+
+dev.new()
+
+plotASVs( feOBies, taxRank="Genus", graphYmax=0.02, tit="FeOB maybe")
+
+## or just the one high-prob Sideroxydans?:
+dev.new()
+plotASVs( "ASV576", taxRank="Genus", graphYmax=0.02, tit="FeOB for sure")
+
+## not really a signal there, low abundance, sporadic, no clear pattern
+
+
+## as above, let's check some of the canonical 16S sequences from LPSN
+
+## Gallionella (https://doi.org/10.83108/rn.517235)
+wget https://lpsn.dsmz.de/fasta/43968.fasta -O gallionella.fa
+
+## Leptothrix 
+wget https://lpsn.dsmz.de/fasta/43717.fasta -O leptothrix.fa
+
+## Mariprofundus (unlikely but)
+wget https://lpsn.dsmz.de/fasta/46990.fasta -O mariprofundus.fa
+
+## Sideroxydans
+wget https://lpsn.dsmz.de/fasta/57658.fasta -O sideroxydans.fa
+
+## Ferriphaselus
+wget https://lpsn.dsmz.de/fasta/49933.fasta -O ferriphaselus.fa
+
+## Ferritrophicum
+wget https://lpsn.dsmz.de/fasta/12616.fasta -O ferritrophicum.fa
+
+## just for fun, Sideroxyarcus:
+##  Kato S, Itoh T, Iino T, Ohkuma M. Sideroxyarcus emersonii gen. nov. sp. nov., a neutrophilic, microaerobic iron- and thiosulfate-oxidizing bacterium isolated from iron-rich wetland sediment. Int J Syst Evol Microbiol 2022; 72:5347. 
+## https://lpsn.dsmz.de/genus/sideroxyarcus
+wget https://lpsn.dsmz.de/fasta/105481.fasta -O sideroxyarcus.fa
+
+## and to check the issue with Nitrotoga again, add it in:
+wget https://lpsn.dsmz.de/fasta/54448.fasta -O nitrotoga.fa
+
+cat gallionella.fa leptothrix.fa mariprofundus.fa sideroxydans.fa ferriphaselus.fa ferritrophicum.fa sideroxyarcus.fa nitrotoga.fa > canonicalFeOBies.fa
+
+makeblastdb -in canonicalFeOBies.fa -parse_seqids -dbtype nucl
+
+ourOTUs="../../sequenceAnalysis/refSeqs_ps007_cleaned_sqrt_prop.fa"
+refDB=canonicalFeOBies.fa
+
+## as usual, do a single match and a verbose format
+blastn -db $refDB \
+  -query $ourOTUs \
+  -num_threads 3 \
+  -num_alignments 1 \
+  -out areMyOTUsIronOxidizers.csv \
+  -outfmt 10 
+
+sed -i '1i qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore' areMyOTUsIronOxidizers.csv 
+
+blastn -db $refDB \
+  -query $ourOTUs \
+  -num_threads 3 \
+  -num_alignments 10 \
+  -out areMyOTUsIronOxidizers_Verbose.txt 
+
+## back in R
+
+areOTUsFeOB <- read.csv("areMyOTUsIronOxidizers.csv")
+
+areOTUsFeOB
+
+any(areOTUsFeOB$sseqid == "Nitrotoga_arctica__6680__DQ839562") 
+
+
+head(areOTUsFeOB,2)
+
+head(areOTUsFeOB)
+
+dim(areOTUsFeOB)
+
+## get the ASVs that may be iron 2+ oxidizers
+
+areOTUsFeOB[areOTUsFeOB$pident > 97,]
+
+## yup, we get the sames ASVs as above, plus one new one
+## but half of  them are better matched >98% to Nitrotoga, a nitrifier
+
+## so modify to the remaining four that we are most confident about
+
+feOBies <- c("ASV655", "ASV1950", "ASV2021", "ASV1323")
+
+maybeFeOB <- prune_taxa(feOBies, ps007_cleaned_sqrt_prop)
+maybeFeOB
+
+tax_table(maybeFeOB)
+
+dev.off()
+
+plotASVs( feOBies, taxRank="Family", graphYmax=0.02, tit="FeOB")
+
+dev.new()
+plotASVs( ferbies, taxRank="Family", graphYmax=0.02, tit="FeRB")
+
+## not sure. add it to the list of functions and rerun the multivariate 
+## pipeline. 
+
+feOBies <- c("ASV655", "ASV1950", "ASV2021", "ASV1323")
+ps.justFeOBies <- prune_taxa(feOBies, ps007_cleaned_sqrt_prop)
+funcAbundances$FeOBies <- rowSums(otu_table(ps.justFeOBies))
 
