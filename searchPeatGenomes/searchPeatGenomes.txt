@@ -735,7 +735,7 @@ c("Shewanella", "Geobacter", "Geothrix", "Albidiferax", "Rhodoferax") %in% tax_t
 ## only Rhodoferax picked up. Where is it?
 
 gen="Rhodoferax"
-subset_taxa(ps007_cleaned_sqrt_prop, Genus == gen)
+aa <- subset_taxa(ps007_cleaned_sqrt_prop, Genus == gen)
 
 plotGenus <- function( gen, taxRank="Genus", graphYmax=1.0){
                   PS_gen <- subset_taxa(ps007_cleaned_sqrt_prop, Genus == gen)
@@ -951,7 +951,7 @@ result_handle = NCBIWWW.qblast("blastn", "nt", fasta_string)
 
 ## ASV3257 hard to say. Lots of matches to ideonella and rubrivivax, which is not of interest,
 ## but a few to leptothrix, which would be an Fe2+ oxidizer. Funny,
-## not what I was looking for but maybe of interest.
+## not what I was looking or but maybe of interest.
 
 ## so what is left standing here for Fe3+ reducers?:
  
@@ -1020,6 +1020,19 @@ writeXStringSet(refseq(moreMaybeFeRB), "refSeqs_moreMaybeFeRB.fa")
 
 ferbies <- c("ASV2832", "ASV1080", "ASV2650", "ASV3977", "ASV1300","ASV3028", "ASV3435", "ASV3437")
 
+| Mesoterricola | Mesoterricola | Mesoterricola | Geomonas | Rhodoferax | Mesoterricola | Mesoterricola | Mesoterricola |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mesoterricola | Mesoterricola | Mesoterricola | Geomonas | Rhodoferax | Mesoterricola | Mesoterricola | Mesoterricola |
+| ASV2832       | ASV1080       | ASV2650       | ASV3977  | ASV1300    | ASV3028       | ASV3435       | ASV3437       |
+
+| Mesoterricola | Geomonas | Rhodoferax | 
+| --- | --- | --- |
+| ASV2832       | ASV3977  | ASV1300    |
+| ASV1080       |          |            |
+| ASV3028       |          |            |
+| ASV3435       |          |            |
+| ASV3437       |          |            |
+| ASV2650       |          |            |
 
 plotASVs( ferbies, taxRank="Family", graphYmax=0.02, tit="")
 
@@ -1051,7 +1064,7 @@ asvMAG <- asvMAG[!(rownames(asvMAG) %in% notActuallyMyxos),]
 ## last commit with old matrix of functions:
 ## commit c02e14a8307e19ae6b2b9073a423ac6da359316a 
 
-write.csv(asvMAG, file="../asvMAG.csv")
+#write.csv(asvMAG, file="../asvMAG.csv")
 
 ## check it:
 aa <- read.csv("../asvMAG.csv", row.names=1)
@@ -1077,3 +1090,43 @@ rm(aa,bb,cc)
 ## now rerun the pipeline on the notebook...
 
 /home/daniel/Documents/projects/sphagnumCUEmetabarcoding/sequenceAnalysis
+
+## updated.
+
+## Now, we can add the iron oxidizers as a functional group
+
+## add the following to the notebook
+ferbies <- c("ASV2832", "ASV1080", "ASV2650", "ASV3977", "ASV1300","ASV3028", "ASV3435", "ASV3437")
+ps.justFeRBies <- prune_taxa(ferbies, ps007_cleaned_sqrt_prop)
+
+rowSums(otu_table(ps.justFeRBies))
+funcAbundances$FeRBies <- rowSums(otu_table(ps.justFeRBies))
+
+
+#### Iron(II) oxidizers ####
+
+## this group is a little more mysterious to me. 
+
+## Kappler et al. (2021) point to the following FeII oxidizers:
+
+feOBgenera <- c("Gallionella","Leptothrix","Mariprofundus","Sideroxydans")
+
+
+aa <- data.frame(tax_table(ps007_cleaned_sqrt_prop)[,"Genus"])
+
+feOBgenera %in% aa$Genus
+
+## only Sideroxydans
+
+aa <- subset_taxa(ps007_cleaned_sqrt_prop, Genus=="Sideroxydans") ## three ASVs
+
+bb <- subset_taxa(ps007_cleaned_sqrt_prop, Family=="Gallionellaceae") ## 6 asvs, but one is Nitrotoga, two unidentified. 
+
+writeXStringSet(refseq(ps007_cleaned_sqrt_prop), "refSeqs_ps007_cleaned_sqrt_prop.fa")
+
+## check these with a quick blast on NCBI
+
+writeXStringSet( refseq(bb), "Gallionellaceae.fa")
+
+
+
