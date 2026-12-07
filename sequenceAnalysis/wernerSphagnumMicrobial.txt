@@ -5902,3 +5902,73 @@ ordFilt <- tax_table(ps007_cleaned)[,'Order'] %in% abundOrd
 aa <- data.frame(tax_table(ps007_cleaned)[ordFilt,c("Kingdom","Phylum","Class","Order")] )
 bb <- aa[!duplicated(aa), ]
 print(bb)
+
+## 7.12.26 Put a statistical test on the soil PCAs
+
+load("../sJSDM/RDAsPCAs.rda")
+
+
+## the soil var matrix would be:
+
+vars2red <-
+  c("N","C","H","S","O","CN","CH","HC","OC","pH","hi1","hi4",
+  "holocellulose_content_2","klason_lignin_content_2",
+  "phosphorus_content_1","bulk_density_1",
+  "macroporosity_1","degree_of_decomposition_1",
+  "eac","edc")
+
+
+abiotic4pca <- data.frame(sample_data(ps007_cleaned_sqrt_prop))[,c(vars2red)]
+subsite <- data.frame(sample_data(ps007_cleaned_sqrt_prop))[,"Subsite"]
+
+str(abiotic4pca)
+
+adonis2(abiotic4pca ~ subsite, method="euclidean")
+
+adonis2(abiotic4pca ~ subsite, method="bray")
+
+## and checking, how do we quantify the general
+## predictive power of subsite and soil depth 
+## on soil taxonomic community?
+
+commData <- data.frame(otu_table(ps007_cleaned_sqrt_prop))
+
+subsiteDepth <- data.frame(sample_data(ps007_cleaned_sqrt_prop))[,c("Subsite","DepthSection")]
+
+## not sure if we need another transformation, but to just to be sure:
+commData_hell <- decostand(commData, "hellinger")
+
+commHell_subsiteDepth_rda <- rda(commData_hell ~ ., data=subsiteDepth)
+
+commHell_subsiteDepth_rda 
+anova(commHell_subsiteDepth_rda)
+
+commHell_subsiteDepth_rda ## raw R2=0.35, constrained inertia
+anova(commHell_subsiteDepth_rda) ## corrected R2 = 0.24. , p=0.001
+
+commHell_rda ## ~36% variance explained by Depth and Subsite
+
+anova( commHell_rda) ## 
+
+## does permanova agree?
+
+adonis2(commData ~ Subsite + DepthSection, method="bray", data=envData)
+## approximately, 40% variance explained. 
+
+
+## is this redundant with, for instance our soil PCAs from the RDA analysis?:
+adonis2(commData ~ RDA1 + RDA2, method="bray", data=RDAsPCAs)  ## 49% r2
+
+adonis2(commData ~ envData$Subsite ) ## r2 = 0.25
+
+## adding depth and subsection onto our model doesn't add much
+adonis2(commData ~ envData$Subsite + RDAsPCAs$RDA1 + RDAsPCAs$RDA2, method="bray")  ## r2 =.53
+adonis2(commData ~ envData$DepthSection + RDAsPCAs$RDA1 + RDAsPCAs$RDA2, method="bray")  ## r2 =.54
+adonis2(commData ~ envData$Subsite + envData$DepthSection + RDAsPCAs$RDA1 + RDAsPCAs$RDA2, method="bray")  ## r2 =.58
+
+## so variance explained is mostly redundant. 
+adonis2(commData ~ RDA1 + RDA2, method="bray", data=RDAsPCAs)
+
+## just checking, how do our unguided PCAs do as predictors?
+adonis2(commData ~ Comp.1 + Comp.2, method="bray", data=RDAsPCAs) ## much weaker
+
