@@ -1,8 +1,23 @@
-<?xml version='1.0' encoding='UTF-8' ?>
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='1233.51pt' height='668.19pt' viewBox='0 0 1233.51 668.19'>
-<g class='svglite'>
-<defs>
-  <style type='text/css'><![CDATA[
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1233.51pt"
+   height="668.19pt"
+   viewBox="0 0 1233.51 668.19"
+   version="1.1"
+   id="svg396"
+   sodipodi:docname="funcPCA.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs400">
+    <defs
+       id="defs4">
+      <style
+         type="text/css"
+         id="style2"><![CDATA[
     .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
       fill: none;
       stroke: #000000;
@@ -18,208 +33,3237 @@
       stroke: none;
     }
   ]]></style>
-</defs>
-<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
-<defs>
-  <clipPath id='cpMC4wMHwxMjMzLjUxfDAuMDB8NjY4LjE5'>
-    <rect x='0.00' y='0.00' width='1233.51' height='668.19' />
-  </clipPath>
-</defs>
-<g clip-path='url(#cpMC4wMHwxMjMzLjUxfDAuMDB8NjY4LjE5)'>
-<rect x='-0.00000000000013' y='0.00' width='1233.51' height='668.19' style='stroke-width: 1.07; stroke: #FFFFFF; fill: #FFFFFF;' />
-</g>
-<defs>
-  <clipPath id='cpMzAuODF8MTEyOC42MHw1LjQ4fDYzNy4zMQ=='>
-    <rect x='30.81' y='5.48' width='1097.79' height='631.83' />
-  </clipPath>
-</defs>
-<g clip-path='url(#cpMzAuODF8MTEyOC42MHw1LjQ4fDYzNy4zMQ==)'>
-<rect x='30.81' y='5.48' width='1097.79' height='631.83' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<polyline points='30.81,574.29 1128.60,574.29 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,413.34 1128.60,413.34 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,252.40 1128.60,252.40 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,91.45 1128.60,91.45 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='261.46,637.31 261.46,5.48 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='599.64,637.31 599.64,5.48 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='937.82,637.31 937.82,5.48 ' style='stroke-width: 0.53; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,493.82 1128.60,493.82 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,332.87 1128.60,332.87 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,171.93 1128.60,171.93 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='30.81,10.98 1128.60,10.98 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='92.36,637.31 92.36,5.48 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='430.55,637.31 430.55,5.48 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='768.73,637.31 768.73,5.48 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<polyline points='1106.91,637.31 1106.91,5.48 ' style='stroke-width: 1.07; stroke: #FFFFFF; stroke-linecap: butt;' />
-<circle cx='356.67' cy='192.27' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='336.17' cy='146.15' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='196.70' cy='296.15' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #000000;' />
-<circle cx='177.95' cy='376.47' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='165.64' cy='393.07' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='309.40' cy='199.94' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='281.53' cy='190.11' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='188.47' cy='292.79' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #000000;' />
-<circle cx='222.20' cy='464.66' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='392.42' cy='596.86' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='351.73' cy='158.64' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='318.28' cy='196.88' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='174.33' cy='395.21' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #000000;' />
-<circle cx='168.18' cy='471.94' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='219.87' cy='484.67' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='286.23' cy='216.24' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='264.46' cy='203.23' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #FF0000;' />
-<circle cx='229.79' cy='144.39' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #000000;' />
-<circle cx='269.60' cy='491.35' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<circle cx='231.31' cy='370.24' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #A52A2A;' />
-<polygon points='402.98,192.21 414.95,212.95 391.01,212.95 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='844.89,235.83 856.87,256.57 832.92,256.57 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='631.55,119.54 643.53,140.28 619.58,140.28 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='560.27,349.28 572.24,370.01 548.30,370.01 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='447.39,522.04 459.36,542.78 435.42,542.78 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='465.89,216.10 477.86,236.83 453.91,236.83 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='550.15,510.48 562.12,531.22 538.18,531.22 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='497.22,532.32 509.19,553.06 485.24,553.06 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='517.71,272.40 529.68,293.14 505.73,293.14 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='705.98,360.11 717.95,380.84 694.01,380.84 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='623.61,435.51 635.58,456.25 611.63,456.25 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='594.21,474.49 606.18,495.23 582.24,495.23 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='711.54,234.47 723.51,255.21 699.57,255.21 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='951.22,285.25 963.19,305.99 939.25,305.99 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='926.21,253.51 938.19,274.25 914.24,274.25 ' style='stroke-width: 0.71; stroke: none; fill: #00FF00;' />
-<polygon points='676.36,390.12 688.33,410.85 664.39,410.85 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polygon points='682.12,416.30 694.10,437.04 670.15,437.04 ' style='stroke-width: 0.71; stroke: none; fill: #0000FF;' />
-<polyline points='1078.70,301.02 1075.71,285.49 1066.79,269.50 1052.06,253.28 1031.76,237.09 1006.19,221.17 975.74,205.75 940.88,191.09 902.12,177.38 860.05,164.86 815.33,153.70 768.61,144.07 720.62,136.12 672.07,129.97 623.71,125.72 576.26,123.42 530.46,123.12 486.98,124.81 446.49,128.48 409.61,134.06 376.89,141.47 348.83,150.60 325.85,161.31 308.30,173.44 296.46,186.81 290.49,201.20 290.49,216.41 296.46,232.21 308.30,248.34 325.85,264.58 348.83,280.67 376.89,296.36 409.61,311.43 446.49,325.64 486.98,338.78 530.46,350.65 576.26,361.06 623.71,369.87 672.07,376.93 720.62,382.14 768.61,385.42 815.33,386.73 860.05,386.03 902.12,383.35 940.88,378.71 975.74,372.21 1006.19,363.92 1031.76,353.98 1052.06,342.53 1066.79,329.76 1075.71,315.86 1078.70,301.02 ' style='stroke-width: 2.13; stroke: #00FF00; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='745.49,377.75 744.23,366.06 740.46,355.92 734.24,347.47 725.67,340.84 714.87,336.13 702.02,333.42 687.29,332.74 670.93,334.11 653.16,337.50 634.28,342.86 614.55,350.12 594.29,359.15 573.79,369.84 553.36,382.00 533.33,395.46 513.99,410.02 495.63,425.45 478.53,441.52 462.96,457.98 449.14,474.60 437.29,491.10 427.59,507.25 420.18,522.80 415.18,537.52 412.66,551.17 412.66,563.56 415.18,574.50 420.18,583.81 427.59,591.37 437.29,597.04 449.14,600.76 462.96,602.46 478.53,602.12 495.63,599.73 513.99,595.35 533.33,589.03 553.36,580.86 573.79,570.99 594.29,559.54 614.55,546.70 634.28,532.67 653.16,517.65 670.93,501.87 687.29,485.57 702.02,469.00 714.87,452.41 725.67,436.05 734.24,420.17 740.46,405.01 744.23,390.79 745.49,377.75 ' style='stroke-width: 2.13; stroke: #0000FF; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='381.61,158.31 381.09,153.95 379.54,150.10 376.98,146.83 373.45,144.18 369.01,142.20 363.72,140.91 357.66,140.33 350.92,140.47 343.61,141.34 335.84,142.90 327.72,145.16 319.38,148.05 310.95,151.56 302.54,155.61 294.30,160.16 286.34,165.13 278.78,170.44 271.75,176.02 265.34,181.77 259.65,187.63 254.78,193.48 250.79,199.25 247.74,204.85 245.68,210.20 244.64,215.20 244.64,219.80 245.68,223.91 247.74,227.47 250.79,230.44 254.78,232.76 259.65,234.40 265.34,235.33 271.75,235.55 278.78,235.05 286.34,233.83 294.30,231.92 302.54,229.34 310.95,226.13 319.38,222.34 327.72,218.03 335.84,213.27 343.61,208.12 350.92,202.66 357.66,196.99 363.72,191.17 369.01,185.31 373.45,179.48 376.98,173.78 379.54,168.30 381.09,163.12 381.61,158.31 ' style='stroke-width: 2.13; stroke: #FF0000; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='253.86,37.97 253.43,34.21 252.15,34.20 250.04,37.95 247.13,45.40 243.47,56.45 239.10,70.91 234.10,88.57 228.55,109.17 222.52,132.39 216.11,157.88 209.41,185.26 202.54,214.10 195.58,243.98 188.65,274.43 181.85,305.00 175.28,335.22 169.05,364.64 163.25,392.81 157.96,419.30 153.27,443.71 149.25,465.67 145.96,484.85 143.44,500.96 141.75,513.74 140.89,523.02 140.89,528.65 141.75,530.54 143.44,528.66 145.96,523.05 149.25,513.79 153.27,501.01 157.96,484.91 163.25,465.75 169.05,443.79 175.28,419.39 181.85,392.91 188.65,364.75 195.58,335.33 202.54,305.11 209.41,274.54 216.11,244.09 222.52,214.21 228.55,185.36 234.10,157.98 239.10,132.48 243.47,109.25 247.13,88.64 250.04,70.97 252.15,56.49 253.43,45.44 253.86,37.97 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='381.37,576.48 380.22,564.04 376.82,549.96 371.20,534.46 363.46,517.77 353.71,500.15 342.09,481.86 328.79,463.18 314.01,444.39 297.97,425.79 280.91,407.64 263.09,390.23 244.78,373.82 226.26,358.65 207.82,344.97 189.72,332.97 172.25,322.84 155.66,314.73 140.22,308.76 126.15,305.03 113.67,303.58 102.96,304.46 94.20,307.63 87.51,313.05 82.99,320.64 80.71,330.29 80.71,341.84 82.99,355.13 87.51,369.95 94.20,386.07 102.96,403.26 113.67,421.25 126.15,439.77 140.22,458.54 155.66,477.27 172.25,495.68 189.72,513.49 207.82,530.44 226.26,546.25 244.78,560.70 263.09,573.57 280.91,584.66 297.97,593.80 314.01,600.85 328.79,605.71 342.09,608.30 353.71,608.59 363.46,606.56 371.20,602.26 376.82,595.74 380.22,587.10 381.37,576.48 ' style='stroke-width: 2.13; stroke: #A52A2A; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='542.91' y2='176.32' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='542.35,181.97 542.91,176.32 537.75,178.66 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='621.45' y2='278.40' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='617.51,282.47 621.45,278.40 615.95,277.02 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='594.87' y2='214.01' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='592.56,219.19 594.87,214.01 589.23,214.60 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='574.70' y2='415.03' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='569.03,415.06 574.70,415.03 571.84,410.13 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='592.42' y2='325.31' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='587.64,328.37 592.42,325.31 587.38,322.70 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='563.46' y2='454.26' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='557.92,453.04 563.46,454.26 561.74,448.86 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='616.87' y2='396.71' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='611.31,397.80 616.87,396.71 613.14,392.44 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='507.86' y2='144.74' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='508.61,150.36 507.86,144.74 503.37,148.21 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='576.82' y2='222.38' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='574.61,227.60 576.82,222.38 571.19,223.07 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='616.02' y2='326.02' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='611.22,329.03 616.02,326.02 611.01,323.37 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='348.60' y2='187.47' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='353.48,190.36 348.60,187.47 348.54,193.14 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='592.57' y2='328.13' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='587.75,331.11 592.57,328.13 587.58,325.44 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='607.91' y2='338.55' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='602.92,341.23 607.91,338.55 603.10,335.56 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='440.94' y2='138.16' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='443.51,143.21 440.94,138.16 437.85,142.91 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='501.60' y2='427.92' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='496.39,425.68 501.60,427.92 500.93,422.29 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='594.64' y2='224.75' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='592.10,229.82 594.64,224.75 588.98,225.09 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='619.33' y2='348.33' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='614.20,350.76 619.33,348.33 614.67,345.11 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='530.09' y2='324.13' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='525.45,327.38 530.09,324.13 524.95,321.74 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='472.66' y2='141.25' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='474.37,146.66 472.66,141.25 468.84,145.44 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='577.20' y2='419.40' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='571.53,419.35 577.20,419.40 574.41,414.47 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='569.24' y2='455.22' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='563.68,454.09 569.24,455.22 567.43,449.84 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='342.87' y2='202.59' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='347.96,205.08 342.87,202.59 343.26,208.24 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='499.23' y2='431.98' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='494.11,429.56 499.23,431.98 498.77,426.33 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='478.13' y2='258.86' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='477.86,264.52 478.13,258.86 473.09,261.46 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='568.47' y2='346.16' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='563.32,348.51 568.47,346.16 563.86,342.87 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<line x1='430.55' y1='332.87' x2='385.95' y2='298.59' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<polyline points='391.57,299.34 385.95,298.59 388.12,303.83 ' style='stroke-width: 1.07; stroke: #8B0000; stroke-linecap: butt;' />
-<text x='554.15' y='164.45' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='102.19px' lengthAdjust='spacingAndGlyphs'>O2_respiration_cbb3</text>
-<text x='640.54' y='276.74' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='95.44px' lengthAdjust='spacingAndGlyphs'>O2_respiration_cox</text>
-<text x='611.31' y='205.91' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='72.19px' lengthAdjust='spacingAndGlyphs'>O2_respiration</text>
-<text x='589.12' y='427.03' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='80.78px' lengthAdjust='spacingAndGlyphs'>Methanogenesis</text>
-<text x='608.60' y='328.33' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='70.34px' lengthAdjust='spacingAndGlyphs'>WLP_Bacteria</text>
-<text x='576.75' y='470.18' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='70.97px' lengthAdjust='spacingAndGlyphs'>WLP_Archaea</text>
-<text x='635.50' y='406.88' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='66.09px' lengthAdjust='spacingAndGlyphs'>Acetogenesis</text>
-<text x='515.59' y='129.71' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='104.66px' lengthAdjust='spacingAndGlyphs'>Acetate_fermentation</text>
-<text x='591.45' y='215.11' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='111.34px' lengthAdjust='spacingAndGlyphs'>Alcoholic_fermentation</text>
-<text x='634.57' y='329.12' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='99.12px' lengthAdjust='spacingAndGlyphs'>Caffeate_respiration</text>
-<text x='340.40' y='176.71' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='118.75px' lengthAdjust='spacingAndGlyphs'>Polyphenol_degradation</text>
-<text x='608.78' y='331.44' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='85.69px' lengthAdjust='spacingAndGlyphs'>Sulfate_reduction</text>
-<text x='625.65' y='342.91' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='82.00px' lengthAdjust='spacingAndGlyphs'>Sulfite_reduction</text>
-<text x='441.98' y='122.47' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='102.78px' lengthAdjust='spacingAndGlyphs'>Sulfur_OM_cleveage</text>
-<text x='508.70' y='441.21' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='90.50px' lengthAdjust='spacingAndGlyphs'>DMSO_respiration</text>
-<text x='611.04' y='217.72' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='66.66px' lengthAdjust='spacingAndGlyphs'>Denitrification</text>
-<text x='638.21' y='353.66' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='77.09px' lengthAdjust='spacingAndGlyphs'>N2O_producing</text>
-<text x='540.04' y='327.04' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='85.03px' lengthAdjust='spacingAndGlyphs'>N2O_scavengers</text>
-<text x='476.87' y='125.87' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='150.44px' lengthAdjust='spacingAndGlyphs'>Dissimilatory_nitrate_reduction</text>
-<text x='591.86' y='431.84' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='82.59px' lengthAdjust='spacingAndGlyphs'>Nitrogen_fixation</text>
-<text x='583.11' y='471.23' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='89.97px' lengthAdjust='spacingAndGlyphs'>lignin_degradation</text>
-<text x='334.10' y='193.34' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='113.84px' lengthAdjust='spacingAndGlyphs'>highAff_methanotrophy</text>
-<text x='506.10' y='445.67' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='31.78px' lengthAdjust='spacingAndGlyphs'>ANME</text>
-<text x='482.89' y='255.24' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='73.44px' lengthAdjust='spacingAndGlyphs'>methanotrophy</text>
-<text x='582.27' y='351.27' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='42.19px' lengthAdjust='spacingAndGlyphs'>FeRBies</text>
-<text x='381.49' y='298.95' text-anchor='middle' style='font-size: 11.00px; font-style: italic;fill: #8B0000; font-family: "Liberation Sans";' textLength='42.81px' lengthAdjust='spacingAndGlyphs'>FeOBies</text>
-</g>
-<g clip-path='url(#cpMC4wMHwxMjMzLjUxfDAuMDB8NjY4LjE5)'>
-<text x='25.88' y='496.85' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='7.81px' lengthAdjust='spacingAndGlyphs'>-3</text>
-<text x='25.88' y='335.90' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='25.88' y='174.95' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>3</text>
-<text x='25.88' y='14.01' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>6</text>
-<polyline points='28.07,493.82 30.81,493.82 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='28.07,332.87 30.81,332.87 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='28.07,171.93 30.81,171.93 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='28.07,10.98 30.81,10.98 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='92.36,640.05 92.36,637.31 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='430.55,640.05 430.55,637.31 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='768.73,640.05 768.73,637.31 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<polyline points='1106.91,640.05 1106.91,637.31 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
-<text x='92.36' y='648.29' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='7.81px' lengthAdjust='spacingAndGlyphs'>-5</text>
-<text x='430.55' y='648.29' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='768.73' y='648.29' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>5</text>
-<text x='1106.91' y='648.29' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='9.78px' lengthAdjust='spacingAndGlyphs'>10</text>
-<text x='579.71' y='660.43' text-anchor='middle' style='font-size: 11.00px; font-family: "Liberation Sans";' textLength='70.34px' lengthAdjust='spacingAndGlyphs'>PCA1 (41.2%)</text>
-<text transform='translate(13.05,321.39) rotate(-90)' text-anchor='middle' style='font-size: 11.00px; font-family: "Liberation Sans";' textLength='70.34px' lengthAdjust='spacingAndGlyphs'>PCA2 (23.2%)</text>
-<rect x='1139.56' y='210.26' width='44.01' height='139.67' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
-<text x='1145.04' y='224.44' style='font-size: 11.00px; font-family: "Liberation Sans";' textLength='32.41px' lengthAdjust='spacingAndGlyphs'>cluster</text>
-<rect x='1145.04' y='231.06' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<circle cx='1156.38' cy='242.40' r='8.89' style='stroke-width: 0.71; stroke: #00FF00; fill: #00FF00;' />
-<line x1='1147.31' y1='242.40' x2='1165.45' y2='242.40' style='stroke-width: 2.13; stroke: #00FF00; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<rect x='1145.04' y='253.74' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<circle cx='1156.38' cy='265.08' r='8.89' style='stroke-width: 0.71; stroke: #0000FF; fill: #0000FF;' />
-<line x1='1147.31' y1='265.08' x2='1165.45' y2='265.08' style='stroke-width: 2.13; stroke: #0000FF; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<rect x='1145.04' y='276.42' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<circle cx='1156.38' cy='287.76' r='8.89' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
-<line x1='1147.31' y1='287.76' x2='1165.45' y2='287.76' style='stroke-width: 2.13; stroke: #FF0000; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<rect x='1145.04' y='299.10' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<circle cx='1156.38' cy='310.43' r='8.89' style='stroke-width: 0.71; fill: #000000;' />
-<line x1='1147.31' y1='310.43' x2='1165.45' y2='310.43' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<rect x='1145.04' y='321.77' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<circle cx='1156.38' cy='333.11' r='8.89' style='stroke-width: 0.71; stroke: #A52A2A; fill: #A52A2A;' />
-<line x1='1147.31' y1='333.11' x2='1165.45' y2='333.11' style='stroke-width: 2.13; stroke: #A52A2A; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<text x='1173.19' y='245.43' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='1173.19' y='268.11' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='1173.19' y='290.78' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>3</text>
-<text x='1173.19' y='313.46' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>4</text>
-<text x='1173.19' y='336.14' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>5</text>
-<rect x='1139.56' y='360.89' width='88.47' height='71.64' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
-<text x='1145.04' y='375.08' style='font-size: 11.00px; font-family: "Liberation Sans";' textLength='36.72px' lengthAdjust='spacingAndGlyphs'>Subsite</text>
-<rect x='1145.04' y='381.70' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<circle cx='1156.38' cy='393.03' r='8.89' style='stroke-width: 0.71; stroke: none; fill: #000000;' />
-<rect x='1145.04' y='404.37' width='22.68' height='22.68' style='stroke-width: 1.07; stroke: none; fill: #EBEBEB;' />
-<polygon points='1156.38,401.89 1168.35,422.62 1144.40,422.62 ' style='stroke-width: 0.71; stroke: none; fill: #000000;' />
-<text x='1173.19' y='396.06' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='22.02px' lengthAdjust='spacingAndGlyphs'>Palsa</text>
-<text x='1173.19' y='418.74' style='font-size: 8.80px; font-family: "Liberation Sans";' textLength='49.36px' lengthAdjust='spacingAndGlyphs'>Thermokarst</text>
-</g>
-</g>
+    </defs>
+    <defs
+       id="defs11" />
+    <defs
+       id="defs20" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath933">
+      <g
+         id="g937">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect935" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath939">
+      <g
+         id="g943">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect941" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath945">
+      <g
+         id="g949">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect947" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath951">
+      <g
+         id="g955">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect953" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath957">
+      <g
+         id="g961">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect959" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath963">
+      <g
+         id="g967">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect965" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath969">
+      <g
+         id="g973">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect971" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath975">
+      <g
+         id="g979">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect977" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath981">
+      <g
+         id="g985">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect983" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath987">
+      <g
+         id="g991">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect989" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath993">
+      <g
+         id="g997">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect995" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath999">
+      <g
+         id="g1003">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1001" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1005">
+      <g
+         id="g1009">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1007" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1011">
+      <g
+         id="g1015">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1013" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1017">
+      <g
+         id="g1021">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1019" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1023">
+      <g
+         id="g1027">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1025" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1029">
+      <g
+         id="g1033">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1031" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1035">
+      <g
+         id="g1039">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1037" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1041">
+      <g
+         id="g1045">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1043" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1047">
+      <g
+         id="g1051">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1049" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1053">
+      <g
+         id="g1057">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1055" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1059">
+      <g
+         id="g1063">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1061" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1065">
+      <g
+         id="g1069">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1067" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1071">
+      <g
+         id="g1075">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1073" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1077">
+      <g
+         id="g1081">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1079" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1083">
+      <g
+         id="g1087">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1085" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1089">
+      <g
+         id="g1093">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1091" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1095">
+      <g
+         id="g1099">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1097" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1101">
+      <g
+         id="g1105">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1103" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1112">
+      <g
+         id="g1116">
+        <rect
+           x="0"
+           y="0"
+           width="1233.51"
+           height="668.19"
+           id="rect1114" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1258">
+      <g
+         id="g1262">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1260" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1264">
+      <g
+         id="g1268">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1266" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1270">
+      <g
+         id="g1274">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1272" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1276">
+      <g
+         id="g1280">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1278" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1282">
+      <g
+         id="g1286">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1284" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1288">
+      <g
+         id="g1292">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1290" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1294">
+      <g
+         id="g1298">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1296" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1300">
+      <g
+         id="g1304">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1302" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1306">
+      <g
+         id="g1310">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1308" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1312">
+      <g
+         id="g1316">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1314" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1318">
+      <g
+         id="g1322">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1320" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1324">
+      <g
+         id="g1328">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1326" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1330">
+      <g
+         id="g1334">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1332" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1336">
+      <g
+         id="g1340">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1338" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1342">
+      <g
+         id="g1346">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1344" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1348">
+      <g
+         id="g1352">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1350" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1354">
+      <g
+         id="g1358">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1356" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1360">
+      <g
+         id="g1364">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1362" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1366">
+      <g
+         id="g1370">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1368" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1372">
+      <g
+         id="g1376">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1374" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1378">
+      <g
+         id="g1382">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1380" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1384">
+      <g
+         id="g1388">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1386" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1390">
+      <g
+         id="g1394">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1392" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1396">
+      <g
+         id="g1400">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1398" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1402">
+      <g
+         id="g1406">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1404" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1408">
+      <g
+         id="g1412">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1410" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1414">
+      <g
+         id="g1418">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1416" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1420">
+      <g
+         id="g1424">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1422" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1426">
+      <g
+         id="g1430">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1428" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1432">
+      <g
+         id="g1436">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1434" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1438">
+      <g
+         id="g1442">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1440" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1444">
+      <g
+         id="g1448">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1446" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1450">
+      <g
+         id="g1454">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1452" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1456">
+      <g
+         id="g1460">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1458" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1462">
+      <g
+         id="g1466">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1464" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1468">
+      <g
+         id="g1472">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1470" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1474">
+      <g
+         id="g1478">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1476" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1480">
+      <g
+         id="g1484">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1482" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1486">
+      <g
+         id="g1490">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1488" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1492">
+      <g
+         id="g1496">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1494" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1498">
+      <g
+         id="g1502">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1500" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1504">
+      <g
+         id="g1508">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1506" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1510">
+      <g
+         id="g1514">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1512" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1516">
+      <g
+         id="g1520">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1518" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1522">
+      <g
+         id="g1526">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1524" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1528">
+      <g
+         id="g1532">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1530" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1534">
+      <g
+         id="g1538">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1536" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1540">
+      <g
+         id="g1544">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1542" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1546">
+      <g
+         id="g1550">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1548" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1552">
+      <g
+         id="g1556">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1554" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1558">
+      <g
+         id="g1562">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1560" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1564">
+      <g
+         id="g1568">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1566" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1570">
+      <g
+         id="g1574">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1572" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1576">
+      <g
+         id="g1580">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1578" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1582">
+      <g
+         id="g1586">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1584" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1588">
+      <g
+         id="g1592">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1590" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1594">
+      <g
+         id="g1598">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1596" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1600">
+      <g
+         id="g1604">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1602" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1606">
+      <g
+         id="g1610">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1608" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1612">
+      <g
+         id="g1616">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1614" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1618">
+      <g
+         id="g1622">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1620" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1624">
+      <g
+         id="g1628">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1626" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1630">
+      <g
+         id="g1634">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1632" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1636">
+      <g
+         id="g1640">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1638" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1642">
+      <g
+         id="g1646">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1644" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1648">
+      <g
+         id="g1652">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1650" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1654">
+      <g
+         id="g1658">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1656" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1660">
+      <g
+         id="g1664">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1662" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1666">
+      <g
+         id="g1670">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1668" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1672">
+      <g
+         id="g1676">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1674" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1678">
+      <g
+         id="g1682">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1680" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1684">
+      <g
+         id="g1688">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1686" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1690">
+      <g
+         id="g1694">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1692" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1696">
+      <g
+         id="g1700">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1698" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1702">
+      <g
+         id="g1706">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1704" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1708">
+      <g
+         id="g1712">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1710" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1714">
+      <g
+         id="g1718">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1716" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1720">
+      <g
+         id="g1724">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1722" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1726">
+      <g
+         id="g1730">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1728" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1732">
+      <g
+         id="g1736">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1734" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1738">
+      <g
+         id="g1742">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1740" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1744">
+      <g
+         id="g1748">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1746" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1750">
+      <g
+         id="g1754">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1752" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1756">
+      <g
+         id="g1760">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1758" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1762">
+      <g
+         id="g1766">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1764" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1768">
+      <g
+         id="g1772">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1770" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1774">
+      <g
+         id="g1778">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1776" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1780">
+      <g
+         id="g1784">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1782" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1786">
+      <g
+         id="g1790">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1788" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1792">
+      <g
+         id="g1796">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1794" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1798">
+      <g
+         id="g1802">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1800" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1804">
+      <g
+         id="g1808">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1806" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1810">
+      <g
+         id="g1814">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1812" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1816">
+      <g
+         id="g1820">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1818" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1822">
+      <g
+         id="g1826">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1824" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1828">
+      <g
+         id="g1832">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1830" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1834">
+      <g
+         id="g1838">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1836" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1840">
+      <g
+         id="g1844">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1842" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1846">
+      <g
+         id="g1850">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1848" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1852">
+      <g
+         id="g1856">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1854" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1858">
+      <g
+         id="g1862">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1860" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1864">
+      <g
+         id="g1868">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1866" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1870">
+      <g
+         id="g1874">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1872" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1876">
+      <g
+         id="g1880">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1878" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1882">
+      <g
+         id="g1886">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1884" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1888">
+      <g
+         id="g1892">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1890" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1894">
+      <g
+         id="g1898">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1896" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1900">
+      <g
+         id="g1904">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1902" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1906">
+      <g
+         id="g1910">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1908" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1912">
+      <g
+         id="g1916">
+        <rect
+           x="30.809999"
+           y="5.48"
+           width="1097.79"
+           height="631.83002"
+           id="rect1914" />
+      </g>
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview398"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt"
+     showgrid="false"
+     inkscape:zoom="11.987766"
+     inkscape:cx="809.90902"
+     inkscape:cy="477.02798"
+     inkscape:window-width="1214"
+     inkscape:window-height="731"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg396" />
+  <rect
+     width="100%"
+     height="100%"
+     style="fill:#ffffff;stroke:none"
+     id="rect6"
+     x="0"
+     y="0" />
+  <rect
+     x="-1.3e-13"
+     y="0"
+     width="1233.51"
+     height="668.19"
+     style="fill:#ffffff;stroke:#ffffff;stroke-width:1.07"
+     id="rect13"
+     clip-path="url(#clipPath1112)" />
+  <g
+     id="g7045-2"
+     transform="translate(-5.3918072,35.920495)"
+     style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stop-color:#000000;font-variation-settings:normal;vector-effect:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;-inkscape-stroke:none;stop-opacity:1"
+       id="rect4289-3-6-7-3-9"
+       width="111.58418"
+       height="20.594694"
+       x="585.24774"
+       y="259.09341" />
+    <text
+       x="640.53998"
+       y="276.73999"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#ffffff;font-variation-settings:normal;vector-effect:none;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+       textLength="95.440002"
+       lengthAdjust="spacingAndGlyphs"
+       id="text244-1"
+       transform="translate(0,-3.6204549)">O<tspan
+   style="font-size:65%;baseline-shift:sub;font-variation-settings:normal;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+   id="tspan7013-2">2</tspan> respiration cox</text>
+  </g>
+  <rect
+     x="30.809999"
+     y="5.48"
+     width="1097.79"
+     height="631.83002"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect22"
+     clip-path="url(#clipPath1912)"
+     transform="translate(-25.930733,-27.350148)" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-3-6-7-5-2"
+     width="120.86517"
+     height="46.919823"
+     x="750.26105"
+     y="316.39438" />
+  <polyline
+     points="30.81,574.29 1128.60,574.29 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline24"
+     clip-path="url(#clipPath1906)" />
+  <polyline
+     points="30.81,413.34 1128.60,413.34 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline26"
+     clip-path="url(#clipPath1900)" />
+  <polyline
+     points="30.81,252.40 1128.60,252.40 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline28"
+     clip-path="url(#clipPath1894)" />
+  <polyline
+     points="30.81,91.45 1128.60,91.45 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline30"
+     clip-path="url(#clipPath1888)" />
+  <polyline
+     points="261.46,637.31 261.46,5.48 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline32"
+     clip-path="url(#clipPath1882)" />
+  <polyline
+     points="599.64,637.31 599.64,5.48 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline34"
+     clip-path="url(#clipPath1876)" />
+  <g
+     id="g7045">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-3-6-7-3"
+       width="111.58418"
+       height="20.594694"
+       x="585.24774"
+       y="259.09341" />
+    <text
+       x="640.53998"
+       y="276.73999"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="95.440002"
+       lengthAdjust="spacingAndGlyphs"
+       id="text244"
+       transform="translate(0,-3.6204549)">O<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7013">2</tspan> respiration cox</text>
+  </g>
+  <polyline
+     points="937.82,637.31 937.82,5.48 "
+     style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
+     id="polyline36"
+     clip-path="url(#clipPath1870)" />
+  <polyline
+     points="30.81,493.82 1128.60,493.82 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline38"
+     clip-path="url(#clipPath1864)" />
+  <polyline
+     points="30.81,332.87 1128.60,332.87 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline40"
+     clip-path="url(#clipPath1858)" />
+  <polyline
+     points="30.81,171.93 1128.60,171.93 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline42"
+     clip-path="url(#clipPath1852)" />
+  <polyline
+     points="30.81,10.98 1128.60,10.98 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline44"
+     clip-path="url(#clipPath1846)" />
+  <polyline
+     points="92.36,637.31 92.36,5.48 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline46"
+     clip-path="url(#clipPath1840)" />
+  <polyline
+     points="430.55,637.31 430.55,5.48 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline48"
+     clip-path="url(#clipPath1834)" />
+  <polyline
+     points="768.73,637.31 768.73,5.48 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline50"
+     clip-path="url(#clipPath1828)" />
+  <polyline
+     points="1106.91,637.31 1106.91,5.48 "
+     style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline52"
+     clip-path="url(#clipPath1822)" />
+  <circle
+     cx="356.67001"
+     cy="192.27"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle54"
+     clip-path="url(#clipPath1816)" />
+  <circle
+     cx="336.17001"
+     cy="146.14999"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle56"
+     clip-path="url(#clipPath1810)" />
+  <circle
+     cx="196.7"
+     cy="296.14999"
+     r="8.8900003"
+     style="fill:#000000;stroke:none;stroke-width:0.71"
+     id="circle58"
+     clip-path="url(#clipPath1804)" />
+  <circle
+     cx="177.95"
+     cy="376.47"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle60"
+     clip-path="url(#clipPath1798)" />
+  <circle
+     cx="165.64"
+     cy="393.07001"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle62"
+     clip-path="url(#clipPath1792)" />
+  <circle
+     cx="309.39999"
+     cy="199.94"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle64"
+     clip-path="url(#clipPath1786)" />
+  <circle
+     cx="281.53"
+     cy="190.11"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle66"
+     clip-path="url(#clipPath1780)" />
+  <circle
+     cx="188.47"
+     cy="292.79001"
+     r="8.8900003"
+     style="fill:#000000;stroke:none;stroke-width:0.71"
+     id="circle68"
+     clip-path="url(#clipPath1774)" />
+  <circle
+     cx="222.2"
+     cy="464.66"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle70"
+     clip-path="url(#clipPath1768)" />
+  <circle
+     cx="392.42001"
+     cy="596.85999"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle72"
+     clip-path="url(#clipPath1762)" />
+  <circle
+     cx="351.73001"
+     cy="158.64"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle74"
+     clip-path="url(#clipPath1756)" />
+  <circle
+     cx="318.28"
+     cy="196.88"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle76"
+     clip-path="url(#clipPath1750)" />
+  <circle
+     cx="174.33"
+     cy="395.20999"
+     r="8.8900003"
+     style="fill:#000000;stroke:none;stroke-width:0.71"
+     id="circle78"
+     clip-path="url(#clipPath1744)" />
+  <circle
+     cx="168.17999"
+     cy="471.94"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle80"
+     clip-path="url(#clipPath1738)" />
+  <circle
+     cx="219.87"
+     cy="484.67001"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle82"
+     clip-path="url(#clipPath1732)" />
+  <circle
+     cx="286.23001"
+     cy="216.24001"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle84"
+     clip-path="url(#clipPath1726)" />
+  <polyline
+     points="381.61,158.31 381.09,153.95 379.54,150.10 376.98,146.83 373.45,144.18 369.01,142.20 363.72,140.91 357.66,140.33 350.92,140.47 343.61,141.34 335.84,142.90 327.72,145.16 319.38,148.05 310.95,151.56 302.54,155.61 294.30,160.16 286.34,165.13 278.78,170.44 271.75,176.02 265.34,181.77 259.65,187.63 254.78,193.48 250.79,199.25 247.74,204.85 245.68,210.20 244.64,215.20 244.64,219.80 245.68,223.91 247.74,227.47 250.79,230.44 254.78,232.76 259.65,234.40 265.34,235.33 271.75,235.55 278.78,235.05 286.34,233.83 294.30,231.92 302.54,229.34 310.95,226.13 319.38,222.34 327.72,218.03 335.84,213.27 343.61,208.12 350.92,202.66 357.66,196.99 363.72,191.17 369.01,185.31 373.45,179.48 376.98,173.78 379.54,168.30 381.09,163.12 381.61,158.31 "
+     style="stroke:#ff0000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     id="polyline132"
+     clip-path="url(#clipPath1582)" />
+  <circle
+     cx="264.45999"
+     cy="203.23"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:none;stroke-width:0.71"
+     id="circle86"
+     clip-path="url(#clipPath1720)" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-5"
+     width="120.17939"
+     height="22.783157"
+     x="225.84947"
+     y="178.74812" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-5-6"
+     width="120.17939"
+     height="22.783157"
+     x="278.84259"
+     y="162.47015" />
+  <circle
+     cx="229.78999"
+     cy="144.39"
+     r="8.8900003"
+     style="fill:#000000;stroke:none;stroke-width:0.71"
+     id="circle88"
+     clip-path="url(#clipPath1714)" />
+  <circle
+     cx="269.60001"
+     cy="491.35001"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle90"
+     clip-path="url(#clipPath1708)" />
+  <circle
+     cx="231.31"
+     cy="370.23999"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:none;stroke-width:0.71"
+     id="circle92"
+     clip-path="url(#clipPath1702)" />
+  <polygon
+     points="414.95,212.95 391.01,212.95 402.98,192.21 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon94"
+     clip-path="url(#clipPath1696)" />
+  <polygon
+     points="856.87,256.57 832.92,256.57 844.89,235.83 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon96"
+     clip-path="url(#clipPath1690)" />
+  <polygon
+     points="643.53,140.28 619.58,140.28 631.55,119.54 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon98"
+     clip-path="url(#clipPath1684)" />
+  <polygon
+     points="572.24,370.01 548.3,370.01 560.27,349.28 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon100"
+     clip-path="url(#clipPath1678)" />
+  <polygon
+     points="459.36,542.78 435.42,542.78 447.39,522.04 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon102"
+     clip-path="url(#clipPath1672)" />
+  <polygon
+     points="477.86,236.83 453.91,236.83 465.89,216.1 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon104"
+     clip-path="url(#clipPath1666)" />
+  <polygon
+     points="562.12,531.22 538.18,531.22 550.15,510.48 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon106"
+     clip-path="url(#clipPath1660)" />
+  <polygon
+     points="509.19,553.06 485.24,553.06 497.22,532.32 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon108"
+     clip-path="url(#clipPath1654)" />
+  <polygon
+     points="529.68,293.14 505.73,293.14 517.71,272.4 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon110"
+     clip-path="url(#clipPath1648)" />
+  <polygon
+     points="717.95,380.84 694.01,380.84 705.98,360.11 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon112"
+     clip-path="url(#clipPath1642)" />
+  <polygon
+     points="635.58,456.25 611.63,456.25 623.61,435.51 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon114"
+     clip-path="url(#clipPath1636)" />
+  <polygon
+     points="606.18,495.23 582.24,495.23 594.21,474.49 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon116"
+     clip-path="url(#clipPath1630)" />
+  <polygon
+     points="723.51,255.21 699.57,255.21 711.54,234.47 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon118"
+     clip-path="url(#clipPath1624)" />
+  <polygon
+     points="963.19,305.99 939.25,305.99 951.22,285.25 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon120"
+     clip-path="url(#clipPath1618)" />
+  <polygon
+     points="938.19,274.25 914.24,274.25 926.21,253.51 "
+     style="fill:#00ff00;stroke:none;stroke-width:0.71"
+     id="polygon122"
+     clip-path="url(#clipPath1612)" />
+  <polygon
+     points="688.33,410.85 664.39,410.85 676.36,390.12 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon124"
+     clip-path="url(#clipPath1606)" />
+  <polygon
+     points="694.1,437.04 670.15,437.04 682.12,416.3 "
+     style="fill:#0000ff;stroke:none;stroke-width:0.71"
+     id="polygon126"
+     clip-path="url(#clipPath1600)" />
+  <polyline
+     points="1078.70,301.02 1075.71,285.49 1066.79,269.50 1052.06,253.28 1031.76,237.09 1006.19,221.17 975.74,205.75 940.88,191.09 902.12,177.38 860.05,164.86 815.33,153.70 768.61,144.07 720.62,136.12 672.07,129.97 623.71,125.72 576.26,123.42 530.46,123.12 486.98,124.81 446.49,128.48 409.61,134.06 376.89,141.47 348.83,150.60 325.85,161.31 308.30,173.44 296.46,186.81 290.49,201.20 290.49,216.41 296.46,232.21 308.30,248.34 325.85,264.58 348.83,280.67 376.89,296.36 409.61,311.43 446.49,325.64 486.98,338.78 530.46,350.65 576.26,361.06 623.71,369.87 672.07,376.93 720.62,382.14 768.61,385.42 815.33,386.73 860.05,386.03 902.12,383.35 940.88,378.71 975.74,372.21 1006.19,363.92 1031.76,353.98 1052.06,342.53 1066.79,329.76 1075.71,315.86 1078.70,301.02 "
+     style="stroke:#00ff00;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     id="polyline128"
+     clip-path="url(#clipPath1594)" />
+  <polyline
+     points="745.49,377.75 744.23,366.06 740.46,355.92 734.24,347.47 725.67,340.84 714.87,336.13 702.02,333.42 687.29,332.74 670.93,334.11 653.16,337.50 634.28,342.86 614.55,350.12 594.29,359.15 573.79,369.84 553.36,382.00 533.33,395.46 513.99,410.02 495.63,425.45 478.53,441.52 462.96,457.98 449.14,474.60 437.29,491.10 427.59,507.25 420.18,522.80 415.18,537.52 412.66,551.17 412.66,563.56 415.18,574.50 420.18,583.81 427.59,591.37 437.29,597.04 449.14,600.76 462.96,602.46 478.53,602.12 495.63,599.73 513.99,595.35 533.33,589.03 553.36,580.86 573.79,570.99 594.29,559.54 614.55,546.70 634.28,532.67 653.16,517.65 670.93,501.87 687.29,485.57 702.02,469.00 714.87,452.41 725.67,436.05 734.24,420.17 740.46,405.01 744.23,390.79 745.49,377.75 "
+     style="stroke:#0000ff;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     id="polyline130"
+     clip-path="url(#clipPath1588)" />
+  <polyline
+     points="253.86,37.97 253.43,34.21 252.15,34.20 250.04,37.95 247.13,45.40 243.47,56.45 239.10,70.91 234.10,88.57 228.55,109.17 222.52,132.39 216.11,157.88 209.41,185.26 202.54,214.10 195.58,243.98 188.65,274.43 181.85,305.00 175.28,335.22 169.05,364.64 163.25,392.81 157.96,419.30 153.27,443.71 149.25,465.67 145.96,484.85 143.44,500.96 141.75,513.74 140.89,523.02 140.89,528.65 141.75,530.54 143.44,528.66 145.96,523.05 149.25,513.79 153.27,501.01 157.96,484.91 163.25,465.75 169.05,443.79 175.28,419.39 181.85,392.91 188.65,364.75 195.58,335.33 202.54,305.11 209.41,274.54 216.11,244.09 222.52,214.21 228.55,185.36 234.10,157.98 239.10,132.48 243.47,109.25 247.13,88.64 250.04,70.97 252.15,56.49 253.43,45.44 253.86,37.97 "
+     style="stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none;stroke:#000000;stroke-opacity:1"
+     id="polyline134"
+     clip-path="url(#clipPath1576)" />
+  <polyline
+     points="381.37,576.48 380.22,564.04 376.82,549.96 371.20,534.46 363.46,517.77 353.71,500.15 342.09,481.86 328.79,463.18 314.01,444.39 297.97,425.79 280.91,407.64 263.09,390.23 244.78,373.82 226.26,358.65 207.82,344.97 189.72,332.97 172.25,322.84 155.66,314.73 140.22,308.76 126.15,305.03 113.67,303.58 102.96,304.46 94.20,307.63 87.51,313.05 82.99,320.64 80.71,330.29 80.71,341.84 82.99,355.13 87.51,369.95 94.20,386.07 102.96,403.26 113.67,421.25 126.15,439.77 140.22,458.54 155.66,477.27 172.25,495.68 189.72,513.49 207.82,530.44 226.26,546.25 244.78,560.70 263.09,573.57 280.91,584.66 297.97,593.80 314.01,600.85 328.79,605.71 342.09,608.30 353.71,608.59 363.46,606.56 371.20,602.26 376.82,595.74 380.22,587.10 381.37,576.48 "
+     style="stroke:#a52a2a;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     id="polyline136"
+     clip-path="url(#clipPath1570)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="542.90997"
+     y2="176.32001"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line138"
+     clip-path="url(#clipPath1564)" />
+  <polyline
+     points="542.35,181.97 542.91,176.32 537.75,178.66 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline140"
+     clip-path="url(#clipPath1558)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="621.45001"
+     y2="278.39999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line142"
+     clip-path="url(#clipPath1552)" />
+  <polyline
+     points="617.51,282.47 621.45,278.40 615.95,277.02 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline144"
+     clip-path="url(#clipPath1546)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="594.87"
+     y2="214.00999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line146"
+     clip-path="url(#clipPath1540)" />
+  <polyline
+     points="592.56,219.19 594.87,214.01 589.23,214.60 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline148"
+     clip-path="url(#clipPath1534)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="574.70001"
+     y2="415.03"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line150"
+     clip-path="url(#clipPath1528)" />
+  <polyline
+     points="569.03,415.06 574.70,415.03 571.84,410.13 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline152"
+     clip-path="url(#clipPath1522)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="592.41998"
+     y2="325.31"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line154"
+     clip-path="url(#clipPath1516)" />
+  <polyline
+     points="587.64,328.37 592.42,325.31 587.38,322.70 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline156"
+     clip-path="url(#clipPath1510)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="563.46002"
+     y2="454.26001"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line158"
+     clip-path="url(#clipPath1504)" />
+  <polyline
+     points="557.92,453.04 563.46,454.26 561.74,448.86 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline160"
+     clip-path="url(#clipPath1498)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="616.87"
+     y2="396.70999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line162"
+     clip-path="url(#clipPath1492)" />
+  <polyline
+     points="611.31,397.80 616.87,396.71 613.14,392.44 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline164"
+     clip-path="url(#clipPath1486)" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-3-6"
+     width="157.49797"
+     height="19.947689"
+     x="500.18826"
+     y="133.67937" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-3-6-7"
+     width="157.49797"
+     height="19.947689"
+     x="530.83777"
+     y="154.43588" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="507.85999"
+     y2="144.74001"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line166"
+     clip-path="url(#clipPath1480)" />
+  <polyline
+     points="508.61,150.36 507.86,144.74 503.37,148.21 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline168"
+     clip-path="url(#clipPath1474)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="576.82001"
+     y2="222.38"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line170"
+     clip-path="url(#clipPath1468)" />
+  <polyline
+     points="574.61,227.60 576.82,222.38 571.19,223.07 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline172"
+     clip-path="url(#clipPath1462)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="616.02002"
+     y2="326.01999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line174"
+     clip-path="url(#clipPath1456)" />
+  <polyline
+     points="611.22,329.03 616.02,326.02 611.01,323.37 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline176"
+     clip-path="url(#clipPath1450)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="348.60001"
+     y2="187.47"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line178"
+     clip-path="url(#clipPath1444)" />
+  <polyline
+     points="353.48,190.36 348.60,187.47 348.54,193.14 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline180"
+     clip-path="url(#clipPath1438)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="592.57001"
+     y2="328.13"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line182"
+     clip-path="url(#clipPath1432)" />
+  <polyline
+     points="587.75,331.11 592.57,328.13 587.58,325.44 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline184"
+     clip-path="url(#clipPath1426)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="607.90997"
+     y2="338.54999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line186"
+     clip-path="url(#clipPath1420)" />
+  <polyline
+     points="602.92,341.23 607.91,338.55 603.10,335.56 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline188"
+     clip-path="url(#clipPath1414)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="440.94"
+     y2="138.16"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line190"
+     clip-path="url(#clipPath1408)" />
+  <polyline
+     points="443.51,143.21 440.94,138.16 437.85,142.91 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline192"
+     clip-path="url(#clipPath1402)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="501.60001"
+     y2="427.92001"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line194"
+     clip-path="url(#clipPath1396)" />
+  <polyline
+     points="496.39,425.68 501.60,427.92 500.93,422.29 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline196"
+     clip-path="url(#clipPath1390)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="594.64001"
+     y2="224.75"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line198"
+     clip-path="url(#clipPath1384)" />
+  <polyline
+     points="592.10,229.82 594.64,224.75 588.98,225.09 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline200"
+     clip-path="url(#clipPath1378)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="619.33002"
+     y2="348.32999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line202"
+     clip-path="url(#clipPath1372)" />
+  <polyline
+     points="614.20,350.76 619.33,348.33 614.67,345.11 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline204"
+     clip-path="url(#clipPath1366)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="530.09003"
+     y2="324.13"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line206"
+     clip-path="url(#clipPath1360)" />
+  <g
+     id="g7930"
+     transform="translate(-111.58804,11.039081)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5-6-6"
+       width="94.679382"
+       height="16.783142"
+       x="600.34735"
+       y="295.08429" />
+    <text
+       x="540.03998"
+       y="327.04001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="85.029999"
+       lengthAdjust="spacingAndGlyphs"
+       id="text276"
+       transform="translate(107.42592,-20.634742)">N<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7920">2</tspan>O scavengers</text>
+  </g>
+  <polyline
+     points="525.45,327.38 530.09,324.13 524.95,321.74 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline208"
+     clip-path="url(#clipPath1354)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="472.66"
+     y2="141.25"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line210"
+     clip-path="url(#clipPath1348)" />
+  <polyline
+     points="474.37,146.66 472.66,141.25 468.84,145.44 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline212"
+     clip-path="url(#clipPath1342)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="577.20001"
+     y2="419.39999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line214"
+     clip-path="url(#clipPath1336)" />
+  <polyline
+     points="571.53,419.35 577.20,419.40 574.41,414.47 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline216"
+     clip-path="url(#clipPath1330)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="569.23999"
+     y2="455.22"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line218"
+     clip-path="url(#clipPath1324)" />
+  <polyline
+     points="563.68,454.09 569.24,455.22 567.43,449.84 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline220"
+     clip-path="url(#clipPath1318)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="342.87"
+     y2="202.59"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line222"
+     clip-path="url(#clipPath1312)" />
+  <polyline
+     points="347.96,205.08 342.87,202.59 343.26,208.24 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline224"
+     clip-path="url(#clipPath1306)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="499.23001"
+     y2="431.98001"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line226"
+     clip-path="url(#clipPath1300)" />
+  <polyline
+     points="494.11,429.56 499.23,431.98 498.77,426.33 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline228"
+     clip-path="url(#clipPath1294)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="478.13"
+     y2="258.85999"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line230"
+     clip-path="url(#clipPath1288)" />
+  <polyline
+     points="477.86,264.52 478.13,258.86 473.09,261.46 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline232"
+     clip-path="url(#clipPath1282)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="568.46997"
+     y2="346.16"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line234"
+     clip-path="url(#clipPath1276)" />
+  <polyline
+     points="563.32,348.51 568.47,346.16 563.86,342.87 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline236"
+     clip-path="url(#clipPath1270)" />
+  <line
+     x1="430.54999"
+     y1="332.87"
+     x2="385.95001"
+     y2="298.59"
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="line238"
+     clip-path="url(#clipPath1264)" />
+  <polyline
+     points="391.57,299.34 385.95,298.59 388.12,303.83 "
+     style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline240"
+     clip-path="url(#clipPath1258)" />
+  <text
+     x="554.15002"
+     y="164.45"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="102.19"
+     lengthAdjust="spacingAndGlyphs"
+     id="text242"
+     transform="translate(33.649539,3.4801104)">O<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7011">2</tspan> respiration (cbb3)</text>
+  <text
+     x="589.12"
+     y="427.03"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="80.779999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text248">Methanogenesis</text>
+  <text
+     x="576.75"
+     y="470.17999"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="70.970001"
+     lengthAdjust="spacingAndGlyphs"
+     id="text252">WLP_Archaea</text>
+  <text
+     x="635.5"
+     y="406.88"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="66.089996"
+     lengthAdjust="spacingAndGlyphs"
+     id="text254">Acetogenesis</text>
+  <text
+     x="515.59003"
+     y="129.71001"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="104.66"
+     lengthAdjust="spacingAndGlyphs"
+     id="text256"
+     transform="translate(49.12821,15.902931)">Acetate fermentation</text>
+  <text
+     x="340.39999"
+     y="176.71001"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="118.75"
+     lengthAdjust="spacingAndGlyphs"
+     id="text262"
+     transform="translate(0,4.5)">Polyphenol degradation</text>
+  <g
+     id="g7998"
+     transform="translate(-94.440029,16.54812)">
+    <g
+       id="g7045-0"
+       transform="translate(128.38697,14.537672)"
+       style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#ffffff;fill-opacity:0.839216;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1">
+      <rect
+         style="font-variation-settings:normal;vector-effect:none;fill:#ffffff;fill-opacity:0.839216;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+         id="rect4289-3-6-7-3-6"
+         width="107.8155"
+         height="38.536446"
+         x="585.82977"
+         y="260.46069" />
+    </g>
+    <text
+       x="608.59998"
+       y="328.32999"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="70.339996"
+       lengthAdjust="spacingAndGlyphs"
+       id="text250"
+       transform="translate(144.18051,-29.727542)">WLP Bacteria</text>
+    <text
+       x="634.57001"
+       y="329.12"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="99.120003"
+       lengthAdjust="spacingAndGlyphs"
+       id="text260"
+       transform="translate(132.9743,-41.658409)">Caffeate respiration</text>
+    <text
+       x="608.78003"
+       y="331.44"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="85.690002"
+       lengthAdjust="spacingAndGlyphs"
+       id="text264"
+       transform="translate(152.35259,-22.371993)">Sulfate reduction</text>
+  </g>
+  <text
+     x="625.65002"
+     y="342.91"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="82"
+     lengthAdjust="spacingAndGlyphs"
+     id="text266"
+     transform="translate(30.093179,0.9462772)">Sulfite reductoin</text>
+  <rect
+     style="fill:#ffffff;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000;fill-opacity:0.83728117"
+     id="rect4289"
+     width="63.199196"
+     height="31.189999"
+     x="376.69653"
+     y="104.65161" />
+  <text
+     x="441.98001"
+     y="122.47"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="102.78"
+     lengthAdjust="spacingAndGlyphs"
+     id="text268"
+     transform="translate(-33.176401,-6.8296522)"><tspan
+       sodipodi:role="line"
+       id="tspan4233"
+       x="441.98001"
+       y="122.47">Sulfur OM</tspan><tspan
+       sodipodi:role="line"
+       id="tspan4235"
+       x="441.98001"
+       y="137.57776">cleavage</tspan></text>
+  <text
+     x="508.70001"
+     y="441.20999"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="90.5"
+     lengthAdjust="spacingAndGlyphs"
+     id="text270">DMSO_respiration</text>
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-3-6-7-5"
+     width="120.86517"
+     height="46.919823"
+     x="596.79028"
+     y="188.17664" />
+  <text
+     x="611.31"
+     y="205.91"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="72.190002"
+     lengthAdjust="spacingAndGlyphs"
+     id="text246"
+     transform="translate(25.63325,-3.3764891)">O<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7009">2</tspan> respiration</text>
+  <text
+     x="591.45001"
+     y="215.11"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="111.34"
+     lengthAdjust="spacingAndGlyphs"
+     id="text258"
+     transform="translate(66.20751,1.0568595)">Alcoholic fermentation</text>
+  <text
+     x="611.03998"
+     y="217.72"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="66.660004"
+     lengthAdjust="spacingAndGlyphs"
+     id="text272"
+     transform="translate(23.396308,11.140263)">Denitrification</text>
+  <text
+     x="638.21002"
+     y="353.66"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="77.089996"
+     lengthAdjust="spacingAndGlyphs"
+     id="text274"
+     transform="translate(21.928606,4.9542695)">N<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan8816">2</tspan>O production</text>
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-3"
+     width="157.49797"
+     height="19.947689"
+     x="461.32272"
+     y="116.11086" />
+  <text
+     x="476.87"
+     y="125.87"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="150.44"
+     lengthAdjust="spacingAndGlyphs"
+     id="text278"
+     transform="translate(62.86096,4.0099474)">Dissimilatory nitrate reduction</text>
+  <text
+     x="591.85999"
+     y="431.84"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="82.589996"
+     lengthAdjust="spacingAndGlyphs"
+     id="text280">Nitrogen_fixation</text>
+  <text
+     x="583.10999"
+     y="471.23001"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="89.970001"
+     lengthAdjust="spacingAndGlyphs"
+     id="text282">lignin_degradation</text>
+  <text
+     x="334.10001"
+     y="193.34"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="113.84"
+     lengthAdjust="spacingAndGlyphs"
+     id="text284"
+     transform="translate(-49.5,4.5)">High affinity methanotrophy</text>
+  <text
+     x="506.10001"
+     y="445.67001"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="31.780001"
+     lengthAdjust="spacingAndGlyphs"
+     id="text286">ANME</text>
+  <text
+     x="482.89001"
+     y="255.24001"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="73.440002"
+     lengthAdjust="spacingAndGlyphs"
+     id="text288">methanotrophy</text>
+  <text
+     x="582.27002"
+     y="351.26999"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="42.189999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text290"
+     transform="translate(5.3536023,7.137159)">FeRBies</text>
+  <text
+     x="381.48999"
+     y="298.95001"
+     text-anchor="middle"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     textLength="42.810001"
+     lengthAdjust="spacingAndGlyphs"
+     id="text292">FeOBies</text>
+  <text
+     x="25.879999"
+     y="496.85001"
+     text-anchor="end"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="7.8099999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text296">-3</text>
+  <text
+     x="25.879999"
+     y="335.89999"
+     text-anchor="end"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text298">0</text>
+  <text
+     x="25.879999"
+     y="174.95"
+     text-anchor="end"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text300">3</text>
+  <text
+     x="25.879999"
+     y="14.01"
+     text-anchor="end"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text302">6</text>
+  <polyline
+     points="28.07,493.82 30.81,493.82 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline304"
+     clip-path="url(#clipPath1101)" />
+  <polyline
+     points="28.07,332.87 30.81,332.87 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline306"
+     clip-path="url(#clipPath1095)" />
+  <polyline
+     points="28.07,171.93 30.81,171.93 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline308"
+     clip-path="url(#clipPath1089)" />
+  <polyline
+     points="28.07,10.98 30.81,10.98 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline310"
+     clip-path="url(#clipPath1083)" />
+  <polyline
+     points="92.36,640.05 92.36,637.31 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline312"
+     clip-path="url(#clipPath1077)" />
+  <polyline
+     points="430.55,640.05 430.55,637.31 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline314"
+     clip-path="url(#clipPath1071)" />
+  <polyline
+     points="768.73,640.05 768.73,637.31 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline316"
+     clip-path="url(#clipPath1065)" />
+  <polyline
+     points="1106.91,640.05 1106.91,637.31 "
+     style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+     id="polyline318"
+     clip-path="url(#clipPath1059)" />
+  <text
+     x="92.360001"
+     y="648.28998"
+     text-anchor="middle"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="7.8099999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text320">-5</text>
+  <text
+     x="430.54999"
+     y="648.28998"
+     text-anchor="middle"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text322">0</text>
+  <text
+     x="768.72998"
+     y="648.28998"
+     text-anchor="middle"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text324">5</text>
+  <text
+     x="1106.91"
+     y="648.28998"
+     text-anchor="middle"
+     style="font-size:8.8px;font-family:'Liberation Sans';fill:#4d4d4d"
+     textLength="9.7799997"
+     lengthAdjust="spacingAndGlyphs"
+     id="text326">10</text>
+  <text
+     x="579.71002"
+     y="660.42999"
+     text-anchor="middle"
+     style="font-size:11px;font-family:'Liberation Sans'"
+     textLength="70.339996"
+     lengthAdjust="spacingAndGlyphs"
+     id="text328">PCA1 (41.2%)</text>
+  <text
+     transform="rotate(-90,167.22,154.17)"
+     text-anchor="middle"
+     style="font-size:11px;font-family:'Liberation Sans'"
+     textLength="70.339996"
+     lengthAdjust="spacingAndGlyphs"
+     id="text330">PCA2 (23.2%)</text>
+  <rect
+     x="1139.5601"
+     y="210.25999"
+     width="44.009998"
+     height="139.67"
+     style="fill:#ffffff;stroke:none;stroke-width:1.07"
+     id="rect332"
+     clip-path="url(#clipPath1053)" />
+  <text
+     x="1145.04"
+     y="224.44"
+     style="font-size:11px;font-family:'Liberation Sans'"
+     textLength="32.41"
+     lengthAdjust="spacingAndGlyphs"
+     id="text334">cluster</text>
+  <rect
+     x="1145.04"
+     y="231.06"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect336"
+     clip-path="url(#clipPath1047)" />
+  <circle
+     cx="1156.38"
+     cy="242.39999"
+     r="8.8900003"
+     style="fill:#00ff00;stroke:#00ff00;stroke-width:0.71"
+     id="circle338"
+     clip-path="url(#clipPath1041)" />
+  <line
+     x1="1147.3101"
+     y1="242.39999"
+     x2="1165.45"
+     y2="242.39999"
+     style="stroke:#00ff00;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
+     id="line340"
+     clip-path="url(#clipPath1035)" />
+  <rect
+     x="1145.04"
+     y="253.74001"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect342"
+     clip-path="url(#clipPath1029)" />
+  <circle
+     cx="1156.38"
+     cy="265.07999"
+     r="8.8900003"
+     style="fill:#0000ff;stroke:#0000ff;stroke-width:0.71"
+     id="circle344"
+     clip-path="url(#clipPath1023)" />
+  <line
+     x1="1147.3101"
+     y1="265.07999"
+     x2="1165.45"
+     y2="265.07999"
+     style="stroke:#0000ff;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
+     id="line346"
+     clip-path="url(#clipPath1017)" />
+  <rect
+     x="1145.04"
+     y="276.42001"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect348"
+     clip-path="url(#clipPath1011)" />
+  <circle
+     cx="1156.38"
+     cy="287.76001"
+     r="8.8900003"
+     style="fill:#ff0000;stroke:#ff0000;stroke-width:0.71"
+     id="circle350"
+     clip-path="url(#clipPath1005)" />
+  <line
+     x1="1147.3101"
+     y1="287.76001"
+     x2="1165.45"
+     y2="287.76001"
+     style="stroke:#ff0000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
+     id="line352"
+     clip-path="url(#clipPath999)" />
+  <rect
+     x="1145.04"
+     y="299.10001"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect354"
+     clip-path="url(#clipPath993)" />
+  <circle
+     cx="1156.38"
+     cy="310.42999"
+     r="8.8900003"
+     style="fill:#000000;stroke-width:0.71"
+     id="circle356"
+     clip-path="url(#clipPath987)" />
+  <line
+     x1="1147.3101"
+     y1="310.42999"
+     x2="1165.45"
+     y2="310.42999"
+     style="stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
+     id="line358"
+     clip-path="url(#clipPath981)" />
+  <rect
+     x="1145.04"
+     y="321.76999"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect360"
+     clip-path="url(#clipPath975)" />
+  <circle
+     cx="1156.38"
+     cy="333.10999"
+     r="8.8900003"
+     style="fill:#a52a2a;stroke:#a52a2a;stroke-width:0.71"
+     id="circle362"
+     clip-path="url(#clipPath969)" />
+  <line
+     x1="1147.3101"
+     y1="333.10999"
+     x2="1165.45"
+     y2="333.10999"
+     style="stroke:#a52a2a;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
+     id="line364"
+     clip-path="url(#clipPath963)" />
+  <text
+     x="1173.1899"
+     y="245.42999"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text366">1</text>
+  <text
+     x="1173.1899"
+     y="268.10999"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text368">2</text>
+  <text
+     x="1173.1899"
+     y="290.78"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text370">3</text>
+  <text
+     x="1173.1899"
+     y="313.45999"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text372">4</text>
+  <text
+     x="1173.1899"
+     y="336.14001"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="4.8899999"
+     lengthAdjust="spacingAndGlyphs"
+     id="text374">5</text>
+  <rect
+     x="1139.5601"
+     y="360.89001"
+     width="88.470001"
+     height="71.639999"
+     style="fill:#ffffff;stroke:none;stroke-width:1.07"
+     id="rect376"
+     clip-path="url(#clipPath957)" />
+  <text
+     x="1145.04"
+     y="375.07999"
+     style="font-size:11px;font-family:'Liberation Sans'"
+     textLength="36.720001"
+     lengthAdjust="spacingAndGlyphs"
+     id="text378">Subsite</text>
+  <rect
+     x="1145.04"
+     y="381.70001"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect380"
+     clip-path="url(#clipPath951)" />
+  <circle
+     cx="1156.38"
+     cy="393.03"
+     r="8.8900003"
+     style="fill:#000000;stroke:none;stroke-width:0.71"
+     id="circle382"
+     clip-path="url(#clipPath945)" />
+  <rect
+     x="1145.04"
+     y="404.37"
+     width="22.68"
+     height="22.68"
+     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
+     id="rect384"
+     clip-path="url(#clipPath939)" />
+  <polygon
+     points="1168.35,422.62 1144.4,422.62 1156.38,401.89 "
+     style="fill:#000000;stroke:none;stroke-width:0.71"
+     id="polygon386"
+     clip-path="url(#clipPath933)" />
+  <text
+     x="1173.1899"
+     y="396.06"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="22.02"
+     lengthAdjust="spacingAndGlyphs"
+     id="text388">Palsa</text>
+  <text
+     x="1173.1899"
+     y="418.73999"
+     style="font-size:8.8px;font-family:'Liberation Sans'"
+     textLength="49.360001"
+     lengthAdjust="spacingAndGlyphs"
+     id="text390">Thermokarst</text>
 </svg>
