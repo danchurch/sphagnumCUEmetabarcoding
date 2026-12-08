@@ -2074,4 +2074,65 @@ getFuncsByZone(5)
 
 
 
+### recreating the multivariate functional rda graphic ####
 
+## have to update the svg for the multivariate functional RDA triplot
+
+library(vegan)
+library(phyloseq)
+
+library(ggplot2)
+
+load("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+funcAbundances <- read.csv("../sJSDM/funcAbundances.csv", row.names=1)
+
+tail(funcAbundances)
+
+PCAfuncAb <- princomp(funcAbundances, cor=TRUE)
+
+barplot(PCAfuncAb[]$sdev^2, las=2)
+abline(h = mean(PCAfuncAb[]$sdev^2), col = "red") ## scaled to 1
+
+sitePointsOrd_df <- as.data.frame(cbind(scores(PCAfuncAb )[,c("Comp.1","Comp.2")],
+                               data.frame(sample_data(ps007_cleaned_sqrt_prop))[c("cluster","DepthSection","Subsite")]))
+
+ord_plotEmpty <- ggplot(data=sitePointsOrd_df)
+## site coords in PCA space
+PCApts <- geom_point(data=sitePointsOrd_df,
+                     aes(x=Comp.1, y=Comp.2,
+                         color=cluster,
+                         shape=Subsite),
+                     size=8)
+## color scale to match previous cluster graphics
+clusterCols <- c("green","blue","red","black","brown")
+names(clusterCols) <- as.character(1:5)
+elCS <- scale_color_manual(values = clusterCols)
+## ellipses
+els <- stat_ellipse(data=sitePointsOrd_df, aes(x=Comp.1, y=Comp.2,
+                                            group=cluster,
+                                            color=cluster),
+                                        type="norm",
+                                        linetype=2,
+                                        lwd=1,
+                                        level=0.80)
+## old "species" (functions) scores as arrows:
+aa <- scores(PCAfuncAb, tidy=T)
+rownames(aa) <- aa$label
+spp_scores <- aa[aa$score == "species", c("label","Comp.1","Comp.2")]
+rm(aa)
+scalingFactor <- 10 ## change to fit species scores to site-based scaling of the biplot
+arrows_sppScores <- geom_segment(data = spp_scores, aes(x = 0, y = 0, xend = Comp.1*scalingFactor, yend = Comp.2*scalingFactor),
+                      arrow = arrow(length = unit(0.2, "cm")), color = "darkred")
+## label arrows
+text_sppScores <- geom_text(data = spp_scores, aes(x = Comp.1 * 1.1 * scalingFactor, 
+                                                   y = Comp.2 * 1.1 * scalingFactor, 
+                                               label = label),
+                                               color = "darkred", fontface = "italic")
+## find the variance explained
+print(PCAfuncAb$sdev[1]^2/sum(PCAfuncAb$sdev^2)) ## 0.412
+print(PCAfuncAb$sdev[2]^2/sum(PCAfuncAb$sdev^2)) ## 0.231
+funcPCA_arrows <- ord_plotEmpty + PCApts + els + elCS + arrows_sppScores + text_sppScores +
+                 labs(x="PCA1 (41.2%)", y="PCA2 (23.2%)")
+
+
+ggsave("funcPCA.svg")

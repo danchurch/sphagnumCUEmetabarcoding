@@ -5972,3 +5972,10 @@ adonis2(commData ~ RDA1 + RDA2, method="bray", data=RDAsPCAs)
 ## just checking, how do our unguided PCAs do as predictors?
 adonis2(commData ~ Comp.1 + Comp.2, method="bray", data=RDAsPCAs) ## much weaker
 
+
+## looking again at the Bathyarchaeia:
+
+ps.Bathyarchaeia <- subset_taxa(ps007_cleaned_sqrt_prop, Class == "Bathyarchaeia")
+
+
+##  
