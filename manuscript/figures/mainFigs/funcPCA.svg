@@ -1871,8 +1871,8 @@
      inkscape:document-units="pt"
      showgrid="false"
      inkscape:zoom="0.52978942"
-     inkscape:cx="702.16578"
-     inkscape:cy="471.88561"
+     inkscape:cx="760.67959"
+     inkscape:cy="439.79738"
      inkscape:window-width="1646"
      inkscape:window-height="894"
      inkscape:window-x="0"
@@ -2160,13 +2160,6 @@
      style="fill:#ff0000;stroke:none;stroke-width:0.71"
      id="circle86"
      clip-path="url(#clipPath1720)" />
-  <rect
-     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
-     id="rect4289-5-6"
-     width="124.67938"
-     height="15.283157"
-     x="278.84259"
-     y="169.97015" />
   <circle
      cx="229.78999"
      cy="144.39"
@@ -2302,13 +2295,6 @@
      style="fill:none;stroke:#000000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;stroke-opacity:1"
      id="polyline134"
      clip-path="url(#clipPath1576)" />
-  <rect
-     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
-     id="rect4289-5"
-     width="120.1794"
-     height="15.283157"
-     x="225.84947"
-     y="186.24812" />
   <polyline
      points="381.37,576.48 380.22,564.04 376.82,549.96 371.20,534.46 363.46,517.77 353.71,500.15 342.09,481.86 328.79,463.18 314.01,444.39 297.97,425.79 280.91,407.64 263.09,390.23 244.78,373.82 226.26,358.65 207.82,344.97 189.72,332.97 172.25,322.84 155.66,314.73 140.22,308.76 126.15,305.03 113.67,303.58 102.96,304.46 94.20,307.63 87.51,313.05 82.99,320.64 80.71,330.29 80.71,341.84 82.99,355.13 87.51,369.95 94.20,386.07 102.96,403.26 113.67,421.25 126.15,439.77 140.22,458.54 155.66,477.27 172.25,495.68 189.72,513.49 207.82,530.44 226.26,546.25 244.78,560.70 263.09,573.57 280.91,584.66 297.97,593.80 314.01,600.85 328.79,605.71 342.09,608.30 353.71,608.59 363.46,606.56 371.20,602.26 376.82,595.74 380.22,587.10 381.37,576.48 "
      style="fill:none;stroke:#a52a2a;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
@@ -2471,6 +2457,28 @@
      style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
      id="polyline176"
      clip-path="url(#clipPath1450)" />
+  <g
+     id="g26774"
+     transform="translate(-28.710911,9.9075616)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5"
+       width="144.1794"
+       height="15.283157"
+       x="222.84947"
+       y="186.24812" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#8b0000;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       x="295.28137"
+       y="196.90161"
+       id="text25570-0"><tspan
+         sodipodi:role="line"
+         id="tspan25568-2"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#8b0000;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+         x="295.28137"
+         y="196.90161">High affinity methanotrophy</tspan></text>
+  </g>
   <line
      x1="430.54999"
      y1="332.87"
@@ -2788,15 +2796,25 @@
      lengthAdjust="spacingAndGlyphs"
      id="text254"
      transform="translate(16.5,-6)">Acetogenesis</text>
-  <text
-     x="340.39999"
-     y="176.71001"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="118.75"
-     lengthAdjust="spacingAndGlyphs"
-     id="text262"
-     transform="translate(0,4.5)">Polyphenol degradation</text>
+  <g
+     id="g26778">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5-6"
+       width="124.67938"
+       height="15.283157"
+       x="278.84259"
+       y="169.97015" />
+    <text
+       x="340.39999"
+       y="176.71001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="118.75"
+       lengthAdjust="spacingAndGlyphs"
+       id="text262"
+       transform="translate(0,4.5)">Polyphenol degradation</text>
+  </g>
   <g
      id="g7998"
      transform="translate(-94.440029,16.54812)">
@@ -2872,17 +2890,6 @@
      x="596.79028"
      y="188.17664" />
   <text
-     x="611.31"
-     y="205.91"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="72.190002"
-     lengthAdjust="spacingAndGlyphs"
-     id="text246"
-     transform="translate(25.63325,-3.3764891)">O<tspan
-   style="font-size:65%;baseline-shift:sub"
-   id="tspan7009">2</tspan> respiration</text>
-  <text
      x="591.45001"
      y="215.11"
      text-anchor="middle"
@@ -2890,7 +2897,7 @@
      textLength="111.34"
      lengthAdjust="spacingAndGlyphs"
      id="text258"
-     transform="translate(66.20751,1.0568595)">Alcoholic fermentation</text>
+     transform="translate(66.151539,1.3502443)">Alcoholic fermentation</text>
   <text
      x="611.03998"
      y="217.72"
@@ -2899,7 +2906,7 @@
      textLength="66.660004"
      lengthAdjust="spacingAndGlyphs"
      id="text272"
-     transform="translate(23.396308,11.140263)">Denitrification</text>
+     transform="translate(23.324983,11.140263)">Denitrification</text>
   <rect
      style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
      id="rect4289-3"
@@ -2954,15 +2961,6 @@
        id="text282"
        transform="translate(81.673109,1.0205717)">Lignin degradation</text>
   </g>
-  <text
-     x="334.10001"
-     y="193.34"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="113.84"
-     lengthAdjust="spacingAndGlyphs"
-     id="text284"
-     transform="translate(-49.5,4.5)">High affinity methanotrophy</text>
   <g
      id="g4942"
      transform="translate(-27.375566,3.8809097)">
@@ -3173,4 +3171,15 @@
        style="font-size:24px;fill:#a52a2a;fill-opacity:1;stroke:#a52a2a;stroke-width:2.0126;stroke-opacity:1"
        x="198.89122"
        y="584.4425"> Permafrost </tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:11px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#8b0000;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+     x="654.36047"
+     y="204.05765"
+     id="text25570"><tspan
+       sodipodi:role="line"
+       id="tspan25568"
+       style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#8b0000;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+       x="654.36047"
+       y="204.05765">Facultative anaerobes</tspan></text>
 </svg>

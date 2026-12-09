@@ -5989,3 +5989,45 @@ tax_table(aa)
 ## looks like order Methanomassiliicoccales is driving this.  Methanogens.
 
 
+ASV3871 Bacteria    Pseudomonadota  Alphaproteobacteria Acetobacterales     Alphaproteobacteria Rhodopila
+ASV4807 Bacteria    Pseudomonadota  Alphaproteobacteria Hyphomicrobiales    Alphaproteobacteria Roseiarcus
+ASV2679 Bacteria    Pseudomonadota  Alphaproteobacteria Hyphomicrobiales    Alphaproteobacteria Rhodoblastus
+ASV2246 Bacteria    Pseudomonadota  Alphaproteobacteria Hyphomicrobiales    Alphaproteobacteria Methylocella
+ASV2558 Bacteria    Pseudomonadota  Alphaproteobacteria Hyphomicrobiales    Alphaproteobacteria Methylocystis
+ASV2418 Bacteria    Pseudomonadota  Alphaproteobacteria Hyphomicrobiales    Alphaproteobacteria Methylovirgula
+ASV4560 Bacteria    Pseudomonadota  Alphaproteobacteria Hyphomicrobiales    Alphaproteobacteria Variibacter
+ASV2519 Bacteria    Pseudomonadota  Alphaproteobacteria Micropepsales       Alphaproteobacteria Rhizomicrobium
+ASV1622 Bacteria    Pseudomonadota  Alphaproteobacteria Azospirillales      Alphaproteobacteria Inquilinus
+ASV1782 Bacteria    Pseudomonadota  Alphaproteobacteria Azospirillales      Alphaproteobacteria Deserticella
+ASV2821 Bacteria    Pseudomonadota  Alphaproteobacteria Rhodospirillales    Alphaproteobacteria Telmatospirillum
+ASV2131 Bacteria    Pseudomonadota  Alphaproteobacteria Acetobacterales     Alphaproteobacteria Acidisphaera 
+
+Methylocystis
+Methylocella - methanotrophic
+
+# Methylovirgula - methylotrophic, in Beijerinckiaceae, but not known as methanotrophic. Type species was associated with lignin from beech.
+
+tax_table(ps007_cleaned_sqrt_prop)
+
+
+subset_taxa(ps007_cleaned_sqrt_prop, Genus == "Methylocapsa") |>
+tax_table(object=_) 
+
+subset_taxa(ps007_cleaned_sqrt_prop, Genus == "Methylovirgula") |>
+tax_table(object=_)  ## actually a lot of these guys, maybe check out where they are?
+source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r")
+
+aa <- taxa_names(subset_taxa(ps007_cleaned_sqrt_prop, Genus == "Methylovirgula"))
+plotASVs( aa, taxRank="Genus", graphYmax=0.02, tit="")
+
+## interesting, whatever they are doing, they are mostly in the upper palsa.
+## maybe be methylotrophs benefitting from oxidative degradation of lignin.
+
+## okay, anyway, two 
+
+aa <- taxa_names(subset_taxa(ps007_cleaned_sqrt_prop, Genus == "Methylocystis"))
+
+plotASVs( aa, taxRank="Genus", graphYmax=0.02, tit="")
+
+plotASVs( aa, taxRank="Class", graphYmax=0.02, tit="")
+

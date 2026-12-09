@@ -415,8 +415,9 @@ library(phyloseq)
 library(Biostrings)
 library(ggplot2)
 library(patchwork)
-#load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
-load("../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
+load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+#load("../../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
 
 writeXStringSet(refseq(ps007_cleaned_sqrt_prop), "refSeqs_ps007_cleaned_sqrt_prop.fa")
 
@@ -1265,4 +1266,101 @@ plotASVs( ferbies, taxRank="Family", graphYmax=0.02, tit="FeRB")
 feOBies <- c("ASV655", "ASV1950", "ASV2021", "ASV1323")
 ps.justFeOBies <- prune_taxa(feOBies, ps007_cleaned_sqrt_prop)
 funcAbundances$FeOBies <- rowSums(otu_table(ps.justFeOBies))
+
+
+## back up a minute. Why is aerobic respiration so "important"
+## in the thermokarst?
+
+gp <- read.csv("spruceGenomePathways.csv", row.names=1)[,1:21]
+
+head(gp, 2)
+
+## first question - are there some O2-only orgs?:
+
+any(gp$O2_respiration_cox == 1 & 
+    gp$O2_respiration == 1 &
+    rowSums(gp) == 2)
+
+aa <- (gp$O2_respiration_cox == 1 & 
+      gp$O2_respiration == 1 &
+      rowSums(gp) == 2)
+
+gp[aa,]
+
+dim(gp[aa,]) ## 39 or so
+
+## are there any in our data?
+
+gpOur <- read.csv("/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=1)[,3:23]
+
+
+bb <- (gpOur$O2_respiration_cox == 1 & 
+      gpOur$O2_respiration == 1 &
+      rowSums(gpOur) == 2)
+
+onlyO2asv <- rownames(gpOur[bb,]) ## 2 asvs. Where are they?
+
+source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r")
+
+plotASVs(onlyO2asv, taxRank="Phylum", graphYmax=0.02, tit="")
+
+## deep in the thermokarst
+## something funny there. 
+
+## anyway, I think we can't really make any statements about 
+## aerobic respiration from this data, except that it seems 
+## like a lot of organisms are facultative aerobes
+
+## maybe it would be best to re-classify and re-quantify 
+## these orgs.
+
+## a category "facultative aerobic respiration" would be useful.
+## define it as any organism that has aerobic resp + another 
+## electron acceptor. 
+
+## how to code this...
+
+gpOur
+
+colnames(gpOur)
+
+## this means they would have a one for O2_respiration
+## and a one for 
+"O2_respiration"
+
+## and at least one of the following traits:
+
+otherEacc <- c("Methanogenesis", "WLP_Bacteria", "WLP_Archaea","Acetogenesis", "Acetate_fermentation","Alcoholic_fermentation", "Sulfate_reduction","Sulfite_reduction", "DMSO_respiration", "Denitrification", "Dissimilatory_nitrate_reduction")
+
+
+dim(gpOur[,otherEacc])
+
+rowSums(gpOur[,otherEacc]) > 0
+
+sum(gpOur$O2_respiration == 1 ) ## 120  
+
+## so it would be something like:
+
+facultative_aerobe <- as.integer(gpOur$O2_respiration == 1  & rowSums(gpOur[,otherEacc]) > 0)
+
+length(as.integer(gpOur$O2_respiration == 1  & rowSums(gpOur[,otherEacc]) > 0))
+
+sum(gpOur$O2_respiration == 1  & rowSums(gpOur[,otherEacc]) > 0)
+
+gpOur[1:3,1:4]
+
+## if we wanted to replace our old, useless "O2_respiration" column...
+
+updateAsvMAG <- read.csv("/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=1)
+updateAsvMAG$O2_respiration <- facultative_aerobe
+names(updateAsvMAG)
+names(updateAsvMAG)[names(updateAsvMAG) == 'O2_respiration'] <- 'facultative_anaerobe'
+
+#edit(updateAsvMAG) ## looks okay
+
+updateAsvMAG <- write.csv(updateAsvMAG, "/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=TRUE)
+
+aa <- read.csv("/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=1)
+
+## rerun the pipeline on the notebook...
 
