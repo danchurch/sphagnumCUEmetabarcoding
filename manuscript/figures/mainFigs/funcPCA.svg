@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   width="1233.51pt"
+   width="1146.51pt"
    height="668.19pt"
-   viewBox="0 0 1233.51 668.19"
+   viewBox="0 0 1146.51 668.19"
    version="1.1"
    id="svg396"
    sodipodi:docname="funcPCA.svg"
@@ -1870,36 +1870,28 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="pt"
      showgrid="false"
-     inkscape:zoom="11.987766"
-     inkscape:cx="809.90902"
-     inkscape:cy="477.02798"
-     inkscape:window-width="1214"
-     inkscape:window-height="731"
+     inkscape:zoom="0.52978942"
+     inkscape:cx="702.16578"
+     inkscape:cy="471.88561"
+     inkscape:window-width="1646"
+     inkscape:window-height="894"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg396" />
   <rect
-     width="100%"
-     height="100%"
+     width="1146.51"
+     height="668.19"
      style="fill:#ffffff;stroke:none"
      id="rect6"
      x="0"
      y="0" />
-  <rect
-     x="-1.3e-13"
-     y="0"
-     width="1233.51"
-     height="668.19"
-     style="fill:#ffffff;stroke:#ffffff;stroke-width:1.07"
-     id="rect13"
-     clip-path="url(#clipPath1112)" />
   <g
      id="g7045-2"
      transform="translate(-5.3918072,35.920495)"
      style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1">
     <rect
-       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stop-color:#000000;font-variation-settings:normal;vector-effect:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;-inkscape-stroke:none;stop-opacity:1"
+       style="font-variation-settings:normal;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
        id="rect4289-3-6-7-3-9"
        width="111.58418"
        height="20.594694"
@@ -1909,12 +1901,12 @@
        x="640.53998"
        y="276.73999"
        text-anchor="middle"
-       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#ffffff;font-variation-settings:normal;vector-effect:none;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';font-variation-settings:normal;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
        textLength="95.440002"
        lengthAdjust="spacingAndGlyphs"
        id="text244-1"
        transform="translate(0,-3.6204549)">O<tspan
-   style="font-size:65%;baseline-shift:sub;font-variation-settings:normal;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+   style="font-size:65%;font-variation-settings:normal;baseline-shift:sub;vector-effect:none;fill:#ffffff;fill-opacity:1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
    id="tspan7013-2">2</tspan> respiration cox</text>
   </g>
   <rect
@@ -1925,14 +1917,7 @@
      style="fill:#ebebeb;stroke:none;stroke-width:1.07"
      id="rect22"
      clip-path="url(#clipPath1912)"
-     transform="translate(-25.930733,-27.350148)" />
-  <rect
-     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
-     id="rect4289-3-6-7-5-2"
-     width="120.86517"
-     height="46.919823"
-     x="750.26105"
-     y="316.39438" />
+     transform="translate(-0.430733,-0.350148)" />
   <polyline
      points="30.81,574.29 1128.60,574.29 "
      style="stroke:#ffffff;stroke-width:0.53;stroke-linecap:butt"
@@ -1982,7 +1967,7 @@
        id="text244"
        transform="translate(0,-3.6204549)">O<tspan
    style="font-size:65%;baseline-shift:sub"
-   id="tspan7013">2</tspan> respiration cox</text>
+   id="tspan7013">2</tspan> respiration (COX)</text>
   </g>
   <polyline
      points="937.82,637.31 937.82,5.48 "
@@ -2024,6 +2009,28 @@
      style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
      id="polyline50"
      clip-path="url(#clipPath1828)" />
+  <text
+     xml:space="preserve"
+     style="font-size:24px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#00ff00;fill-opacity:1;stroke:#00ff00;stroke-width:2.01259;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+     x="834.58691"
+     y="175.9119"
+     id="text8683-3-0"><tspan
+       sodipodi:role="line"
+       id="tspan8681-6-6"
+       style="font-size:24px;fill:#00ff00;fill-opacity:1;stroke:#00ff00;stroke-width:2.0126;stroke-opacity:1"
+       x="834.58691"
+       y="175.9119">Upper thermokarst  </tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:24px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:2.01259;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+     x="759.87012"
+     y="550.30634"
+     id="text8683-3-0-1"><tspan
+       sodipodi:role="line"
+       id="tspan8681-6-6-8"
+       style="font-size:24px;fill:#0000ff;fill-opacity:1;stroke:#0000ff;stroke-width:2.0126;stroke-opacity:1"
+       x="759.87012"
+       y="550.30634">Lower thermokarst  </tspan></text>
   <polyline
      points="1106.91,637.31 1106.91,5.48 "
      style="stroke:#ffffff;stroke-width:1.07;stroke-linecap:butt"
@@ -2143,7 +2150,7 @@
      clip-path="url(#clipPath1726)" />
   <polyline
      points="381.61,158.31 381.09,153.95 379.54,150.10 376.98,146.83 373.45,144.18 369.01,142.20 363.72,140.91 357.66,140.33 350.92,140.47 343.61,141.34 335.84,142.90 327.72,145.16 319.38,148.05 310.95,151.56 302.54,155.61 294.30,160.16 286.34,165.13 278.78,170.44 271.75,176.02 265.34,181.77 259.65,187.63 254.78,193.48 250.79,199.25 247.74,204.85 245.68,210.20 244.64,215.20 244.64,219.80 245.68,223.91 247.74,227.47 250.79,230.44 254.78,232.76 259.65,234.40 265.34,235.33 271.75,235.55 278.78,235.05 286.34,233.83 294.30,231.92 302.54,229.34 310.95,226.13 319.38,222.34 327.72,218.03 335.84,213.27 343.61,208.12 350.92,202.66 357.66,196.99 363.72,191.17 369.01,185.31 373.45,179.48 376.98,173.78 379.54,168.30 381.09,163.12 381.61,158.31 "
-     style="stroke:#ff0000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     style="fill:none;stroke:#ff0000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
      id="polyline132"
      clip-path="url(#clipPath1582)" />
   <circle
@@ -2155,18 +2162,11 @@
      clip-path="url(#clipPath1720)" />
   <rect
      style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
-     id="rect4289-5"
-     width="120.17939"
-     height="22.783157"
-     x="225.84947"
-     y="178.74812" />
-  <rect
-     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
      id="rect4289-5-6"
-     width="120.17939"
-     height="22.783157"
+     width="124.67938"
+     height="15.283157"
      x="278.84259"
-     y="162.47015" />
+     y="169.97015" />
   <circle
      cx="229.78999"
      cy="144.39"
@@ -2189,108 +2189,129 @@
      id="circle92"
      clip-path="url(#clipPath1702)" />
   <polygon
-     points="414.95,212.95 391.01,212.95 402.98,192.21 "
+     points="402.98,192.21 414.95,212.95 391.01,212.95 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon94"
      clip-path="url(#clipPath1696)" />
   <polygon
-     points="856.87,256.57 832.92,256.57 844.89,235.83 "
+     points="844.89,235.83 856.87,256.57 832.92,256.57 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon96"
      clip-path="url(#clipPath1690)" />
   <polygon
-     points="643.53,140.28 619.58,140.28 631.55,119.54 "
+     points="631.55,119.54 643.53,140.28 619.58,140.28 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon98"
      clip-path="url(#clipPath1684)" />
   <polygon
-     points="572.24,370.01 548.3,370.01 560.27,349.28 "
+     points="560.27,349.28 572.24,370.01 548.3,370.01 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon100"
      clip-path="url(#clipPath1678)" />
   <polygon
-     points="459.36,542.78 435.42,542.78 447.39,522.04 "
+     points="447.39,522.04 459.36,542.78 435.42,542.78 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon102"
      clip-path="url(#clipPath1672)" />
   <polygon
-     points="477.86,236.83 453.91,236.83 465.89,216.1 "
+     points="465.89,216.1 477.86,236.83 453.91,236.83 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon104"
      clip-path="url(#clipPath1666)" />
   <polygon
-     points="562.12,531.22 538.18,531.22 550.15,510.48 "
+     points="550.15,510.48 562.12,531.22 538.18,531.22 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon106"
      clip-path="url(#clipPath1660)" />
   <polygon
-     points="509.19,553.06 485.24,553.06 497.22,532.32 "
+     points="497.22,532.32 509.19,553.06 485.24,553.06 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon108"
      clip-path="url(#clipPath1654)" />
   <polygon
-     points="529.68,293.14 505.73,293.14 517.71,272.4 "
+     points="517.71,272.4 529.68,293.14 505.73,293.14 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon110"
      clip-path="url(#clipPath1648)" />
   <polygon
-     points="717.95,380.84 694.01,380.84 705.98,360.11 "
+     points="705.98,360.11 717.95,380.84 694.01,380.84 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon112"
      clip-path="url(#clipPath1642)" />
   <polygon
-     points="635.58,456.25 611.63,456.25 623.61,435.51 "
+     points="623.61,435.51 635.58,456.25 611.63,456.25 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon114"
      clip-path="url(#clipPath1636)" />
   <polygon
-     points="606.18,495.23 582.24,495.23 594.21,474.49 "
+     points="594.21,474.49 606.18,495.23 582.24,495.23 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon116"
      clip-path="url(#clipPath1630)" />
   <polygon
-     points="723.51,255.21 699.57,255.21 711.54,234.47 "
+     points="711.54,234.47 723.51,255.21 699.57,255.21 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon118"
      clip-path="url(#clipPath1624)" />
   <polygon
-     points="963.19,305.99 939.25,305.99 951.22,285.25 "
+     points="951.22,285.25 963.19,305.99 939.25,305.99 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon120"
      clip-path="url(#clipPath1618)" />
   <polygon
-     points="938.19,274.25 914.24,274.25 926.21,253.51 "
+     points="926.21,253.51 938.19,274.25 914.24,274.25 "
      style="fill:#00ff00;stroke:none;stroke-width:0.71"
      id="polygon122"
      clip-path="url(#clipPath1612)" />
   <polygon
-     points="688.33,410.85 664.39,410.85 676.36,390.12 "
+     points="676.36,390.12 688.33,410.85 664.39,410.85 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon124"
      clip-path="url(#clipPath1606)" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-5-6-6-3"
+     width="72.179382"
+     height="15.283142"
+     x="615.11768"
+     y="389.37457" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-5-6-6-3-2-9"
+     width="89.46051"
+     height="25.708435"
+     x="579.23773"
+     y="410.52808" />
   <polygon
-     points="694.1,437.04 670.15,437.04 682.12,416.3 "
+     points="682.12,416.3 694.1,437.04 670.15,437.04 "
      style="fill:#0000ff;stroke:none;stroke-width:0.71"
      id="polygon126"
      clip-path="url(#clipPath1600)" />
   <polyline
      points="1078.70,301.02 1075.71,285.49 1066.79,269.50 1052.06,253.28 1031.76,237.09 1006.19,221.17 975.74,205.75 940.88,191.09 902.12,177.38 860.05,164.86 815.33,153.70 768.61,144.07 720.62,136.12 672.07,129.97 623.71,125.72 576.26,123.42 530.46,123.12 486.98,124.81 446.49,128.48 409.61,134.06 376.89,141.47 348.83,150.60 325.85,161.31 308.30,173.44 296.46,186.81 290.49,201.20 290.49,216.41 296.46,232.21 308.30,248.34 325.85,264.58 348.83,280.67 376.89,296.36 409.61,311.43 446.49,325.64 486.98,338.78 530.46,350.65 576.26,361.06 623.71,369.87 672.07,376.93 720.62,382.14 768.61,385.42 815.33,386.73 860.05,386.03 902.12,383.35 940.88,378.71 975.74,372.21 1006.19,363.92 1031.76,353.98 1052.06,342.53 1066.79,329.76 1075.71,315.86 1078.70,301.02 "
-     style="stroke:#00ff00;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     style="fill:none;stroke:#00ff00;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
      id="polyline128"
      clip-path="url(#clipPath1594)" />
   <polyline
      points="745.49,377.75 744.23,366.06 740.46,355.92 734.24,347.47 725.67,340.84 714.87,336.13 702.02,333.42 687.29,332.74 670.93,334.11 653.16,337.50 634.28,342.86 614.55,350.12 594.29,359.15 573.79,369.84 553.36,382.00 533.33,395.46 513.99,410.02 495.63,425.45 478.53,441.52 462.96,457.98 449.14,474.60 437.29,491.10 427.59,507.25 420.18,522.80 415.18,537.52 412.66,551.17 412.66,563.56 415.18,574.50 420.18,583.81 427.59,591.37 437.29,597.04 449.14,600.76 462.96,602.46 478.53,602.12 495.63,599.73 513.99,595.35 533.33,589.03 553.36,580.86 573.79,570.99 594.29,559.54 614.55,546.70 634.28,532.67 653.16,517.65 670.93,501.87 687.29,485.57 702.02,469.00 714.87,452.41 725.67,436.05 734.24,420.17 740.46,405.01 744.23,390.79 745.49,377.75 "
-     style="stroke:#0000ff;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     style="fill:none;stroke:#0000ff;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
      id="polyline130"
      clip-path="url(#clipPath1588)" />
   <polyline
      points="253.86,37.97 253.43,34.21 252.15,34.20 250.04,37.95 247.13,45.40 243.47,56.45 239.10,70.91 234.10,88.57 228.55,109.17 222.52,132.39 216.11,157.88 209.41,185.26 202.54,214.10 195.58,243.98 188.65,274.43 181.85,305.00 175.28,335.22 169.05,364.64 163.25,392.81 157.96,419.30 153.27,443.71 149.25,465.67 145.96,484.85 143.44,500.96 141.75,513.74 140.89,523.02 140.89,528.65 141.75,530.54 143.44,528.66 145.96,523.05 149.25,513.79 153.27,501.01 157.96,484.91 163.25,465.75 169.05,443.79 175.28,419.39 181.85,392.91 188.65,364.75 195.58,335.33 202.54,305.11 209.41,274.54 216.11,244.09 222.52,214.21 228.55,185.36 234.10,157.98 239.10,132.48 243.47,109.25 247.13,88.64 250.04,70.97 252.15,56.49 253.43,45.44 253.86,37.97 "
-     style="stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none;stroke:#000000;stroke-opacity:1"
+     style="fill:none;stroke:#000000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;stroke-opacity:1"
      id="polyline134"
      clip-path="url(#clipPath1576)" />
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-5"
+     width="120.1794"
+     height="15.283157"
+     x="225.84947"
+     y="186.24812" />
   <polyline
      points="381.37,576.48 380.22,564.04 376.82,549.96 371.20,534.46 363.46,517.77 353.71,500.15 342.09,481.86 328.79,463.18 314.01,444.39 297.97,425.79 280.91,407.64 263.09,390.23 244.78,373.82 226.26,358.65 207.82,344.97 189.72,332.97 172.25,322.84 155.66,314.73 140.22,308.76 126.15,305.03 113.67,303.58 102.96,304.46 94.20,307.63 87.51,313.05 82.99,320.64 80.71,330.29 80.71,341.84 82.99,355.13 87.51,369.95 94.20,386.07 102.96,403.26 113.67,421.25 126.15,439.77 140.22,458.54 155.66,477.27 172.25,495.68 189.72,513.49 207.82,530.44 226.26,546.25 244.78,560.70 263.09,573.57 280.91,584.66 297.97,593.80 314.01,600.85 328.79,605.71 342.09,608.30 353.71,608.59 363.46,606.56 371.20,602.26 376.82,595.74 380.22,587.10 381.37,576.48 "
-     style="stroke:#a52a2a;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38;fill:none"
+     style="fill:none;stroke:#a52a2a;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
      id="polyline136"
      clip-path="url(#clipPath1570)" />
   <line
@@ -2386,18 +2407,31 @@
      clip-path="url(#clipPath1486)" />
   <rect
      style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
-     id="rect4289-3-6"
-     width="157.49797"
-     height="19.947689"
-     x="500.18826"
-     y="133.67937" />
-  <rect
-     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
      id="rect4289-3-6-7"
-     width="157.49797"
-     height="19.947689"
+     width="115.49799"
+     height="16.947693"
      x="530.83777"
-     y="154.43588" />
+     y="155.93588" />
+  <g
+     id="g3199"
+     transform="translate(0,3)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-3-6"
+       width="113.99796"
+       height="15.447693"
+       x="507.68826"
+       y="133.67937" />
+    <text
+       x="515.59003"
+       y="129.71001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="104.66"
+       lengthAdjust="spacingAndGlyphs"
+       id="text256"
+       transform="translate(49.12821,15.902931)">Acetate fermentation</text>
+  </g>
   <line
      x1="430.54999"
      y1="332.87"
@@ -2445,6 +2479,26 @@
      style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
      id="line178"
      clip-path="url(#clipPath1444)" />
+  <g
+     id="g4648"
+     transform="translate(12.324786,-33.880373)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5-6-6-3-2-1"
+       width="39.179382"
+       height="16.783142"
+       x="339.73599"
+       y="311.63535" />
+    <text
+       x="381.48999"
+       y="298.95001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="42.810001"
+       lengthAdjust="spacingAndGlyphs"
+       id="text292-2"
+       transform="matrix(0.66941196,0,0,1,103.80923,24.930649)">FeOB</text>
+  </g>
   <polyline
      points="353.48,190.36 348.60,187.47 348.54,193.14 "
      style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
@@ -2515,6 +2569,44 @@
      style="stroke:#8b0000;stroke-width:1.07;stroke-linecap:butt"
      id="polyline200"
      clip-path="url(#clipPath1378)" />
+  <g
+     id="g1107"
+     transform="translate(-1.5,1.5)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-3-6-7-5-2"
+       width="92.079979"
+       height="31.79047"
+       x="612.30658"
+       y="332.90231" />
+    <text
+       x="625.65002"
+       y="342.91"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="82"
+       lengthAdjust="spacingAndGlyphs"
+       id="text266"
+       transform="translate(30.093179,0.9462772)">Sulfite reduction</text>
+    <text
+       x="638.21002"
+       y="353.66"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="77.089996"
+       lengthAdjust="spacingAndGlyphs"
+       id="text274"
+       transform="translate(21.928606,4.9542695)">N<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan8816">2</tspan>O production</text>
+  </g>
+  <rect
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+     id="rect4289-3-6-7-5-2-3"
+     width="35.079956"
+     height="13.790466"
+     x="561.65503"
+     y="348.62094" />
   <line
      x1="430.54999"
      y1="332.87"
@@ -2685,15 +2777,8 @@
      style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
      textLength="80.779999"
      lengthAdjust="spacingAndGlyphs"
-     id="text248">Methanogenesis</text>
-  <text
-     x="576.75"
-     y="470.17999"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="70.970001"
-     lengthAdjust="spacingAndGlyphs"
-     id="text252">WLP_Archaea</text>
+     id="text248"
+     transform="translate(33.035679,-5.7013367)">Methanogenesis</text>
   <text
      x="635.5"
      y="406.88"
@@ -2701,16 +2786,8 @@
      style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
      textLength="66.089996"
      lengthAdjust="spacingAndGlyphs"
-     id="text254">Acetogenesis</text>
-  <text
-     x="515.59003"
-     y="129.71001"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="104.66"
-     lengthAdjust="spacingAndGlyphs"
-     id="text256"
-     transform="translate(49.12821,15.902931)">Acetate fermentation</text>
+     id="text254"
+     transform="translate(16.5,-6)">Acetogenesis</text>
   <text
      x="340.39999"
      y="176.71001"
@@ -2763,17 +2840,8 @@
        id="text264"
        transform="translate(152.35259,-22.371993)">Sulfate reduction</text>
   </g>
-  <text
-     x="625.65002"
-     y="342.91"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="82"
-     lengthAdjust="spacingAndGlyphs"
-     id="text266"
-     transform="translate(30.093179,0.9462772)">Sulfite reductoin</text>
   <rect
-     style="fill:#ffffff;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000;fill-opacity:0.83728117"
+     style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
      id="rect4289"
      width="63.199196"
      height="31.189999"
@@ -2796,14 +2864,6 @@
        id="tspan4235"
        x="441.98001"
        y="137.57776">cleavage</tspan></text>
-  <text
-     x="508.70001"
-     y="441.20999"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="90.5"
-     lengthAdjust="spacingAndGlyphs"
-     id="text270">DMSO_respiration</text>
   <rect
      style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
      id="rect4289-3-6-7-5"
@@ -2840,17 +2900,6 @@
      lengthAdjust="spacingAndGlyphs"
      id="text272"
      transform="translate(23.396308,11.140263)">Denitrification</text>
-  <text
-     x="638.21002"
-     y="353.66"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="77.089996"
-     lengthAdjust="spacingAndGlyphs"
-     id="text274"
-     transform="translate(21.928606,4.9542695)">N<tspan
-   style="font-size:65%;baseline-shift:sub"
-   id="tspan8816">2</tspan>O production</text>
   <rect
      style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
      id="rect4289-3"
@@ -2874,15 +2923,37 @@
      style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
      textLength="82.589996"
      lengthAdjust="spacingAndGlyphs"
-     id="text280">Nitrogen_fixation</text>
-  <text
-     x="583.10999"
-     y="471.23001"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="89.970001"
-     lengthAdjust="spacingAndGlyphs"
-     id="text282">lignin_degradation</text>
+     id="text280"
+     transform="translate(31.857808,1.0755674)">Nitrogen fixation</text>
+  <g
+     id="g7227"
+     transform="translate(-70.730313,-2.0606946)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5-6-6-3-2"
+       width="101.91136"
+       height="30.038837"
+       x="616.53247"
+       y="461.93665" />
+    <text
+       x="576.75"
+       y="470.17999"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="70.970001"
+       lengthAdjust="spacingAndGlyphs"
+       id="text252"
+       transform="translate(79.616325,17.097509)">WLP Archaea</text>
+    <text
+       x="583.10999"
+       y="471.23001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="89.970001"
+       lengthAdjust="spacingAndGlyphs"
+       id="text282"
+       transform="translate(81.673109,1.0205717)">Lignin degradation</text>
+  </g>
   <text
      x="334.10001"
      y="193.34"
@@ -2892,39 +2963,64 @@
      lengthAdjust="spacingAndGlyphs"
      id="text284"
      transform="translate(-49.5,4.5)">High affinity methanotrophy</text>
+  <g
+     id="g4942"
+     transform="translate(-27.375566,3.8809097)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5-6-6-3-2-7"
+       width="97.016602"
+       height="26.503143"
+       x="460.78381"
+       y="430.69672" />
+    <text
+       x="508.70001"
+       y="441.20999"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="90.5"
+       lengthAdjust="spacingAndGlyphs"
+       id="text270">DMSO respiration</text>
+    <text
+       x="506.10001"
+       y="445.67001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="31.780001"
+       lengthAdjust="spacingAndGlyphs"
+       id="text286"
+       transform="translate(-24.086079,8.2486439)">ANME</text>
+  </g>
+  <g
+     id="g20886"
+     transform="translate(0,-3)">
+    <rect
+       style="fill:#ffffff;fill-opacity:0.837281;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stop-color:#000000"
+       id="rect4289-5-6-6-3-2-1-9"
+       width="78.736206"
+       height="15.184999"
+       x="443.76654"
+       y="244.3804" />
+    <text
+       x="482.89001"
+       y="255.24001"
+       text-anchor="middle"
+       style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+       textLength="73.440002"
+       lengthAdjust="spacingAndGlyphs"
+       id="text288">Methanotrophy</text>
+  </g>
   <text
-     x="506.10001"
-     y="445.67001"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="31.780001"
-     lengthAdjust="spacingAndGlyphs"
-     id="text286">ANME</text>
-  <text
-     x="482.89001"
-     y="255.24001"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="73.440002"
-     lengthAdjust="spacingAndGlyphs"
-     id="text288">methanotrophy</text>
-  <text
-     x="582.27002"
+     x="603.08295"
      y="351.26999"
      text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
+     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';text-align:start;text-anchor:start;fill:#8b0000"
      textLength="42.189999"
      lengthAdjust="spacingAndGlyphs"
      id="text290"
-     transform="translate(5.3536023,7.137159)">FeRBies</text>
-  <text
-     x="381.48999"
-     y="298.95001"
-     text-anchor="middle"
-     style="font-style:italic;font-size:11px;font-family:'Liberation Sans';fill:#8b0000"
-     textLength="42.810001"
-     lengthAdjust="spacingAndGlyphs"
-     id="text292">FeOBies</text>
+     transform="matrix(0.66591606,0,0,1,177.84237,8.159501)"><tspan
+       style="text-align:center;text-anchor:middle"
+       id="tspan2389">FeRB</tspan></text>
   <text
      x="25.879999"
      y="496.85001"
@@ -3044,226 +3140,37 @@
      textLength="70.339996"
      lengthAdjust="spacingAndGlyphs"
      id="text330">PCA2 (23.2%)</text>
-  <rect
-     x="1139.5601"
-     y="210.25999"
-     width="44.009998"
-     height="139.67"
-     style="fill:#ffffff;stroke:none;stroke-width:1.07"
-     id="rect332"
-     clip-path="url(#clipPath1053)" />
   <text
-     x="1145.04"
-     y="224.44"
-     style="font-size:11px;font-family:'Liberation Sans'"
-     textLength="32.41"
-     lengthAdjust="spacingAndGlyphs"
-     id="text334">cluster</text>
-  <rect
-     x="1145.04"
-     y="231.06"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect336"
-     clip-path="url(#clipPath1047)" />
-  <circle
-     cx="1156.38"
-     cy="242.39999"
-     r="8.8900003"
-     style="fill:#00ff00;stroke:#00ff00;stroke-width:0.71"
-     id="circle338"
-     clip-path="url(#clipPath1041)" />
-  <line
-     x1="1147.3101"
-     y1="242.39999"
-     x2="1165.45"
-     y2="242.39999"
-     style="stroke:#00ff00;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
-     id="line340"
-     clip-path="url(#clipPath1035)" />
-  <rect
-     x="1145.04"
-     y="253.74001"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect342"
-     clip-path="url(#clipPath1029)" />
-  <circle
-     cx="1156.38"
-     cy="265.07999"
-     r="8.8900003"
-     style="fill:#0000ff;stroke:#0000ff;stroke-width:0.71"
-     id="circle344"
-     clip-path="url(#clipPath1023)" />
-  <line
-     x1="1147.3101"
-     y1="265.07999"
-     x2="1165.45"
-     y2="265.07999"
-     style="stroke:#0000ff;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
-     id="line346"
-     clip-path="url(#clipPath1017)" />
-  <rect
-     x="1145.04"
-     y="276.42001"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect348"
-     clip-path="url(#clipPath1011)" />
-  <circle
-     cx="1156.38"
-     cy="287.76001"
-     r="8.8900003"
-     style="fill:#ff0000;stroke:#ff0000;stroke-width:0.71"
-     id="circle350"
-     clip-path="url(#clipPath1005)" />
-  <line
-     x1="1147.3101"
-     y1="287.76001"
-     x2="1165.45"
-     y2="287.76001"
-     style="stroke:#ff0000;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
-     id="line352"
-     clip-path="url(#clipPath999)" />
-  <rect
-     x="1145.04"
-     y="299.10001"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect354"
-     clip-path="url(#clipPath993)" />
-  <circle
-     cx="1156.38"
-     cy="310.42999"
-     r="8.8900003"
-     style="fill:#000000;stroke-width:0.71"
-     id="circle356"
-     clip-path="url(#clipPath987)" />
-  <line
-     x1="1147.3101"
-     y1="310.42999"
-     x2="1165.45"
-     y2="310.42999"
-     style="stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
-     id="line358"
-     clip-path="url(#clipPath981)" />
-  <rect
-     x="1145.04"
-     y="321.76999"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect360"
-     clip-path="url(#clipPath975)" />
-  <circle
-     cx="1156.38"
-     cy="333.10999"
-     r="8.8900003"
-     style="fill:#a52a2a;stroke:#a52a2a;stroke-width:0.71"
-     id="circle362"
-     clip-path="url(#clipPath969)" />
-  <line
-     x1="1147.3101"
-     y1="333.10999"
-     x2="1165.45"
-     y2="333.10999"
-     style="stroke:#a52a2a;stroke-width:2.13;stroke-linecap:butt;stroke-dasharray:11.38, 11.38"
-     id="line364"
-     clip-path="url(#clipPath963)" />
+     xml:space="preserve"
+     style="font-size:24px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2.01259;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none;stop-color:#000000"
+     x="173.85353"
+     y="265.75357"
+     id="text8683"><tspan
+       sodipodi:role="line"
+       id="tspan8681"
+       style="font-size:24px;fill:#000000;fill-opacity:1;stroke-width:2.0126"
+       x="173.85353"
+       y="265.75357">Lower active palsa </tspan></text>
   <text
-     x="1173.1899"
-     y="245.42999"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="4.8899999"
-     lengthAdjust="spacingAndGlyphs"
-     id="text366">1</text>
+     xml:space="preserve"
+     style="font-size:24px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:2.01259;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+     x="245.07076"
+     y="124.86235"
+     id="text8683-3"><tspan
+       sodipodi:role="line"
+       id="tspan8681-6"
+       style="font-size:24px;fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:2.0126;stroke-opacity:1"
+       x="245.07076"
+       y="124.86235">Upper active palsa </tspan></text>
   <text
-     x="1173.1899"
-     y="268.10999"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="4.8899999"
-     lengthAdjust="spacingAndGlyphs"
-     id="text368">2</text>
-  <text
-     x="1173.1899"
-     y="290.78"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="4.8899999"
-     lengthAdjust="spacingAndGlyphs"
-     id="text370">3</text>
-  <text
-     x="1173.1899"
-     y="313.45999"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="4.8899999"
-     lengthAdjust="spacingAndGlyphs"
-     id="text372">4</text>
-  <text
-     x="1173.1899"
-     y="336.14001"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="4.8899999"
-     lengthAdjust="spacingAndGlyphs"
-     id="text374">5</text>
-  <rect
-     x="1139.5601"
-     y="360.89001"
-     width="88.470001"
-     height="71.639999"
-     style="fill:#ffffff;stroke:none;stroke-width:1.07"
-     id="rect376"
-     clip-path="url(#clipPath957)" />
-  <text
-     x="1145.04"
-     y="375.07999"
-     style="font-size:11px;font-family:'Liberation Sans'"
-     textLength="36.720001"
-     lengthAdjust="spacingAndGlyphs"
-     id="text378">Subsite</text>
-  <rect
-     x="1145.04"
-     y="381.70001"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect380"
-     clip-path="url(#clipPath951)" />
-  <circle
-     cx="1156.38"
-     cy="393.03"
-     r="8.8900003"
-     style="fill:#000000;stroke:none;stroke-width:0.71"
-     id="circle382"
-     clip-path="url(#clipPath945)" />
-  <rect
-     x="1145.04"
-     y="404.37"
-     width="22.68"
-     height="22.68"
-     style="fill:#ebebeb;stroke:none;stroke-width:1.07"
-     id="rect384"
-     clip-path="url(#clipPath939)" />
-  <polygon
-     points="1168.35,422.62 1144.4,422.62 1156.38,401.89 "
-     style="fill:#000000;stroke:none;stroke-width:0.71"
-     id="polygon386"
-     clip-path="url(#clipPath933)" />
-  <text
-     x="1173.1899"
-     y="396.06"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="22.02"
-     lengthAdjust="spacingAndGlyphs"
-     id="text388">Palsa</text>
-  <text
-     x="1173.1899"
-     y="418.73999"
-     style="font-size:8.8px;font-family:'Liberation Sans'"
-     textLength="49.360001"
-     lengthAdjust="spacingAndGlyphs"
-     id="text390">Thermokarst</text>
+     xml:space="preserve"
+     style="font-size:24px;line-height:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-decoration-color:#000000;direction:rtl;text-anchor:middle;fill:#a52a2a;fill-opacity:1;stroke:#a52a2a;stroke-width:2.01259;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+     x="198.89122"
+     y="584.4425"
+     id="text8683-0"><tspan
+       sodipodi:role="line"
+       id="tspan8681-9"
+       style="font-size:24px;fill:#a52a2a;fill-opacity:1;stroke:#a52a2a;stroke-width:2.0126;stroke-opacity:1"
+       x="198.89122"
+       y="584.4425"> Permafrost </tspan></text>
 </svg>

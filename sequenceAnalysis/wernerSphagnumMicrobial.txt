@@ -5978,4 +5978,14 @@ adonis2(commData ~ Comp.1 + Comp.2, method="bray", data=RDAsPCAs) ## much weaker
 ps.Bathyarchaeia <- subset_taxa(ps007_cleaned_sqrt_prop, Class == "Bathyarchaeia")
 
 
-##  
+## thermoplasmatota is listed as differentially abundant 
+
+tax_table(ps007_cleaned_sqrt_prop)[,"Phylum"]
+
+aa <- subset_taxa(ps007_cleaned_sqrt_prop, Phylum == "Thermoplasmatota")
+
+tax_table(aa)
+
+## looks like order Methanomassiliicoccales is driving this.  Methanogens.
+
+
