@@ -1364,3 +1364,27 @@ aa <- read.csv("/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes
 
 ## rerun the pipeline on the notebook...
 
+#### checking the bias of coverage of these Duchesneau genomes
+
+## it seems like generally our thermokarst soils had a lot 
+## of matches to the genomes of the Duchesneau study, 
+## but maybe not our palsa soils
+## this will influence our interpretation of these
+## results...
+
+## how to check...
+
+asvMAG <- read.csv("../searchPeatGenomes/asvMAG.csv", row.names=1)
+load("../sJSDM/PS_mag.rda")
+funcAbundances <- read.csv("../sJSDM/funcAbundances.csv", row.names=1)
+
+## all of our matches to their MAGs should be in:
+
+head(asvMAG)
+
+
+ourASVsTheirMAGs <- rownames(asvMAG)
+
+source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r")
+
+plotASVs(ourASVsTheirMAGs, taxRank="Phylum", graphYmax=1.0, tit="our ASVs Their MAGs")
