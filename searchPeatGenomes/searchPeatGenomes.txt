@@ -1388,3 +1388,14 @@ ourASVsTheirMAGs <- rownames(asvMAG)
 source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r")
 
 plotASVs(ourASVsTheirMAGs, taxRank="Phylum", graphYmax=1.0, tit="our ASVs Their MAGs")
+
+## I wonder, is there a better way to statistically say that a 
+## certain processes are more
+
+## seems like simper or indicator species might be more appropriate here. 
+
+## would an indicator species analysis look like...
+## not sure. Maybe just see if a reviewer wants a more specific 
+## statistical model for this.
+
+
