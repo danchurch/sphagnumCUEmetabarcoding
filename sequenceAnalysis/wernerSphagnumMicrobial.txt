@@ -5723,6 +5723,7 @@ library(vegan)
 library(ANCOMBC) ## not available for laptop
 
 load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
 load("../sequenceAnalysis/ps007_cleaned.rda")
 
 # function for the ANCOMB test
@@ -6030,4 +6031,177 @@ aa <- taxa_names(subset_taxa(ps007_cleaned_sqrt_prop, Genus == "Methylocystis"))
 plotASVs( aa, taxRank="Genus", graphYmax=0.02, tit="")
 
 plotASVs( aa, taxRank="Class", graphYmax=0.02, tit="")
+
+
+### summary barplots comparing clusters ###
+
+## we need to compare by cluster the abundances 
+## of the various phyla, may other tax levels also...
+
+## where to start...
+
+## get the most important 
+psObject <- ps007_cleaned_sqrt_prop
+howManyTaxa <- 5 ## this is per group, so probably double this or more
+taxRank="Phylum"
+
+## if we want to get the top from each morphotype
+ps.justPalsa <- 
+    subset_samples(psObject, Subsite=="Palsa") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_palsa <- names(sort(colSums(otu_table(ps.justPalsa)), decreasing=TRUE)[1:howManyTaxa])
+ps.justPalsa.topTaxa <- prune_taxa(topTaxa_palsa, x=ps.justPalsa)
+
+plot_bar(ps.justPalsa, fill="Phylum")
+
+dev.new()
+plot_bar(ps.justPalsa.topTaxa, fill="Phylum")
+
+
+## but if we wanto to get the top from each microbial zone/cluster?
+
+## try cluster 1:
+ps.c1 <- 
+    subset_samples(psObject, cluster=="1") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_c1 <- names(sort(colSums(otu_table(ps.c1)), decreasing=TRUE)[1:howManyTaxa])
+ps.c1.topTaxa <- prune_taxa(topTaxa_c1, x=ps.c1)
+dev.new()
+plot_bar(ps.c1.topTaxa, fill=taxRank, title="Upper thermokarst")
+
+## works. a function?
+
+plotTopTaxaCluster(ps007_cleaned_sqrt_prop, "1", "Phylum", 5, "Upper thermokarst")
+
+plotTopTaxaCluster <- function(psObj, clust, taxRank, nuTaxa, nameClust=""){
+    c=clust
+    print(c)
+    ps.c <- 
+        subset_samples(psObj, cluster %in% (c)) |>
+        tax_glom(physeq=_, taxrank=taxRank)
+    topTaxa_c <- names(sort(colSums(otu_table(ps.c)), decreasing=TRUE)[1:nuTaxa])
+    ps.c.topTaxa <- prune_taxa(topTaxa_c, x=ps.c)
+    dev.new()
+    plot_bar(ps.c.topTaxa, fill=taxRank, title=paste(nameClust))
+    }
+
+## nope, forgot about this ancient bug in phyloseq:
+https://github.com/joey711/phyloseq/issues/483
+
+## just code it manually:
+
+rm(list=ls())
+
+load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
+## in order to get the over list of top taxa to plot:
+taxRank="Phylum"
+howManyTaxa=8
+totalTopTaxaNames <- c()
+## cluster 1:
+ps.c1 <- 
+    subset_samples(ps007_cleaned_sqrt_prop, cluster=="1") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_c1 <- names(sort(colSums(otu_table(ps.c1)), decreasing=TRUE)[1:howManyTaxa])
+ps.c1.topTaxa <- prune_taxa(topTaxa_c1, x=ps.c1)
+ps.c1.topTaxaNames <- as.vector(tax_table(ps007_cleaned_sqrt_prop)[ topTaxa_c1 ,"Phylum"])
+totalTopTaxaNames <- unique(c(ps.c1.topTaxaNames, totalTopTaxaNames))
+## cluster 2:
+ps.c2 <- 
+    subset_samples(ps007_cleaned_sqrt_prop, cluster=="2") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_c2 <- names(sort(colSums(otu_table(ps.c2)), decreasing=TRUE)[1:howManyTaxa])
+ps.c2.topTaxa <- prune_taxa(topTaxa_c2, x=ps.c2)
+ps.c2.topTaxaNames <- as.vector(tax_table(ps007_cleaned_sqrt_prop)[ topTaxa_c2 ,"Phylum"])
+totalTopTaxaNames <- unique(c(ps.c2.topTaxaNames, totalTopTaxaNames))
+## cluster 3:
+ps.c3 <- 
+    subset_samples(ps007_cleaned_sqrt_prop, cluster=="3") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_c3 <- names(sort(colSums(otu_table(ps.c3)), decreasing=TRUE)[1:howManyTaxa])
+ps.c3.topTaxa <- prune_taxa(topTaxa_c3, x=ps.c3)
+ps.c3.topTaxaNames <- as.vector(tax_table(ps007_cleaned_sqrt_prop)[ topTaxa_c3 ,"Phylum"])
+totalTopTaxaNames <- unique(c(ps.c3.topTaxaNames, totalTopTaxaNames))
+## cluster 4:
+ps.c4 <- 
+    subset_samples(ps007_cleaned_sqrt_prop, cluster=="4") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_c4 <- names(sort(colSums(otu_table(ps.c4)), decreasing=TRUE)[1:howManyTaxa])
+ps.c4.topTaxa <- prune_taxa(topTaxa_c4, x=ps.c4)
+ps.c4.topTaxaNames <- as.vector(tax_table(ps007_cleaned_sqrt_prop)[ topTaxa_c4 ,"Phylum"])
+totalTopTaxaNames <- unique(c(ps.c4.topTaxaNames, totalTopTaxaNames))
+## cluster 5:
+ps.c5 <- 
+    subset_samples(ps007_cleaned_sqrt_prop, cluster=="5") |>
+    tax_glom(physeq=_, taxrank=taxRank)
+topTaxa_c5 <- names(sort(colSums(otu_table(ps.c5)), decreasing=TRUE)[1:howManyTaxa])
+ps.c5.topTaxa <- prune_taxa(topTaxa_c5, x=ps.c5)
+ps.c5.topTaxaNames <- as.vector(tax_table(ps007_cleaned_sqrt_prop)[ topTaxa_c5 ,"Phylum"])
+totalTopTaxaNames <- unique(c(ps.c5.topTaxaNames, totalTopTaxaNames))
+
+## now, subset each ps again, to this overall most common taxa:
+c1Plot <- plot_bar(ps.c1.totalTopTaxaNames, fill=taxRank, title="Upper thermokarst") + 
+      theme(legend.position="none",
+            axis.text.x=element_blank(),
+            axis.ticks.x=element_blank(),
+            axis.text.y=element_blank(),
+            axis.ticks.y=element_blank(),
+         ) +
+      ylab(NULL) + xlab(NULL)
+ps.c1.totalTopTaxaNames <- subset_taxa(ps.c1, get(taxRank) %in% totalTopTaxaNames)
+c1Plot <- plot_bar(ps.c1.totalTopTaxaNames, fill=taxRank, title="Upper thermokarst") + 
+      theme(legend.position="none",
+            axis.text.x=element_blank(),
+            axis.ticks.x=element_blank(),
+            #axis.text.y=element_blank(),
+            #axis.ticks.y=element_blank(),
+         ) + xlab(NULL)
+ps.c2.totalTopTaxaNames <- subset_taxa(ps.c2, get(taxRank) %in% totalTopTaxaNames)
+c2Plot <- plot_bar(ps.c2.totalTopTaxaNames, fill=taxRank, title="Lower thermokarst") +
+      theme(#legend.position="none",
+            axis.text.x=element_blank(),
+            axis.ticks.x=element_blank(),
+            axis.text.y=element_blank(),
+            axis.ticks.y=element_blank(),
+         ) +
+      ylab(NULL) + xlab(NULL)
+ps.c3.totalTopTaxaNames <- subset_taxa(ps.c3, get(taxRank) %in% totalTopTaxaNames)
+c3Plot <- plot_bar(ps.c3.totalTopTaxaNames, fill=taxRank, title="Upper active palsa") +
+      theme(legend.position="none",
+            axis.text.x=element_blank(),
+            axis.ticks.x=element_blank(),
+         ) + xlab(NULL)
+ps.c4.totalTopTaxaNames <- subset_taxa(ps.c4, get(taxRank) %in% totalTopTaxaNames)
+c4Plot <- plot_bar(ps.c4.totalTopTaxaNames, fill=taxRank, title="Lower active palsa") +
+      theme(legend.position="none",
+            axis.text.x=element_blank(),
+            axis.ticks.x=element_blank(),
+            axis.text.y=element_blank(),
+            axis.ticks.y=element_blank(),
+         ) +
+      ylab(NULL) + xlab(NULL)
+ps.c5.totalTopTaxaNames <- subset_taxa(ps.c5, get(taxRank) %in% totalTopTaxaNames)
+c5Plot <- plot_bar(ps.c5.totalTopTaxaNames, fill=taxRank, title="Permafrost palsa") +
+      theme(#legend.position="none",
+            axis.text.x=element_blank(),
+            axis.ticks.x=element_blank(),
+            axis.text.y=element_blank(),
+            axis.ticks.y=element_blank(),
+         ) +
+      ylab(NULL) + xlab(NULL)
+
+cPlots <- (c1Plot | c2Plot ) / ( c3Plot + c4Plot + c5Plot )
+cPlots & ylim(min(0), max(1.0)) ## make the ylimits shared across the plots
+
+## is there an easy way to relabel these? maybe with the overall core?
+## not sure. Feel the need to keep moving. 
+## add to notebook
+
+ggsave("clustersPhyla.svg", 
+        device = svg,
+        plot = cPlots,
+        width = 10,
+        height = 6)
+
+
 

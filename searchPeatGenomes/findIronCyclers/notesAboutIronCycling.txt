@@ -1,0 +1,10 @@
+Notes about iron cycling:
+- Fe3+ generally insoluble and most available in upper layers, but in peatlands we have lots of organic matter that can act as chelators or at least organic complexes with Fe3+ that allow leaching into deeper layers, and ultimately perhaps stabilization in deep peat. 
+
+- pH really changes the redox potential of fe+++
+- assume microaerophilic oxidation of Fe2+ would happen at the border of the oxygenated zones, where microbes can outcompete the abiotic rates
+- nitrogen (nitrates) are electronegative enough to oxidize Fe2+ to Fe3+.
+  = denitrification coupled with oxidation of Fe2+ to Fe3+, can be direct or indirect
+    - direct = microorganisms with enzymatic machinery to couple oxidation of Fe2+ to Fe3+ with reduction of NOx to N2
+    - indirect = normal denitrifier, oxidize organic carbon, reduce NOx to N2, but leaky, release NO2 N2O, etc, which oxidize Fe2+ 
+- Voggenreiter et al. (2024) added Fe3+ that was complexed with peat-like organic matter and found that it did allow anaerobic respiration and supression of organic materials. So it really might matter. 

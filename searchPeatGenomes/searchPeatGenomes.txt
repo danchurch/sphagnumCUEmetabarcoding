@@ -1357,12 +1357,40 @@ names(updateAsvMAG)
 names(updateAsvMAG)[names(updateAsvMAG) == 'O2_respiration'] <- 'facultative_anaerobe'
 
 #edit(updateAsvMAG) ## looks okay
+#write.csv(updateAsvMAG, "/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=TRUE)
 
-updateAsvMAG <- write.csv(updateAsvMAG, "/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=TRUE)
+## additional edit 14.12.26 - the RDA is still reporting O2 respiration with 
+## canonical COX as some sort of property of the upper thermokarst
+## I don't trust this, I think this is due to lower coverage of
+## our functional analysis of the aerobic soils. Looking at the 
+## taxonomic community data, those upper thermokarst soils
+## look like they are occupied mostly by oligotrophic, xerotolerant, acidophilic
+## soil-associated aerobic heterotrophs, as one would expect. 
+
+## I think what we can trust more is the non-abundant-O2 energy
+## conservation pathways that we see in the other layers. 
+## we have better coverage there. 
+
+## so I think we should remove the general "O2_respiration" 
+## functional category, and the "O2_respiration_cox" 
+## category, and rerun the RDA analysis:
 
 aa <- read.csv("/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=1)
+aa$O2_respiration_cox <- NULL
+#write.csv(aa, "/home/daniel/Documents/projects/wernerSphagnum/searchPeatGenomes/asvMAG.csv", row.names=TRUE)
 
-## rerun the pipeline on the notebook...
+funcAbundances <- read.csv(file="../sJSDM/funcAbundances.csv", row.names=1)
+funcAbundances$O2_respiration_cox <- NULL
+#write.csv(funcAbundances, file="../sJSDM/funcAbundances.csv", row.names=T)
+
+
+## now rerun pipeline on notebook to update RDA
+
+## I wonder, did we break anything doing this?
+## we may need to update the PS_mag phyloseq object,
+## ( load("../sJSDM/PS_mag.rda") )
+## not sure.
+## we'll find out, I guess.  For now, leave it.
 
 #### checking the bias of coverage of these Duchesneau genomes
 
