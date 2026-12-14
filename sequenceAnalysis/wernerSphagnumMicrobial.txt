@@ -6205,3 +6205,131 @@ ggsave("clustersPhyla.svg",
 
 
 
+### make diversity comparison more robust ###
+
+## it's time to say a few things about the relative diversity 
+## of the various zones, but I want to make sure the
+## sampling depth isn't affecting our numbers too much.
+
+## to get an estimate of sampling depth, first
+## ask, how do our raw and adjusted read numbers compare? 
+
+## raw reads:
+
+load("ps007_cleaned.rda")
+
+load("ps007_cleaned_sqrt_prop.rda")
+
+
+rawComm <- data.frame(otu_table(ps007_cleaned))
+S <- specnumber(rawComm) # observed number of species
+raremax <- min(rowSums(rawComm)) ## 18961
+max(rowSums(rawComm)) ## 54173, quite a range
+Srare <- rarefy(rawComm, raremax)
+plot(S, Srare, xlab = "Observed No. of Species", ylab = "Rarefied No. of Species")
+
+rarecurve(rawComm, step = 20, 
+          sample = raremax, 
+          col = "blue", 
+          cex = 0.6, 
+          title="Raw read rarefaction")
+
+## if we want to do something comparable with our adjusted 
+## read abundances, how might we do this?
+
+## before I made pseudocounts. Try this again?:
+
+adjComm <- data.frame(otu_table(ps007_cleaned_sqrt_prop))
+
+min(adjComm[ adjComm > 0 ]) ## our smallest non-zero observation is ~0.01 % of a sample
+
+max(adjComm[ adjComm > 0 ]) ## our most abundant is ~3.3% of a sample. 
+
+adjCommFakeCounts = ceiling(adjComm * 1000)
+
+min(adjCommFakeCounts[ adjCommFakeCounts > 0 ]) ## lowest is now 1
+max(adjCommFakeCounts[ adjCommFakeCounts > 0 ]) ## highest now 34
+
+## rerun rarifying test: 
+
+S <- specnumber(adjCommFakeCounts) # observed number of species
+
+raremax <- min(rowSums(adjCommFakeCounts)) ## we will rarefy to 1084 pseudocounts
+
+which(rowSums(adjCommFakeCounts) == raremax) ## S19
+
+max(rowSums(adjCommFakeCounts)) ## 1785 
+
+Srare <- rarefy(adjCommFakeCounts, raremax)
+
+plot(S, Srare, xlab = "Observed No. of Species", ylab = "Rarefied No. of Species")
+## yeah, weird, maybe because of our log transformation?
+## not sure, my brain hurts. 
+
+## if we rarefy, how does this charge our estimates of diversity?:
+
+## original plot:
+clusterCols <- c("green","blue","red","black","brown")
+names(clusterCols) <- as.character(1:5)
+
+aa <- as.data.frame(otu_table(ps007_cleaned_sqrt_prop))
+bb <- data.frame(sample_data(ps007_cleaned_sqrt_prop))
+cc <- data.frame(cluster=as.factor(1:5), specNumber=specnumber(aa, bb$cluster), colrs=clusterCols)
+
+alphaDivNotRari <- ggplot(cc, aes(x=cluster, y=specNumber, fill=cluster )) +  
+                      geom_bar(stat = "identity") +
+                      scale_fill_manual(values = clusterCols ) +
+                      theme(legend.position="none")
+
+
+rm(aa,bb,cc)
+
+Srare 
+
+
+dd <- data.frame(sample_data(ps007_cleaned_sqrt_prop))["cluster"]
+
+all(rownames(dd) == names(Srare))
+
+ee <- cbind(Srare, dd)
+
+meanSpecNu <- tapply(ee$Srare, ee$cluster, mean)
+sdSpecNu <- tapply(ee$Srare, ee$cluster, sd)
+
+ff <- data.frame( cluster = names(tapply(ee$Srare, ee$cluster, mean)),
+               meanSpecNu = tapply(ee$Srare, ee$cluster, mean),
+                 sdSpecNu = tapply(ee$Srare, ee$cluster, sd))
+
+alphaDivRari <- ggplot(ff, aes(x=cluster, y=meanSpecNu, fill=cluster )) +  
+                      geom_bar(stat = "identity") +
+                      scale_fill_manual(values = clusterCols ) +
+                      theme(legend.position="none") +
+                 geom_errorbar( aes(x=cluster, ymin=meanSpecNu-sdSpecNu, ymax=meanSpecNu+sdSpecNu), 
+                                       width=0.4, colour="orange", linewidth=1.3)
+
+
+## can we do a simple anova on these? No idea if we are meeting assumptions...
+
+gg  <- aov(Srare ~ cluster, ee)
+
+
+hh <- TukeyHSD(gg, conf.level=.95)
+
+TukeyHSD(gg, conf.level=.95)
+
+## just checking...
+
+library(dunn.test)
+
+dunn.test(
+ ee$Srare,
+  ee$cluster,
+  method="bh",
+  list=TRUE)
+
+
+## rarefaction shows a similar pattern, but introduces a 
+## a difference between the lower active palsa and
+## the permafrost.
+
+
