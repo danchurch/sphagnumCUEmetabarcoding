@@ -6332,4 +6332,60 @@ dunn.test(
 ## a difference between the lower active palsa and
 ## the permafrost.
 
+##### tracking down some functional groups #####
+
+
+## we need to give some names to the various functions in our diagram
+
+asvMAG <- read.csv("../searchPeatGenomes/asvMAG.csv", row.names=1)
+
+## high affinity (cbb) cytochrome oxidase
+## pedosphaerales are most important for the thermokarst: ##
+
+ASV947
+ASV1077
+ASV1142
+ASV1425
+ASV1876
+ASV2411
+ASV3799
+ASV4446
+
+## a lot of these are denitrifiers
+
+## the full list of high-aff o2 bact:
+
+hiAffO2 <- 
+c("ASV264", "ASV356", "ASV509", "ASV810", "ASV854", "ASV977", "ASV1308",
+"ASV1311", "ASV1454", "ASV1925", "ASV427", "ASV564", "ASV731", "ASV1247",
+"ASV1584", "ASV1600", "ASV2199", "ASV3353", "ASV4417", "ASV489", "ASV525",
+"ASV743", "ASV755", "ASV821", "ASV1024", "ASV1265", "ASV562", "ASV866",
+"ASV3352", "ASV947", "ASV1077", "ASV1142", "ASV1425", "ASV4559", "ASV1185",
+"ASV1430", "ASV3121", "ASV1406", "ASV1845", "ASV1876", "ASV2411", "ASV2492",
+"ASV3229", "ASV3799", "ASV4446")
+
+tax_table(ps007_cleaned_sqrt_prop)[hiAffO2,]
+
+aa <-
+prune_taxa(hiAffO2, ps007_cleaned_sqrt_prop) |>
+subset_taxa(physeq=_, Order=="Hyphomicrobiales")
+
+Order             
+"Hyphomicrobiales"
+
+
+[hiAffO2,]
+
+
+## Polyphenol degradation
+
+pdFilt <- asvMAG[,"Polyphenol_degradation"] == 1
+
+asvMAG[pdFilt,] ## all Steroidobacteraceae
+
+## does our taxonomy agree?
+
+sters <- rownames(asvMAG[pdFilt,])
+
+tax_table(ps007_cleaned_sqrt_prop)[sters,] ## all order "WD260", Gammaproteos
 
