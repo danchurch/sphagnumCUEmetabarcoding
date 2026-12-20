@@ -1,0 +1,3 @@
+redo DNA uptake in lower levels as growth rate 
+
+emphasize this system as lower limit 
