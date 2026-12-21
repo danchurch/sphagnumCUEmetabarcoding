@@ -5721,6 +5721,7 @@ library(ggplot2)
 library(patchwork)
 library(vegan)
 library(ANCOMBC) ## not available for laptop
+library(taxplore) ## not available for laptop
 
 load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
 
@@ -6389,3 +6390,44 @@ sters <- rownames(asvMAG[pdFilt,])
 
 tax_table(ps007_cleaned_sqrt_prop)[sters,] ## all order "WD260", Gammaproteos
 
+
+###### generate kronas of total microbial community #####
+
+## we never really summarized the microbial populations in 
+## each of these soil samples. We just made kronas of the 
+## indicator species. 
+
+## we don't have this package on the laptop, have to do remotely.
+## to start, do this by the microbial clusters 
+
+library(phyloseq)
+library(ggplot2)
+library(patchwork)
+library(vegan)
+library(taxplore) ## not available for laptop
+
+rm(list=ls())
+load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
+ps007_clust1 <- 
+subset_samples( ps007_cleaned_sqrt_prop, cluster == 1) 
+make_krona(ps007_clust1, outfile="../sequenceAnalysis/kronas/clusterTotalKronas/ps007_clust1_krona.html")
+
+## loop for all five:
+for (i in as.character(1:5)){
+                             print(i)
+                             subset_samples( ps007_cleaned_sqrt_prop, cluster == i) |>
+                             assign(paste0("ps007_c",i), value=_)
+                             make_krona(get(paste0("ps007_c",i)), outfile=paste0(
+                               "../sequenceAnalysis/kronas/clusterTotalKronas/",
+                               paste0("totalComm_c",i),
+                               "_krona.html"))
+} 
+
+## getting it local 
+rsync -auvn daniel@132.180.112.24:/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/kronas/clusterTotalKronas .
+
+## okay, does it affect our interpretations? The question is, do the indicator species reflect
+## actually abundant things?
+
+## so back up, to microbial zone 1, check for the need to rewrite
