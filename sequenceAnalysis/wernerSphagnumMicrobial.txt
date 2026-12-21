@@ -6430,4 +6430,22 @@ rsync -auvn daniel@132.180.112.24:/home/daniel/Documents/projects/wernerSphagnum
 ## okay, does it affect our interpretations? The question is, do the indicator species reflect
 ## actually abundant things?
 
-## so back up, to microbial zone 1, check for the need to rewrite
+## so back up:
+## update notebook, add section for these 
+
+## check writeup see if it still makes sense.
+
+## some things don't. 
+## for instance, acidomicrobiales
+## I think this is supposed to mostly be an
+## iron-cycling family. It looks really
+## abundant in the whole system. 
+
+ps007_cleaned_sqrt_prop
+
+source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r") ## desktop
+
+aa <- taxa_names(subset_taxa( ps007_cleaned_sqrt_prop, Family=="Acidimicrobiaceae"))
+
+
+plotASVs(aa, graphYmax=0.2,)
