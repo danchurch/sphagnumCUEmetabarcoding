@@ -1418,7 +1418,7 @@ source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPals
 plotASVs(ourASVsTheirMAGs, taxRank="Phylum", graphYmax=1.0, tit="our ASVs Their MAGs")
 
 ## I wonder, is there a better way to statistically say that a 
-## certain processes are more
+## certain processes are more important to the general system
 
 ## seems like simper or indicator species might be more appropriate here. 
 

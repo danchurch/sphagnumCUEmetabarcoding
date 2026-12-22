@@ -6333,6 +6333,62 @@ dunn.test(
 ## a difference between the lower active palsa and
 ## the permafrost.
 
+###### generate kronas of total microbial community #####
+
+## we never really summarized the microbial populations in 
+## each of these soil samples. We just made kronas of the 
+## indicator species. 
+
+## we don't have this package on the laptop, have to do remotely.
+## to start, do this by the microbial clusters 
+
+library(phyloseq)
+library(ggplot2)
+library(patchwork)
+library(vegan)
+library(taxplore) ## not available for laptop
+
+rm(list=ls())
+load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
+ps007_clust1 <- 
+subset_samples( ps007_cleaned_sqrt_prop, cluster == 1) 
+make_krona(ps007_clust1, outfile="../sequenceAnalysis/kronas/clusterTotalKronas/ps007_clust1_krona.html")
+
+## loop for all five:
+for (i in as.character(1:5)){
+                             print(i)
+                             subset_samples( ps007_cleaned_sqrt_prop, cluster == i) |>
+                             assign(paste0("ps007_c",i), value=_)
+                             make_krona(get(paste0("ps007_c",i)), outfile=paste0(
+                               "../sequenceAnalysis/kronas/clusterTotalKronas/",
+                               paste0("totalComm_c",i),
+                               "_krona.html"))
+} 
+
+## getting it local 
+rsync -auvn daniel@132.180.112.24:/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/kronas/clusterTotalKronas .
+
+## check writeup see if it still makes sense.
+
+## some things don't. 
+## for instance, acidomicrobiales
+## I think this is supposed to mostly be an
+## iron-cycling family. It looks really
+## abundant in the whole system. 
+
+ps007_cleaned_sqrt_prop
+
+source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r") ## desktop
+
+aa <- taxa_names(subset_taxa( ps007_cleaned_sqrt_prop, Family=="Acidimicrobiaceae"))
+
+
+plotASVs(aa, graphYmax=0.2,)
+
+## okay, does it affect our interpretations? The question is, do the indicator species reflect
+## actually abundant things?
+
 ##### tracking down some functional groups #####
 
 
@@ -6382,70 +6438,92 @@ Order
 
 pdFilt <- asvMAG[,"Polyphenol_degradation"] == 1
 
-asvMAG[pdFilt,] ## all Steroidobacteraceae
+asvMAG[pdFilt,] ## all Steroidobacteraceae (Gammaproteobacteria), according to their GTDB-tk taxonomy
 
 ## does our taxonomy agree?
 
 sters <- rownames(asvMAG[pdFilt,])
 
-tax_table(ps007_cleaned_sqrt_prop)[sters,] ## all order "WD260", Gammaproteos
+rank_names(ps007_cleaned_sqrt_prop)
+
+tax_table(ps007_cleaned_sqrt_prop)[sters,] 
+## nope. all order "WD260", thought still Gammaproteos
 
 
-###### generate kronas of total microbial community #####
+source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r")
 
-## we never really summarized the microbial populations in 
-## each of these soil samples. We just made kronas of the 
-## indicator species. 
+plotASVs(sters, taxRank="Class", graphYmax=0.03, tit="")
 
-## we don't have this package on the laptop, have to do remotely.
-## to start, do this by the microbial clusters 
-
-library(phyloseq)
-library(ggplot2)
-library(patchwork)
-library(vegan)
-library(taxplore) ## not available for laptop
-
-rm(list=ls())
-load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
-
-ps007_clust1 <- 
-subset_samples( ps007_cleaned_sqrt_prop, cluster == 1) 
-make_krona(ps007_clust1, outfile="../sequenceAnalysis/kronas/clusterTotalKronas/ps007_clust1_krona.html")
-
-## loop for all five:
-for (i in as.character(1:5)){
-                             print(i)
-                             subset_samples( ps007_cleaned_sqrt_prop, cluster == i) |>
-                             assign(paste0("ps007_c",i), value=_)
-                             make_krona(get(paste0("ps007_c",i)), outfile=paste0(
-                               "../sequenceAnalysis/kronas/clusterTotalKronas/",
-                               paste0("totalComm_c",i),
-                               "_krona.html"))
-} 
-
-## getting it local 
-rsync -auvn daniel@132.180.112.24:/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/kronas/clusterTotalKronas .
-
-## okay, does it affect our interpretations? The question is, do the indicator species reflect
-## actually abundant things?
-
-## so back up:
-## update notebook, add section for these 
-
-## check writeup see if it still makes sense.
-
-## some things don't. 
-## for instance, acidomicrobiales
-## I think this is supposed to mostly be an
-## iron-cycling family. It looks really
-## abundant in the whole system. 
-
-ps007_cleaned_sqrt_prop
-
-source("/home/daniel/Documents/projects/wernerSphagnum/sequenceAnalysis/plotPalsaVsThermoASVs.r") ## desktop
-
-aa <- taxa_names(subset_taxa( ps007_cleaned_sqrt_prop, Family=="Acidimicrobiaceae"))
+plotASVs(sters, taxRank="Phylum", graphYmax=0.03, tit="")
 
 
-plotASVs(aa, graphYmax=0.2,)
+## for now, let's call them Steroidobacteraceae on our figure.
+
+
+### DNRA bacteria....
+
+dnraFilt <- asvMAG[,"Dissimilatory_nitrate_reduction"] == 1
+
+asvMAG[dnraFilt,] ## 
+
+dnraASVs <- rownames(asvMAG[dnraFilt,])
+
+tax_table(ps007_cleaned_sqrt_prop)[dnraASVs,] 
+
+## a lot of these are also WD260 / Steroidobacteraceae...:
+ASV427  "WD260"
+ASV564  "WD260"
+ASV731  "WD260"
+ASV1247 "WD260"
+ASV1584 "WD260"
+ASV1600 "WD260"
+ASV2199 "WD260"
+ASV3353 "WD260"
+ASV4417 "WD260"
+
+plotASVs(dnraASVs, taxRank="Class", graphYmax=0.10, tit="")
+
+dev.new()
+plotASVs(dnraASVs, taxRank="Family", graphYmax=0.10, tit="")
+
+
+### sulfur organic matter cleavage ###
+
+funct <- "Sulfur_OM_cleveage"
+filt <- asvMAG[,funct] == 1
+
+asvMAG[filt,] ## 
+
+ASVs <- rownames(asvMAG[filt,])
+
+tax_table(ps007_cleaned_sqrt_prop)[ASVs,] 
+
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Class %in% c("Acidobacteriae","Thermoleophilia") ) |> 
+   tax_table(object=_)
+
+
+dev.off()
+
+plotASVs(ASVs, taxRank="Class", graphYmax=0.10, tit=funct)
+dev.new()
+plotASVs(ASVs, taxRank="Family", graphYmax=0.10, tit=funct)
+dev.new()
+plotASVs(ASVs, taxRank="Phylum", graphYmax=0.10, tit=funct)
+
+## on palsas, the OM cleaving groups are predicted to be 
+## Solirubrobacteraceae (Actinobacterota)
+## Steroidobacteraceae/WD260 (Gammaproteobacteria)
+
+## in thermokarsts, more diverse, but especially:
+## Acidobacteriae (Acidobacteriota), Subgroup 13 (order) and Solibacter
+## in deeper thermokarst, seems to be some potential for
+## sulfur cleaving by Anaerolineae and Spirochaetes, 
+## but I'm a little uncertain about this and don't 
+## have time to investigate further. 
+
+## so important taxa will be:
+## Solirubrobacteraceae (Actinobacterota)
+## Steroidobacteraceae/WD260 (Gammaproteobacteria)
+## Acidobacteriota Subgroup 13  and Solibacter
