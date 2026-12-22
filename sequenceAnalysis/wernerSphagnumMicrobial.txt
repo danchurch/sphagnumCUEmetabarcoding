@@ -6527,3 +6527,106 @@ plotASVs(ASVs, taxRank="Phylum", graphYmax=0.10, tit=funct)
 ## Solirubrobacteraceae (Actinobacterota)
 ## Steroidobacteraceae/WD260 (Gammaproteobacteria)
 ## Acidobacteriota Subgroup 13  and Solibacter
+
+## while we are on the topic, the Pirellulaceae
+## might fall into this functional group:
+
+pirell <- taxa_names(subset_taxa(ps007_cleaned_sqrt_prop, Family == "Pirellulaceae") )
+plotASVs(pirell, taxRank="Family", graphYmax=0.10, tit="Pirellulaceae")
+
+## are any of these represented by a MAG from Duchesneau?
+
+pirell %in% rownames(asvMAG)
+
+## doesn't look like it:
+asvMAG[asvMAG$Phylum=="Planctomycetota",]
+
+## if I had more time, I would definitely dive into this more...
+## I don't.
+
+
+### acetate fermentation ###
+
+
+funct <- "Acetate_fermentation"
+filt <- asvMAG[,funct] == 1
+
+asvMAG[filt,] ## 
+
+## the same group keeps popping up for these functions, Steroidobacteraceae spp. ("WD260", Bog-1198). 
+asvMAG[asvMAG$Genera=="Bog-1198",]
+
+## very versatile MAG: N-fixation, DNRA, Denitrification, Sulfur_OM_cleavage, Polyphenol degradation, Acetate fermentation, EtOH fermentation, facultative anaerobe, high-aff anaerobe. 
+
+
+aa <- rownames(asvMAG[asvMAG$Genera=="Bog-1198",])
+plotASVs(aa, taxRank="Class", graphYmax=0.10, tit="Bog-1198")
+dev.new()
+plotASVs(aa, taxRank="Class", graphYmax=0.10, tit="Bog-1198")
+
+## this group seems to be mostly in the palsa, especially upper palsa.
+## Indeed, seems to be an indicator for this zone, according to our analysis.
+
+## anyway, there are other groups involved in acetate fermentation, it's really diverse:
+
+funct <- "Acetate_fermentation"
+filt <- asvMAG[,funct] == 1
+
+asvMAG[filt,] ## 
+
+ASVs <- rownames(asvMAG[filt,])
+
+tax_table(ps007_cleaned_sqrt_prop)[ASVs,] 
+
+dev.off()
+
+dev.new()
+taxrank="Phylum"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+## generally, the acetate fermenters are Acidobacteria in the thermokarst, 
+## mostly Occallatibacter
+## and in the palsa Pseudomonadota, alpha and gamma proteos
+## the alphas in palsa are Xanthobacteraceae
+## the gammas in palsa are the same group as before, WD260/Steroidobacteraceae
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Class == c("Gammaproteobacteria") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Class == c("Verrucomicrobiia") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Acidobacteriota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   tax_table(object=_)
+
+
+
+dev.new()
+taxrank="Class"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+dev.new()
+taxrank="Family"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+dev.new()
+taxrank="Genus"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+## acetate fermentation, 
+## important groups for palsa:
+## Conexibacter 
+## Acidobacteriaceae (Subgroup 1)
+## Steroidobacteraceae/"WD260"
+
+## important groups for thermokarst:
+## Occallatibacter (Acidobacteriota)
+## Ellin516 (Verrucomicrobiota, Pedosphaeraceae)
+## Solibacter (Acidobacteriota)
+
+
+
