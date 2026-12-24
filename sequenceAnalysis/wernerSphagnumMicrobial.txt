@@ -6349,7 +6349,11 @@ library(vegan)
 library(taxplore) ## not available for laptop
 
 rm(list=ls())
+
 load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
+
+## get the plotting function
+source("../sequenceAnalysis/plotPalsaVsThermoASVs.r")
 
 ps007_clust1 <- 
 subset_samples( ps007_cleaned_sqrt_prop, cluster == 1) 
@@ -6587,8 +6591,12 @@ plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 ## generally, the acetate fermenters are Acidobacteria in the thermokarst, 
 ## mostly Occallatibacter
 ## and in the palsa Pseudomonadota, alpha and gamma proteos
-## the alphas in palsa are Xanthobacteraceae
-## the gammas in palsa are the same group as before, WD260/Steroidobacteraceae
+## the alphas in palsa are Xanthobacteraceae (no genus)
+## the gammas in palsa are the same group as before, WD260/Steroidobacteraceae (no genus)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Class == c("Alphaproteobacteria") ) |> 
+   tax_table(object=_)
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    subset_taxa(physeq=_, Class == c("Gammaproteobacteria") ) |> 
@@ -6599,10 +6607,17 @@ prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    tax_table(object=_)
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Genus == c("Conexibacter") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    subset_taxa(physeq=_, Phylum == c("Acidobacteriota") ) |> 
    subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
    tax_table(object=_)
 
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Genus == c("Candidatus Solibacter") ) |> 
+   tax_table(object=_)
 
 
 dev.new()
@@ -6619,7 +6634,7 @@ plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 
 ## acetate fermentation, 
 ## important groups for palsa:
-## Conexibacter 
+## Conexibacter  (Solirubrobacterales, Actinomycetota)
 ## Acidobacteriaceae (Subgroup 1)
 ## Steroidobacteraceae/"WD260"
 
@@ -6627,6 +6642,5 @@ plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 ## Occallatibacter (Acidobacteriota)
 ## Ellin516 (Verrucomicrobiota, Pedosphaeraceae)
 ## Solibacter (Acidobacteriota)
-
 
 
