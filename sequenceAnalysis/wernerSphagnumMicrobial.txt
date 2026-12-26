@@ -6495,26 +6495,91 @@ plotASVs(dnraASVs, taxRank="Family", graphYmax=0.10, tit="")
 
 funct <- "Sulfur_OM_cleveage"
 filt <- asvMAG[,funct] == 1
+ASVs <- rownames(asvMAG[filt,])
 
 asvMAG[filt,] ## 
 
-ASVs <- rownames(asvMAG[filt,])
+taxrank="Phylum"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
+taxrank="Family"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
 
 tax_table(ps007_cleaned_sqrt_prop)[ASVs,] 
 
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
-   subset_taxa(physeq=_, Class %in% c("Acidobacteriae","Thermoleophilia") ) |> 
+   subset_taxa(physeq=_, Class %in% c("Thermoleophilia") ) |> 
    tax_table(object=_)
 
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Class %in% c("Alphaproteobacteria") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Class %in% c("Gammaproteobacteria") ) |> 
+   tax_table(object=_)
+
+wd260asvs <- 
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Order %in% c("WD260") ) |> 
+   taxa_names(physeq=_)
+
+wd260asvs
+
+plotASVs(wd260asvs, taxRank="Order", graphYmax=0.10, tit=paste(funct, "WD260"))
 
 dev.off()
 
+## this function (cleavage of sulphur groups) is
+## mostly pseudomonadata in Palsas, and a Actinomycetota group
+
+## these pseudomonadata in palsas are mostly:
+#Xanthobacteraceae (Alphaproteobacteria)
+#Steroidobacteraceae/"WD260" (Gammaproteobacteria)
+## Actinomycetota are mostly Solirubrobacteraceae, including Conexibacter
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Actinomycetota") ) |> 
+   tax_table(object=_)
+
+sulfCleavActinoASVs <- 
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Actinomycetota") ) |>
+   taxa_names(physeq=_)
+
+
+plotASVs(sulfCleavActinoASVs, taxRank="Family", graphYmax=0.10, tit=paste(funct, "Actinos"))
+
+
+## and sulfur cleavage is more diverse in thermokarst
+## but a lot more acidobacteria, and also pseudomonadota
+
+## acidobacteria  of sulfur cleavage in palsa are 
+## pseudomonadota of sulfur cleavage in palsa are 
+
+taxrank="Phylum"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
+taxrank="Class"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
+taxrank="Order"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
+taxrank="Family"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
+dev.new()
+
 plotASVs(ASVs, taxRank="Class", graphYmax=0.10, tit=funct)
+
+plotASVs(ASVs, taxRank="Order", graphYmax=0.10, tit=funct)
+
 dev.new()
 plotASVs(ASVs, taxRank="Family", graphYmax=0.10, tit=funct)
-dev.new()
-plotASVs(ASVs, taxRank="Phylum", graphYmax=0.10, tit=funct)
+
 
 ## on palsas, the OM cleaving groups are predicted to be 
 ## Solirubrobacteraceae (Actinobacterota)
@@ -6607,7 +6672,39 @@ prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    tax_table(object=_)
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Genus == c("Occallatibacter") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Genus == c("Ellin516") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    subset_taxa(physeq=_, Genus == c("Conexibacter") ) |> 
+   tax_table(object=_)
+
+dev.off()
+
+conexiASVs <-
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Genus == c("Conexibacter") ) |>
+   taxa_names(physeq=_)
+
+dev.new()
+taxrank="Genus"
+plotASVs(conexiASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(taxrank,"Conexibacter"))
+
+subset_taxa(physeq=ps007_cleaned_sqrt_prop, Family == c("Syntrophobacteraceae") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Family == c("Xanthobacteraceae") ) |> 
+   subset_samples(physeq=_, Subsite == c("Palsa") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Acidobacteriota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Palsa") ) |> 
    tax_table(object=_)
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
@@ -6619,9 +6716,17 @@ prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    subset_taxa(physeq=_, Genus == c("Candidatus Solibacter") ) |> 
    tax_table(object=_)
 
+dev.new()
+
+taxrank="Phylum"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 
 dev.new()
 taxrank="Class"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+dev.new()
+taxrank="Order"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 
 dev.new()
@@ -6632,10 +6737,11 @@ dev.new()
 taxrank="Genus"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 
+
 ## acetate fermentation, 
 ## important groups for palsa:
 ## Conexibacter  (Solirubrobacterales, Actinomycetota)
-## Acidobacteriaceae (Subgroup 1)
+## Xanthobacteraceae  
 ## Steroidobacteraceae/"WD260"
 
 ## important groups for thermokarst:
