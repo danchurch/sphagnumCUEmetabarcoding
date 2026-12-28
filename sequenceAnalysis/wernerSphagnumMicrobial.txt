@@ -2480,6 +2480,7 @@ done
 
 R
 library("phyloseq")
+
 library("biostrings")
 
 load("ps007_cleaned_sqrt_prop.rda")
@@ -6343,6 +6344,7 @@ dunn.test(
 ## to start, do this by the microbial clusters 
 
 library(phyloseq)
+library("Biostrings")
 library(ggplot2)
 library(patchwork)
 library(vegan)
@@ -6351,9 +6353,9 @@ library(taxplore) ## not available for laptop
 rm(list=ls())
 
 load("../sequenceAnalysis/ps007_cleaned_sqrt_prop.rda")
-
 ## get the plotting function
 source("../sequenceAnalysis/plotPalsaVsThermoASVs.r")
+asvMAG <- read.csv("../searchPeatGenomes/asvMAG.csv", row.names=1)
 
 ps007_clust1 <- 
 subset_samples( ps007_cleaned_sqrt_prop, cluster == 1) 
@@ -6466,7 +6468,8 @@ plotASVs(sters, taxRank="Phylum", graphYmax=0.03, tit="")
 
 ### DNRA bacteria....
 
-dnraFilt <- asvMAG[,"Dissimilatory_nitrate_reduction"] == 1
+funct <- "Dissimilatory_nitrate_reduction"
+dnraFilt <- asvMAG[,funct] == 1
 
 asvMAG[dnraFilt,] ## 
 
@@ -6485,10 +6488,36 @@ ASV2199 "WD260"
 ASV3353 "WD260"
 ASV4417 "WD260"
 
-plotASVs(dnraASVs, taxRank="Class", graphYmax=0.10, tit="")
+taxrank <- "Phylum"
+
+taxrank <- "Class"
+
+taxrank <- "Family"
+
+taxrank <- "Order"
 
 dev.new()
-plotASVs(dnraASVs, taxRank="Family", graphYmax=0.10, tit="")
+
+plotASVs(dnraASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+ASV2492
+
+prune_taxa(taxa="ASV2492", ps007_cleaned_sqrt_prop) |>
+refseq(physeq=_) |>
+writeXStringSet(x=_, file="Unkown_syntropho.fa")
+## again, 100% matches to mags from an unpublished mads Albertson et al.
+## would be interesting to compare when that comes out.
+
+## stopping here 28.12.26
+
+## as with a lot of these functions in upper palsa, 
+## it the pseudomonadota Xanthobacteraceae/Steroidaceae (alphaproteo)
+## and steroidobacteraceae/WD260 (gammaproteo) group 
+
+## upper thermokarst is more diverse, but they have the
+## steroidobacteraceae/WD260 (gammaproteo) group again,
+## and also Dormiibacteriota (AD3), and also 
+## members of Thermodesulfobacteriota/Syntrophobacteriales
 
 
 ### sulfur organic matter cleavage ###
@@ -6556,29 +6585,58 @@ plotASVs(sulfCleavActinoASVs, taxRank="Family", graphYmax=0.10, tit=paste(funct,
 ## and sulfur cleavage is more diverse in thermokarst
 ## but a lot more acidobacteria, and also pseudomonadota
 
-## acidobacteria  of sulfur cleavage in palsa are 
-## pseudomonadota of sulfur cleavage in palsa are 
+## acidobacteria  of sulfur cleavage in thermokarst are 
+## Solibacteraceae (Acidobacteriota)
+## Subgroup 13 (Acidobacteriota)
 
-taxrank="Phylum"
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Acidobacteriota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   tax_table(object=_)
+
+acidosThermokarstASVs <- 
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Acidobacteriota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   taxa_names(physeq=_)
+
+subset_taxa(physeq=ps007_cleaned_sqrt_prop, Family == c("Pirellulaceae") ) |> 
+   tax_table(object=_)
+
+asvMAG[acidosThermokarstASVs,]
+
+taxrank="Order"
+plotASVs(acidosThermokarstASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(funct, taxrank, "AcidosTK"))
+
+## pseudomonadota of sulfur cleavage in thermokarst are all gammaproteobacteria
+## mostly WD260, as per palsa
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Pseudomonadota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   tax_table(object=_)
+
+pseudoThermokarstASVs <- 
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Pseudomonadota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   taxa_names(physeq=_)
+
+taxrank="Order"
+plotASVs(pseudoThermokarstASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank, "Pseudomonadata TK"))
+
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
 
+dev.new()
 taxrank="Class"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
 
+dev.new()
 taxrank="Order"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
 
 taxrank="Family"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
-
-dev.new()
-
-plotASVs(ASVs, taxRank="Class", graphYmax=0.10, tit=funct)
-
-plotASVs(ASVs, taxRank="Order", graphYmax=0.10, tit=funct)
-
-dev.new()
-plotASVs(ASVs, taxRank="Family", graphYmax=0.10, tit=funct)
 
 
 ## on palsas, the OM cleaving groups are predicted to be 
@@ -6592,10 +6650,6 @@ plotASVs(ASVs, taxRank="Family", graphYmax=0.10, tit=funct)
 ## but I'm a little uncertain about this and don't 
 ## have time to investigate further. 
 
-## so important taxa will be:
-## Solirubrobacteraceae (Actinobacterota)
-## Steroidobacteraceae/WD260 (Gammaproteobacteria)
-## Acidobacteriota Subgroup 13  and Solibacter
 
 ## while we are on the topic, the Pirellulaceae
 ## might fall into this functional group:
@@ -6628,13 +6682,25 @@ asvMAG[asvMAG$Genera=="Bog-1198",]
 ## very versatile MAG: N-fixation, DNRA, Denitrification, Sulfur_OM_cleavage, Polyphenol degradation, Acetate fermentation, EtOH fermentation, facultative anaerobe, high-aff anaerobe. 
 
 
-aa <- rownames(asvMAG[asvMAG$Genera=="Bog-1198",])
-plotASVs(aa, taxRank="Class", graphYmax=0.10, tit="Bog-1198")
-dev.new()
-plotASVs(aa, taxRank="Class", graphYmax=0.10, tit="Bog-1198")
+## that very versatile thing seems to be important even in upper layers of thermokarst:
+rownames(asvMAG[asvMAG$Genera=="Bog-1198",]) |> 
+plotASVs(asvs=_, taxRank="Class", graphYmax=0.05, tit="Bog-1198")
 
-## this group seems to be mostly in the palsa, especially upper palsa.
-## Indeed, seems to be an indicator for this zone, according to our analysis.
+rownames(asvMAG[asvMAG$Genera=="Bog-1198",]) |> 
+prune_taxa(taxa=_, ps007_cleaned_sqrt_prop) |>
+refseq(physeq=_) |>
+writeXStringSet(x=_, file="Bog-1198_asvs.fa")
+
+## interesting, a lot of these blast nearly perfectly 
+## to MAGs from an unpublished study by the Sereika/Albertson
+## group from "Unique Danish habitats". 
+
+## this group seems to be mostly in the palsa, in zones above the permafrost
+## Indeed, some of the ASVs appear to be an indicator for this zone, according to our analysis.
+## But it definitely consistently occurs at ~1% in the upper thermokarst zones, also 
+## it is common enough that only a subset of ASVs are indicator species in one zone
+## (upper palsa)
+
 
 ## anyway, there are other groups involved in acetate fermentation, it's really diverse:
 
@@ -6650,8 +6716,17 @@ tax_table(ps007_cleaned_sqrt_prop)[ASVs,]
 dev.off()
 
 dev.new()
+
 taxrank="Phylum"
+
+taxrank="Class"
+
+taxrank="Order"
+
+taxrank="Genus"
+
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
 
 ## generally, the acetate fermenters are Acidobacteria in the thermokarst, 
 ## mostly Occallatibacter
@@ -6734,11 +6809,12 @@ taxrank="Family"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 
 dev.new()
+
 taxrank="Genus"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 
 
-## acetate fermentation, 
+## so again, for acetate fermentation, 
 ## important groups for palsa:
 ## Conexibacter  (Solirubrobacterales, Actinomycetota)
 ## Xanthobacteraceae  
@@ -6748,5 +6824,10 @@ plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 ## Occallatibacter (Acidobacteriota)
 ## Ellin516 (Verrucomicrobiota, Pedosphaeraceae)
 ## Solibacter (Acidobacteriota)
+## and also Steroidobacteraceae/"WD260"? Yes...
 
 
+
+## can we check where AT1 samples are on the ordinations?
+## AT1 seems to often have intermediate properties,
+## behaves a more like the palsas...
