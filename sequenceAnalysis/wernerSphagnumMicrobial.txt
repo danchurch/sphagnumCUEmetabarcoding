@@ -3629,7 +3629,6 @@ tabasco(commDataPhyla,
 
 ## deal with this later. 
 
-## stopping here 10.09.26
 
 ## checking now, Oksanen updated the function, should work to 
 ## to use the old code:
@@ -4310,7 +4309,6 @@ lfcPlot <- ggplot(diffAbund, aes(x = reorder(taxon, lfc_SubsiteThermokarst), y =
                                      width = 0.2,  color = "black") +
                labs(x = NULL, y = "Log fold change", title = tit)
 
-## stopping here 14 Aug 26
 
 ## apply to other 3 depth contrasts. Also do lower taxonomic levels, genus or order or both
 
@@ -6433,11 +6431,14 @@ aa <-
 prune_taxa(hiAffO2, ps007_cleaned_sqrt_prop) |>
 subset_taxa(physeq=_, Order=="Hyphomicrobiales")
 
-Order             
-"Hyphomicrobiales"
+## start over, more efficiently:
 
+funct <- "Acetate_fermentation"
+filt <- asvMAG[,funct] == 1
 
-[hiAffO2,]
+asvMAG[filt,] ## 
+
+## stopping here 30.12.2026 
 
 
 ## Polyphenol degradation
@@ -6508,7 +6509,6 @@ writeXStringSet(x=_, file="Unkown_syntropho.fa")
 ## again, 100% matches to mags from an unpublished mads Albertson et al.
 ## would be interesting to compare when that comes out.
 
-## stopping here 28.12.26
 
 ## as with a lot of these functions in upper palsa, 
 ## it the pseudomonadota Xanthobacteraceae/Steroidaceae (alphaproteo)
@@ -6526,7 +6526,9 @@ funct <- "Sulfur_OM_cleveage"
 filt <- asvMAG[,funct] == 1
 ASVs <- rownames(asvMAG[filt,])
 
-asvMAG[filt,] ## 
+asvMAG[filt,] 
+## interesting, almost none of these MAGs rely on sulfur as a TEA
+## so maybe some sort of CAZyme thing 
 
 taxrank="Phylum"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
@@ -6534,6 +6536,8 @@ plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
 taxrank="Family"
 plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
 
+taxrank="Order"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
 
 tax_table(ps007_cleaned_sqrt_prop)[ASVs,] 
 
@@ -6543,11 +6547,25 @@ prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    tax_table(object=_)
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
-   subset_taxa(physeq=_, Class %in% c("Alphaproteobacteria") ) |> 
+   subset_taxa(physeq=_, Class %in% c("Gammaproteobacteria") ) |> 
    tax_table(object=_)
 
 prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Actinomycetota") ) |> 
+   tax_table(object=_)
+
+actinosScleavers <-
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Actinomycetota") ) |> 
+   taxa_names(physeq=_)
+plotASVs(actinosScleavers, taxRank=taxrank, graphYmax=0.05, tit=paste(funct, taxrank))
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
    subset_taxa(physeq=_, Class %in% c("Gammaproteobacteria") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Pseudomonadota") ) |> 
    tax_table(object=_)
 
 wd260asvs <- 
@@ -6826,8 +6844,7 @@ plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
 ## Solibacter (Acidobacteriota)
 ## and also Steroidobacteraceae/"WD260"? Yes...
 
-
-
 ## can we check where AT1 samples are on the ordinations?
 ## AT1 seems to often have intermediate properties,
 ## behaves a more like the palsas...
+
