@@ -6433,12 +6433,41 @@ subset_taxa(physeq=_, Order=="Hyphomicrobiales")
 
 ## start over, more efficiently:
 
-funct <- "Acetate_fermentation"
+funct <- "O2_respiration_cbb3"
 filt <- asvMAG[,funct] == 1
+ASVs <- rownames(asvMAG[filt,])
 
-asvMAG[filt,] ## 
+asvMAG[filt,]
 
-## stopping here 30.12.2026 
+taxrank="Order"
+#taxrank="Family"
+#taxrank="Phylum"
+plotASVs(ASVs, taxRank=taxrank, graphYmax=0.10, tit=paste(taxrank,funct))
+
+## what I see is that High affinity respiration is present 
+## pretty much everywhere except the permafrost, and is 
+## represented by different groups. In palsa, by the ever-versatile 
+## BOG-931 (Xanthobacteraceae) and Bog-1198 (Steroidobacteraceae,
+## WD260) bacteria. In thermokarst, by Pedosphaerales (Verrucomicrobiota, 
+## especially Ellin516). More metabolic diversity, as this last 
+## group is also one of our important fermenters to Acetate. 
+
+## my thought here is to leave this out of our graphic, and 
+## note it in results and discussion as evidence that
+## these water tables fluctuate and therefore get recharged
+## with oxidized TEOs occasionally. 
+
+
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Order == c("Pedosphaerales") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   tax_table(object=_)
+
+prune_taxa(ASVs, ps007_cleaned_sqrt_prop) |>
+   subset_taxa(physeq=_, Phylum == c("Acidobacteriota") ) |> 
+   subset_samples(physeq=_, Subsite == c("Thermokarst") ) |> 
+   tax_table(object=_)
 
 
 ## Polyphenol degradation
